@@ -35,7 +35,7 @@ const DISPLAY = '"Bebas Neue", Oswald, Arial Narrow, sans-serif';
 const BODY = 'Manrope, Inter, Arial, sans-serif';
 const LOGO = 'brand/ac-logo-crop.png'; // supplied logo, white canvas trimmed (976 x 368)
 const LOGO_AR = 976 / 368;
-const DOMAIN = 'quote.americancustompatchlab.com';
+const DOMAIN = 'americancustompatch.com'; // client's domain (shown on the end card and in the browser bar)
 const EDGE = `linear-gradient(90deg, ${AC.royal} 0%, ${AC.gold} 38%, ${AC.red} 72%, ${AC.crimson} 100%)`;
 
 const AC_BRAND: Brand = {

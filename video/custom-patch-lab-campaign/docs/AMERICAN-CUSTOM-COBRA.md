@@ -25,7 +25,7 @@ Composition `AmericanCustomCobraDrop18` (folder "American-Custom"), engine `src/
 | 7 s | cap reveal (c3) | MADE TO STAND OUT. | DOOF + unpitched vocal chop (chest "hup" + whispered "hah" stutter), hook pattern |
 | 11–13.5 s | backpack close-up, 3 rapid close-ups, pull-back reveal (c4) | ON YOUR BACKPACK. | DOOF, busier daf + claps, fabric foley |
 | 13.5–16 s | the real quote funnel in a browser frame on the site's cream: step 1 patch type, step 2 quantity (real click on "10 to 24"), step 5 upload | GET YOUR QUOTE eyebrow + step titles | whoosh in, UI clicks on taps, light daf groove, roll into the card |
-| 16–18 s | end card: logo card, GET YOUR CUSTOM PATCHES MADE., CLICK BELOW, GET YOUR QUOTE pill, quote.americancustompatchlab.com | | final DOOF + card hit |
+| 16–18 s | end card: logo card, GET YOUR CUSTOM PATCHES MADE., CLICK BELOW, GET YOUR QUOTE pill, americancustompatch.com | | final DOOF + card hit |
 
 The quote-funnel screen recording (client's WhatsApp video, 1898×926) is **not stored in the repo**:
 later in it the OS file picker, an email address, names, a phone number, a WhatsApp notification and
@@ -84,3 +84,9 @@ VO: ElevenLabs take `assets/source/americancustom/audio/vo-c18.mp3` (12.8 s), wo
 `src/americancustom/vo-c18.json`. The spoken end line ("American Custom Patch. Click below — get your
 quote.") needs ~3 s, so the end card starts at 14.5 s and the sections sit at 0 / 3 / 6.5 / 9.5 / 12 s.
 Block cuts must leave a word's release burst in (the "ch" of "Patch" runs to 10.72 s of the take).
+
+## Domain
+
+All American Custom ads show the client's domain **americancustompatch.com** (end card and the
+website section's browser bar; `DOMAIN` in `src/americancustom/CobraAd.tsx`). The quote-funnel
+recording and the brand colours came from quote.americancustompatchlab.com, which is not shown.
