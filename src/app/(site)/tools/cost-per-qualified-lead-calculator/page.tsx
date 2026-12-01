@@ -1,11 +1,8 @@
 import type { Metadata } from "next";
 import { ArticleTemplate } from "@/components/article/ArticleTemplate";
-import { JsonLd } from "@/components/seo/JsonLd";
 import { CpqlCalculator } from "@/components/tools/CpqlCalculator";
 import { CPQL_CALCULATOR_PATH, type Article } from "@/content/articles";
-import { organization } from "@/lib/entities";
 import { pageMetadata } from "@/lib/seo";
-import { absoluteUrl, site } from "@/lib/site";
 
 const path = CPQL_CALCULATOR_PATH;
 
@@ -208,22 +205,6 @@ export const metadata: Metadata = pageMetadata({ title: page.metaTitle, descript
 
 export default function CpqlCalculatorPage() {
   return (
-    <>
-      <ArticleTemplate article={page} afterAnswer={<CpqlCalculator />} schema="none" bookingContext="cpql_calculator" />
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "WebApplication",
-          name: page.title,
-          description: page.description,
-          url: absoluteUrl(path),
-          applicationCategory: "BusinessApplication",
-          operatingSystem: "Any",
-          isAccessibleForFree: true,
-          inLanguage: "en",
-          publisher: { "@id": `${site.url}/#organization`, name: organization.name },
-        }}
-      />
-    </>
+    <ArticleTemplate article={page} afterAnswer={<CpqlCalculator />} bookingContext="cpql_calculator" />
   );
 }

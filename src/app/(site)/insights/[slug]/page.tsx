@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const a = getArticle(slug);
   if (!a) return {};
-  return pageMetadata({ title: a.metaTitle, description: a.description, path: articlePath(a), type: "article" });
+  return pageMetadata({ title: a.metaTitle, description: a.description, path: articlePath(a), image: a.cover?.src, type: "article" });
 }
 
 export default async function InsightPage({ params }: Props) {

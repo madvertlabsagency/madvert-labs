@@ -187,6 +187,7 @@ export const servicePages: Record<string, ServicePageContent> = {
       },
     ],
     related: [
+      { href: "/industries/ecommerce", anchor: "Ecommerce growth marketing", note: "Connect acquisition and creative testing to completed purchases." },
       { href: "/#hire", anchor: "Hire Your Marketing Department", note: "The homepage overview of how one integrated external team fits together." },
       { key: "client-acquisition", anchor: "Qualified client acquisition", note: "Paid social, paid search, SEO and AI search, judged by opportunity quality." },
       { key: "conversion", anchor: "Websites and journeys that convert", note: "Landing pages, offers and booking journeys that make paid traffic pay." },
@@ -331,6 +332,7 @@ export const servicePages: Record<string, ServicePageContent> = {
       },
     ],
     related: [
+      { href: "/industries/solar-energy", anchor: "Solar lead generation", note: "See how project type and property eligibility shape solar enquiries." },
       { key: "meta-ads", anchor: "Meta Ads lead generation", note: "Facebook and Instagram campaigns built for sales conversations." },
       { key: "google-ads", anchor: "Google Ads lead generation", note: "Search and Performance Max for buyers already looking." },
       { key: "conversion", anchor: "Landing pages for paid traffic", note: "Pages and forms that turn the click into a qualified enquiry." },
@@ -461,6 +463,7 @@ export const servicePages: Record<string, ServicePageContent> = {
       },
     ],
     related: [
+      { href: "/industries/real-estate", anchor: "Real estate lead generation", note: "See how investor qualification and agent follow-up fit into property campaigns." },
       { key: "client-acquisition", anchor: "The wider client acquisition system", note: "How paid social fits alongside search, SEO and AI search visibility." },
       { key: "performance-marketing", anchor: "Performance marketing across platforms", note: "Meta, Google and YouTube planned and measured together." },
       { key: "google-ads", anchor: "Capture people already searching", note: "Search campaigns for buyers who know what they need." },
@@ -710,6 +713,7 @@ export const servicePages: Record<string, ServicePageContent> = {
       },
     ],
     related: [
+      { href: "/industries/home-services", anchor: "Home services marketing", note: "Plan local search campaigns around service areas and bookable jobs." },
       { key: "client-acquisition", anchor: "Client acquisition across paid and organic", note: "Where paid search sits in the full acquisition plan." },
       { key: "seo", anchor: "Organic search visibility", note: "Build rankings the business owns alongside paid search." },
       { key: "meta-ads", anchor: "Demand creation on Facebook and Instagram", note: "Reach buyers before they start searching." },
