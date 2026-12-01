@@ -1,0 +1,582 @@
+{
+ "source": "assets/source/markhor/drops/audio/vo-brand.mp3",
+ "duration": 35.631,
+ "phrases": [
+  {
+   "text": "Still printing your brand on everything?",
+   "start": 0.05,
+   "end": 1.89,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Still",
+     "start": 0.05,
+     "end": 0.3
+    },
+    {
+     "w": "printing",
+     "start": 0.3,
+     "end": 0.68
+    },
+    {
+     "w": "your",
+     "start": 0.68,
+     "end": 0.77
+    },
+    {
+     "w": "brand",
+     "start": 0.77,
+     "end": 1.17
+    },
+    {
+     "w": "on",
+     "start": 1.17,
+     "end": 1.33
+    },
+    {
+     "w": "everything?",
+     "start": 1.33,
+     "end": 1.89
+    }
+   ]
+  },
+  {
+   "text": "Give it something people can actually feel.",
+   "start": 2.37,
+   "end": 4.51,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Give",
+     "start": 2.37,
+     "end": 2.57
+    },
+    {
+     "w": "it",
+     "start": 2.57,
+     "end": 2.67
+    },
+    {
+     "w": "something",
+     "start": 2.67,
+     "end": 3.02
+    },
+    {
+     "w": "people",
+     "start": 3.02,
+     "end": 3.34
+    },
+    {
+     "w": "can",
+     "start": 3.34,
+     "end": 3.48
+    },
+    {
+     "w": "actually",
+     "start": 3.48,
+     "end": 3.99
+    },
+    {
+     "w": "feel.",
+     "start": 3.99,
+     "end": 4.51
+    }
+   ]
+  },
+  {
+   "text": "A custom patch turns a plain jacket into a statement.",
+   "start": 5.03,
+   "end": 7.93,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "A",
+     "start": 5.03,
+     "end": 5.08
+    },
+    {
+     "w": "custom",
+     "start": 5.08,
+     "end": 5.45
+    },
+    {
+     "w": "patch",
+     "start": 5.45,
+     "end": 5.83
+    },
+    {
+     "w": "turns",
+     "start": 5.83,
+     "end": 6.08
+    },
+    {
+     "w": "a",
+     "start": 6.08,
+     "end": 6.12
+    },
+    {
+     "w": "plain",
+     "start": 6.12,
+     "end": 6.5
+    },
+    {
+     "w": "jacket",
+     "start": 6.5,
+     "end": 7.01
+    },
+    {
+     "w": "into",
+     "start": 7.01,
+     "end": 7.26
+    },
+    {
+     "w": "a",
+     "start": 7.26,
+     "end": 7.3
+    },
+    {
+     "w": "statement.",
+     "start": 7.3,
+     "end": 7.93
+    }
+   ]
+  },
+  {
+   "text": "A cap into a signature.",
+   "start": 8.32,
+   "end": 9.76,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "A",
+     "start": 8.32,
+     "end": 8.37
+    },
+    {
+     "w": "cap",
+     "start": 8.37,
+     "end": 8.83
+    },
+    {
+     "w": "into",
+     "start": 8.83,
+     "end": 9.12
+    },
+    {
+     "w": "a",
+     "start": 9.12,
+     "end": 9.16
+    },
+    {
+     "w": "signature.",
+     "start": 9.16,
+     "end": 9.76
+    }
+   ]
+  },
+  {
+   "text": "And a uniform into a brand people recognize.",
+   "start": 10.12,
+   "end": 12.87,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "And",
+     "start": 10.12,
+     "end": 10.23
+    },
+    {
+     "w": "a",
+     "start": 10.23,
+     "end": 10.26
+    },
+    {
+     "w": "uniform",
+     "start": 10.26,
+     "end": 10.93
+    },
+    {
+     "w": "into",
+     "start": 10.93,
+     "end": 11.25
+    },
+    {
+     "w": "a",
+     "start": 11.25,
+     "end": 11.31
+    },
+    {
+     "w": "brand",
+     "start": 11.31,
+     "end": 11.74
+    },
+    {
+     "w": "people",
+     "start": 11.74,
+     "end": 12.08
+    },
+    {
+     "w": "recognize.",
+     "start": 12.08,
+     "end": 12.87
+    }
+   ]
+  },
+  {
+   "text": "From bold PVC and detailed embroidery to premium chenille, woven and leather patches.",
+   "start": 13.34,
+   "end": 18.84,
+   "method": "measured",
+   "words": [
+    {
+     "w": "From",
+     "start": 13.36,
+     "end": 13.530000000000001
+    },
+    {
+     "w": "bold",
+     "start": 13.55,
+     "end": 13.84
+    },
+    {
+     "w": "PVC",
+     "start": 13.86,
+     "end": 14.58
+    },
+    {
+     "w": "and",
+     "start": 14.6,
+     "end": 14.74
+    },
+    {
+     "w": "detailed",
+     "start": 14.76,
+     "end": 15.18
+    },
+    {
+     "w": "embroidery",
+     "start": 15.2,
+     "end": 15.92
+    },
+    {
+     "w": "to",
+     "start": 15.94,
+     "end": 16.14
+    },
+    {
+     "w": "premium",
+     "start": 16.16,
+     "end": 16.68
+    },
+    {
+     "w": "chenille,",
+     "start": 16.7,
+     "end": 17.26
+    },
+    {
+     "w": "woven",
+     "start": 17.28,
+     "end": 14.58
+    },
+    {
+     "w": "and",
+     "start": 14.6,
+     "end": 17.96
+    },
+    {
+     "w": "leather",
+     "start": 17.98,
+     "end": 18.32
+    },
+    {
+     "w": "patches.",
+     "start": 18.34,
+     "end": 18.84
+    }
+   ]
+  },
+  {
+   "text": "There's a finish for every idea.",
+   "start": 19.22,
+   "end": 20.78,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "There's",
+     "start": 19.22,
+     "end": 19.37
+    },
+    {
+     "w": "a",
+     "start": 19.37,
+     "end": 19.41
+    },
+    {
+     "w": "finish",
+     "start": 19.41,
+     "end": 19.8
+    },
+    {
+     "w": "for",
+     "start": 19.8,
+     "end": 20.06
+    },
+    {
+     "w": "every",
+     "start": 20.06,
+     "end": 20.4
+    },
+    {
+     "w": "idea.",
+     "start": 20.4,
+     "end": 20.78
+    }
+   ]
+  },
+  {
+   "text": "For streetwear labels, sports teams, businesses, and creators who care about the details.",
+   "start": 21.24,
+   "end": 26.39,
+   "method": "measured",
+   "words": [
+    {
+     "w": "For",
+     "start": 21.26,
+     "end": 21.38
+    },
+    {
+     "w": "streetwear",
+     "start": 21.4,
+     "end": 21.88
+    },
+    {
+     "w": "labels,",
+     "start": 21.9,
+     "end": 22.38
+    },
+    {
+     "w": "sports",
+     "start": 22.4,
+     "end": 22.78
+    },
+    {
+     "w": "teams,",
+     "start": 22.8,
+     "end": 23.5
+    },
+    {
+     "w": "businesses,",
+     "start": 23.52,
+     "end": 14.58
+    },
+    {
+     "w": "and",
+     "start": 14.6,
+     "end": 24.48
+    },
+    {
+     "w": "creators",
+     "start": 24.5,
+     "end": 24.88
+    },
+    {
+     "w": "who",
+     "start": 24.9,
+     "end": 25.3
+    },
+    {
+     "w": "care",
+     "start": 25.32,
+     "end": 25.48
+    },
+    {
+     "w": "about",
+     "start": 25.5,
+     "end": 25.740000000000002
+    },
+    {
+     "w": "the",
+     "start": 25.76,
+     "end": 25.95
+    },
+    {
+     "w": "details.",
+     "start": 25.97,
+     "end": 26.39
+    }
+   ]
+  },
+  {
+   "text": "Because the right patch doesn't just sit on your product.",
+   "start": 26.77,
+   "end": 29.28,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Because",
+     "start": 26.77,
+     "end": 26.98
+    },
+    {
+     "w": "the",
+     "start": 26.98,
+     "end": 27.06
+    },
+    {
+     "w": "right",
+     "start": 27.06,
+     "end": 27.36
+    },
+    {
+     "w": "patch",
+     "start": 27.36,
+     "end": 27.75
+    },
+    {
+     "w": "doesn't",
+     "start": 27.75,
+     "end": 28.02
+    },
+    {
+     "w": "just",
+     "start": 28.02,
+     "end": 28.22
+    },
+    {
+     "w": "sit",
+     "start": 28.22,
+     "end": 28.52
+    },
+    {
+     "w": "on",
+     "start": 28.52,
+     "end": 28.62
+    },
+    {
+     "w": "your",
+     "start": 28.62,
+     "end": 28.75
+    },
+    {
+     "w": "product.",
+     "start": 28.75,
+     "end": 29.28
+    }
+   ]
+  },
+  {
+   "text": "It becomes part of your identity.",
+   "start": 29.59,
+   "end": 31.08,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "It",
+     "start": 29.59,
+     "end": 29.66
+    },
+    {
+     "w": "becomes",
+     "start": 29.66,
+     "end": 30.03
+    },
+    {
+     "w": "part",
+     "start": 30.03,
+     "end": 30.29
+    },
+    {
+     "w": "of",
+     "start": 30.29,
+     "end": 30.38
+    },
+    {
+     "w": "your",
+     "start": 30.38,
+     "end": 30.53
+    },
+    {
+     "w": "identity.",
+     "start": 30.53,
+     "end": 31.08
+    }
+   ]
+  },
+  {
+   "text": "Markhor Patches.",
+   "start": 31.62,
+   "end": 32.64,
+   "method": "measured",
+   "words": [
+    {
+     "w": "Markhor",
+     "start": 31.62,
+     "end": 32.059999999999995
+    },
+    {
+     "w": "Patches.",
+     "start": 32.08,
+     "end": 32.64
+    }
+   ]
+  },
+  {
+   "text": "Send us your design and get your custom quote today.",
+   "start": 32.99,
+   "end": 35.42,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Send",
+     "start": 32.99,
+     "end": 33.23
+    },
+    {
+     "w": "us",
+     "start": 33.23,
+     "end": 33.35
+    },
+    {
+     "w": "your",
+     "start": 33.35,
+     "end": 33.46
+    },
+    {
+     "w": "design",
+     "start": 33.46,
+     "end": 33.94
+    },
+    {
+     "w": "and",
+     "start": 33.94,
+     "end": 34.11
+    },
+    {
+     "w": "get",
+     "start": 34.11,
+     "end": 34.25
+    },
+    {
+     "w": "your",
+     "start": 34.25,
+     "end": 34.37
+    },
+    {
+     "w": "custom",
+     "start": 34.37,
+     "end": 34.78
+    },
+    {
+     "w": "quote",
+     "start": 34.78,
+     "end": 35.07
+    },
+    {
+     "w": "today.",
+     "start": 35.07,
+     "end": 35.42
+    }
+   ]
+  }
+ ]
+}

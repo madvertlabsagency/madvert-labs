@@ -1,0 +1,457 @@
+{
+ "fps": 30,
+ "durationInFrames": 690,
+ "style": "aggressive",
+ "vo": "fast",
+ "voPath": "assets/source/markhor/drops/audio/vo-fast.mp3",
+ "voFile": "mk-fast25",
+ "shots": [
+  {
+   "id": "b01",
+   "source": "r-cap.mp4",
+   "from": 0,
+   "frames": 15,
+   "srcIn": 0.0,
+   "srcOut": 0.6,
+   "trans": "cut",
+   "interp": false,
+   "y": 50,
+   "scale": 1.07
+  },
+  {
+   "id": "b02",
+   "source": "p-cap.mp4",
+   "from": 15,
+   "frames": 15,
+   "srcIn": 0.3,
+   "srcOut": 0.9,
+   "trans": "cut",
+   "interp": false,
+   "y": 50,
+   "scale": 1.07
+  },
+  {
+   "id": "b03",
+   "source": "m2.mp4",
+   "from": 30,
+   "frames": 15,
+   "srcIn": 0.2,
+   "srcOut": 0.9,
+   "trans": "punch",
+   "interp": false
+  },
+  {
+   "id": "b04",
+   "source": "f03.mp4",
+   "from": 45,
+   "frames": 30,
+   "srcIn": 4.1,
+   "srcOut": 4.9,
+   "trans": "whip",
+   "interp": false
+  },
+  {
+   "id": "b05",
+   "source": "p-hand.mp4",
+   "from": 75,
+   "frames": 50,
+   "srcIn": 2.0,
+   "srcOut": 3.6,
+   "trans": "impact",
+   "interp": false,
+   "y": 110,
+   "scale": 1.13,
+   "drift": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "id": "b06",
+   "source": "p-bag.mp4",
+   "from": 125,
+   "frames": 25,
+   "srcIn": 0.2,
+   "srcOut": 0.9,
+   "trans": "impact",
+   "interp": false,
+   "y": 110,
+   "scale": 1.13
+  },
+  {
+   "id": "b07",
+   "source": "r-hand.mp4",
+   "from": 150,
+   "frames": 24,
+   "srcIn": 4.5,
+   "srcOut": 5.3,
+   "trans": "punch",
+   "interp": false,
+   "y": 110,
+   "scale": 1.13
+  },
+  {
+   "id": "b08",
+   "source": "m3.mp4",
+   "from": 174,
+   "frames": 22,
+   "srcIn": 1.0,
+   "srcOut": 1.7,
+   "trans": "punch",
+   "interp": false
+  },
+  {
+   "id": "b09",
+   "source": "m10.mp4",
+   "from": 196,
+   "frames": 18,
+   "srcIn": 4.1,
+   "srcOut": 4.7,
+   "trans": "punch",
+   "interp": false
+  },
+  {
+   "id": "b10",
+   "source": "m28.mp4",
+   "from": 214,
+   "frames": 28,
+   "srcIn": 5.4,
+   "srcOut": 6.4,
+   "trans": "punch",
+   "interp": false
+  },
+  {
+   "id": "b11",
+   "source": "m24.mp4",
+   "from": 242,
+   "frames": 25,
+   "srcIn": 0.2,
+   "srcOut": 1.2,
+   "trans": "whip",
+   "interp": false
+  },
+  {
+   "id": "b12",
+   "source": "m24.mp4",
+   "from": 267,
+   "frames": 33,
+   "srcIn": 5.5,
+   "srcOut": 6.8,
+   "trans": "impact",
+   "interp": false
+  },
+  {
+   "id": "b13",
+   "source": "r-jacket.mp4",
+   "from": 300,
+   "frames": 23,
+   "srcIn": 5.0,
+   "srcOut": 5.7,
+   "trans": "impact",
+   "interp": false
+  },
+  {
+   "id": "b14",
+   "source": "p-cap.mp4",
+   "from": 323,
+   "frames": 17,
+   "srcIn": 0.0,
+   "srcOut": 0.6,
+   "trans": "punch",
+   "interp": false,
+   "y": 50,
+   "scale": 1.07
+  },
+  {
+   "id": "b15",
+   "source": "r-bag.mp4",
+   "from": 340,
+   "frames": 21,
+   "srcIn": 0.3,
+   "srcOut": 1.0,
+   "trans": "punch",
+   "interp": false,
+   "y": 50,
+   "scale": 1.07
+  },
+  {
+   "id": "b16",
+   "source": "m25.mp4",
+   "from": 361,
+   "frames": 27,
+   "srcIn": 0.0,
+   "srcOut": 0.85,
+   "trans": "punch",
+   "interp": true
+  },
+  {
+   "id": "b17",
+   "source": "m26.mp4",
+   "from": 388,
+   "frames": 11,
+   "srcIn": 0.1,
+   "srcOut": 0.5,
+   "trans": "cut",
+   "interp": false
+  },
+  {
+   "id": "b18",
+   "source": "m21.mp4",
+   "from": 399,
+   "frames": 16,
+   "srcIn": 0.2,
+   "srcOut": 0.6,
+   "trans": "cut",
+   "interp": false
+  },
+  {
+   "id": "b19",
+   "source": "r-jacket.mp4",
+   "from": 415,
+   "frames": 47,
+   "srcIn": 6.4,
+   "srcOut": 7.9,
+   "trans": "impact",
+   "interp": false,
+   "drift": [
+    1.0,
+    1.08
+   ]
+  }
+ ],
+ "desk": [],
+ "text": [
+  {
+   "type": "slam",
+   "from": 0,
+   "to": 44,
+   "text": "YOUR LOGO",
+   "size": 150,
+   "top": 270,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 45,
+   "to": 74,
+   "text": "PRINT?",
+   "size": 190,
+   "top": 270,
+   "sub": "MORE THAN ANOTHER"
+  },
+  {
+   "type": "slam",
+   "from": 76,
+   "to": 124,
+   "text": "CUSTOM PATCH.",
+   "size": 140,
+   "top": 270,
+   "sub": "MAKE IT A"
+  },
+  {
+   "type": "slam",
+   "from": 125,
+   "to": 149,
+   "text": "PVC.",
+   "size": 230,
+   "top": 270,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 151,
+   "to": 173,
+   "text": "EMBROIDERY.",
+   "size": 130,
+   "top": 270,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 175,
+   "to": 195,
+   "text": "CHENILLE.",
+   "size": 160,
+   "top": 270,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 197,
+   "to": 213,
+   "text": "WOVEN.",
+   "size": 190,
+   "top": 270,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 215,
+   "to": 241,
+   "text": "LEATHER.",
+   "size": 170,
+   "top": 270,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 243,
+   "to": 298,
+   "text": "TO LIFE.",
+   "size": 190,
+   "top": 270,
+   "sub": "BRING YOUR DESIGN"
+  },
+  {
+   "type": "slam",
+   "from": 304,
+   "to": 322,
+   "text": "JACKETS.",
+   "size": 170,
+   "top": 270,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 324,
+   "to": 339,
+   "text": "CAPS.",
+   "size": 210,
+   "top": 270,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 340,
+   "to": 360,
+   "text": "BAGS.",
+   "size": 210,
+   "top": 270,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 362,
+   "to": 388,
+   "text": "UNIFORMS.",
+   "size": 160,
+   "top": 270,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 416,
+   "to": 460,
+   "text": "BIG STATEMENT.",
+   "size": 130,
+   "top": 270,
+   "sub": "SMALL DETAILS"
+  }
+ ],
+ "reveal": {
+  "from": 462,
+  "to": 506,
+  "lines": []
+ },
+ "card": {
+  "from": 506,
+  "lines": [
+   [
+    [
+     "CUSTOM",
+     4
+    ],
+    [
+     "PATCHES.",
+     10
+    ]
+   ],
+   [
+    [
+     "YOUR",
+     19
+    ],
+    [
+     "WAY.",
+     25,
+     true
+    ]
+   ]
+  ],
+  "cta": "GET YOUR QUOTE TODAY",
+  "ctaAt": 84,
+  "urlAt": 94,
+  "size": 90
+ },
+ "capsOff": [
+  [
+   462,
+   690
+  ]
+ ],
+ "flashes": [
+  75,
+  125,
+  300,
+  415
+ ],
+ "shakes": [
+  75,
+  125,
+  300,
+  415
+ ],
+ "music": [
+  [
+   0.0,
+   2.5,
+   "hook"
+  ],
+  [
+   2.5,
+   8.05,
+   "drop"
+  ],
+  [
+   8.05,
+   10.0,
+   "groove"
+  ],
+  [
+   10.0,
+   15.4,
+   "drop2"
+  ],
+  [
+   15.4,
+   16.85,
+   "reveal"
+  ],
+  [
+   16.85,
+   23.0,
+   "outro"
+  ]
+ ],
+ "foley": {
+  "b02": "cap",
+  "b05": "pvc",
+  "b06": "pvc",
+  "b07": "handle",
+  "b08": "brush",
+  "b09": "fabric",
+  "b10": "leather",
+  "b11": "paper",
+  "b12": "machine",
+  "b13": "fabric",
+  "b14": "cap",
+  "b15": "fabric",
+  "b16": "fabric",
+  "b19": "fabric"
+ },
+ "drops": [
+  2.5,
+  10.0,
+  15.4
+ ]
+}

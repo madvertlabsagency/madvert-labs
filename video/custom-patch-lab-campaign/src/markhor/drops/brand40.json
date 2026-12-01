@@ -1,0 +1,692 @@
+{
+ "fps": 30,
+ "durationInFrames": 1146,
+ "style": "premium",
+ "vo": "brand",
+ "voPath": "assets/source/markhor/drops/audio/vo-brand.mp3",
+ "voFile": "mk-brand40",
+ "shots": [
+  {
+   "id": "a01",
+   "source": "p-hand.mp4",
+   "from": 0,
+   "frames": 69,
+   "srcIn": 0.3,
+   "srcOut": 2.3,
+   "trans": "cut",
+   "interp": false,
+   "y": 110,
+   "scale": 1.13,
+   "drift": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "id": "a02",
+   "source": "r-hand.mp4",
+   "from": 69,
+   "frames": 80,
+   "srcIn": 2.6,
+   "srcOut": 4.8,
+   "trans": "impact",
+   "interp": false,
+   "y": 110,
+   "scale": 1.13,
+   "drift": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "id": "a03",
+   "source": "p-jacket.mp4",
+   "from": 149,
+   "frames": 45,
+   "srcIn": 4.0,
+   "srcOut": 5.4,
+   "trans": "impact",
+   "interp": false,
+   "drift": [
+    1.5,
+    1.1
+   ],
+   "origin": {
+    "x": 540,
+    "y": 860
+   }
+  },
+  {
+   "id": "a04",
+   "source": "r-jacket.mp4",
+   "from": 194,
+   "frames": 54,
+   "srcIn": 5.0,
+   "srcOut": 6.8,
+   "trans": "whip",
+   "interp": false,
+   "drift": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "id": "a05",
+   "source": "p-cap.mp4",
+   "from": 248,
+   "frames": 25,
+   "srcIn": 0.0,
+   "srcOut": 0.8,
+   "trans": "punch",
+   "interp": false,
+   "y": 50,
+   "scale": 1.07
+  },
+  {
+   "id": "a06",
+   "source": "r-cap.mp4",
+   "from": 273,
+   "frames": 29,
+   "srcIn": 3.7,
+   "srcOut": 4.7,
+   "trans": "whip",
+   "interp": false,
+   "y": 50,
+   "scale": 1.07,
+   "drift": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "id": "a07",
+   "source": "m25.mp4",
+   "from": 302,
+   "frames": 36,
+   "srcIn": 0.0,
+   "srcOut": 0.85,
+   "trans": "punch",
+   "interp": true,
+   "drift": [
+    1.05,
+    1.0
+   ]
+  },
+  {
+   "id": "a08",
+   "source": "m22.mp4",
+   "from": 338,
+   "frames": 61,
+   "srcIn": 5.5,
+   "srcOut": 7.5,
+   "trans": "zoom",
+   "interp": false,
+   "drift": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "id": "a09",
+   "source": "p-bag.mp4",
+   "from": 399,
+   "frames": 55,
+   "srcIn": 0.0,
+   "srcOut": 1.8,
+   "trans": "impact",
+   "interp": false,
+   "y": 110,
+   "scale": 1.13
+  },
+  {
+   "id": "a10",
+   "source": "r-hand.mp4",
+   "from": 454,
+   "frames": 45,
+   "srcIn": 4.2,
+   "srcOut": 5.7,
+   "trans": "punch",
+   "interp": false,
+   "y": 110,
+   "scale": 1.13
+  },
+  {
+   "id": "a11",
+   "source": "m3.mp4",
+   "from": 499,
+   "frames": 19,
+   "srcIn": 0.6,
+   "srcOut": 1.3,
+   "trans": "punch",
+   "interp": false
+  },
+  {
+   "id": "a12",
+   "source": "m10.mp4",
+   "from": 518,
+   "frames": 20,
+   "srcIn": 4.1,
+   "srcOut": 4.9,
+   "trans": "punch",
+   "interp": false
+  },
+  {
+   "id": "a13",
+   "source": "m20.mp4",
+   "from": 538,
+   "frames": 37,
+   "srcIn": 5.5,
+   "srcOut": 6.4,
+   "trans": "punch",
+   "interp": false
+  },
+  {
+   "id": "a14",
+   "source": "m23.mp4",
+   "from": 575,
+   "frames": 62,
+   "srcIn": 5.4,
+   "srcOut": 7.6,
+   "trans": "dissolve",
+   "interp": false,
+   "drift": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "id": "a15",
+   "source": "m22.mp4",
+   "from": 637,
+   "frames": 34,
+   "srcIn": 1.4,
+   "srcOut": 2.5,
+   "trans": "whip",
+   "interp": false
+  },
+  {
+   "id": "a16",
+   "source": "m3.mp4",
+   "from": 671,
+   "frames": 33,
+   "srcIn": 5.5,
+   "srcOut": 6.7,
+   "trans": "whip",
+   "interp": false
+  },
+  {
+   "id": "a17",
+   "source": "m22.mp4",
+   "from": 704,
+   "frames": 30,
+   "srcIn": 2.75,
+   "srcOut": 3.8,
+   "trans": "whip",
+   "interp": false
+  },
+  {
+   "id": "a18",
+   "source": "m6.mp4",
+   "from": 734,
+   "frames": 43,
+   "srcIn": 0.2,
+   "srcOut": 1.8,
+   "trans": "slide",
+   "interp": false
+  },
+  {
+   "id": "a19",
+   "source": "m26.mp4",
+   "from": 777,
+   "frames": 25,
+   "srcIn": 0.1,
+   "srcOut": 1.0,
+   "trans": "punch",
+   "interp": false
+  },
+  {
+   "id": "a20",
+   "source": "m29.mp4",
+   "from": 802,
+   "frames": 30,
+   "srcIn": 0.1,
+   "srcOut": 1.2,
+   "trans": "dissolve",
+   "interp": false
+  },
+  {
+   "id": "a21",
+   "source": "m1.mp4",
+   "from": 832,
+   "frames": 30,
+   "srcIn": 2.5,
+   "srcOut": 3.7,
+   "trans": "cut",
+   "interp": false
+  },
+  {
+   "id": "a22",
+   "source": "m24.mp4",
+   "from": 862,
+   "frames": 24,
+   "srcIn": 2.8,
+   "srcOut": 3.7,
+   "trans": "cut",
+   "interp": false
+  },
+  {
+   "id": "a23",
+   "source": "p-jacket.mp4",
+   "from": 886,
+   "frames": 59,
+   "srcIn": 6.0,
+   "srcOut": 7.9,
+   "trans": "impact",
+   "interp": true,
+   "drift": [
+    1.0,
+    1.1
+   ]
+  }
+ ],
+ "desk": [],
+ "text": [
+  {
+   "type": "head",
+   "from": 0,
+   "to": 68,
+   "top": 260,
+   "size": 100,
+   "lines": [
+    [
+     {
+      "t": "STILL",
+      "at": 2,
+      "hi": false
+     },
+     {
+      "t": "PRINTING",
+      "at": 9,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "YOUR",
+      "at": 20,
+      "hi": false
+     },
+     {
+      "t": "BRAND?",
+      "at": 23,
+      "hi": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "head",
+   "from": 69,
+   "to": 148,
+   "top": 250,
+   "size": 96,
+   "lines": [
+    [
+     {
+      "t": "SOMETHING",
+      "at": 80,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "PEOPLE",
+      "at": 91,
+      "hi": false
+     },
+     {
+      "t": "CAN",
+      "at": 100,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "FEEL.",
+      "at": 120,
+      "hi": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "label",
+   "from": 194,
+   "to": 248,
+   "text": "JACKETS"
+  },
+  {
+   "type": "label",
+   "from": 248,
+   "to": 302,
+   "text": "CAPS"
+  },
+  {
+   "type": "label",
+   "from": 302,
+   "to": 337,
+   "text": "UNIFORMS"
+  },
+  {
+   "type": "head",
+   "from": 338,
+   "to": 398,
+   "top": 260,
+   "size": 92,
+   "lines": [
+    [
+     {
+      "t": "A",
+      "at": 338,
+      "hi": false
+     },
+     {
+      "t": "BRAND",
+      "at": 339,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "PEOPLE",
+      "at": 352,
+      "hi": false
+     },
+     {
+      "t": "RECOGNIZE.",
+      "at": 362,
+      "hi": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "material",
+   "from": 415,
+   "to": 454,
+   "text": "PVC",
+   "idx": 1,
+   "of": 5
+  },
+  {
+   "type": "material",
+   "from": 454,
+   "to": 498,
+   "text": "EMBROIDERED",
+   "idx": 2,
+   "of": 5
+  },
+  {
+   "type": "material",
+   "from": 499,
+   "to": 517,
+   "text": "CHENILLE",
+   "idx": 3,
+   "of": 5
+  },
+  {
+   "type": "material",
+   "from": 518,
+   "to": 538,
+   "text": "WOVEN",
+   "idx": 4,
+   "of": 5
+  },
+  {
+   "type": "material",
+   "from": 538,
+   "to": 574,
+   "text": "LEATHER",
+   "idx": 5,
+   "of": 5
+  },
+  {
+   "type": "head",
+   "from": 575,
+   "to": 635,
+   "top": 260,
+   "size": 92,
+   "lines": [
+    [
+     {
+      "t": "A",
+      "at": 581,
+      "hi": false
+     },
+     {
+      "t": "FINISH",
+      "at": 582,
+      "hi": false
+     },
+     {
+      "t": "FOR",
+      "at": 594,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "EVERY",
+      "at": 602,
+      "hi": false
+     },
+     {
+      "t": "IDEA.",
+      "at": 612,
+      "hi": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "label",
+   "from": 641,
+   "to": 670,
+   "text": "STREETWEAR LABELS"
+  },
+  {
+   "type": "label",
+   "from": 671,
+   "to": 704,
+   "text": "SPORTS TEAMS"
+  },
+  {
+   "type": "label",
+   "from": 704,
+   "to": 733,
+   "text": "BUSINESSES"
+  },
+  {
+   "type": "label",
+   "from": 734,
+   "to": 776,
+   "text": "CREATORS"
+  },
+  {
+   "type": "head",
+   "from": 802,
+   "to": 885,
+   "top": 260,
+   "size": 110,
+   "lines": [
+    [
+     {
+      "t": "THE",
+      "at": 809,
+      "hi": false
+     },
+     {
+      "t": "RIGHT",
+      "at": 812,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "PATCH.",
+      "at": 821,
+      "hi": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "head",
+   "from": 886,
+   "to": 944,
+   "top": 260,
+   "size": 96,
+   "lines": [
+    [
+     {
+      "t": "PART",
+      "at": 901,
+      "hi": false
+     },
+     {
+      "t": "OF",
+      "at": 909,
+      "hi": false
+     },
+     {
+      "t": "YOUR",
+      "at": 911,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "IDENTITY.",
+      "at": 916,
+      "hi": true
+     }
+    ]
+   ]
+  }
+ ],
+ "reveal": {
+  "from": 945,
+  "to": 989,
+  "lines": []
+ },
+ "card": {
+  "from": 989,
+  "lines": [
+   [
+    [
+     "YOUR",
+     12
+    ],
+    [
+     "DESIGN.",
+     15,
+     true
+    ]
+   ],
+   [
+    [
+     "OUR",
+     31
+    ],
+    [
+     "CRAFT.",
+     38,
+     true
+    ]
+   ]
+  ],
+  "cta": "GET YOUR CUSTOM PATCH QUOTE",
+  "ctaAt": 55,
+  "urlAt": 65,
+  "size": 130
+ },
+ "capsOff": [
+  [
+   0,
+   148
+  ],
+  [
+   945,
+   1146
+  ]
+ ],
+ "flashes": [],
+ "shakes": [],
+ "music": [
+  [
+   0.0,
+   4.98,
+   "intro"
+  ],
+  [
+   4.98,
+   13.3,
+   "groove"
+  ],
+  [
+   13.3,
+   19.18,
+   "drop"
+  ],
+  [
+   19.18,
+   26.75,
+   "drop2"
+  ],
+  [
+   26.75,
+   31.5,
+   "half"
+  ],
+  [
+   31.5,
+   32.95,
+   "reveal"
+  ],
+  [
+   32.95,
+   38.2,
+   "outro"
+  ]
+ ],
+ "foley": {
+  "a01": "pvc",
+  "a02": "handle",
+  "a03": "fabric",
+  "a04": "fabric",
+  "a05": "cap",
+  "a06": "cap",
+  "a07": "fabric",
+  "a08": "fabric",
+  "a09": "pvc",
+  "a10": "handle",
+  "a11": "brush",
+  "a12": "fabric",
+  "a13": "leather",
+  "a14": "paper",
+  "a15": "fabric",
+  "a16": "fabric",
+  "a17": "fabric",
+  "a18": "paper",
+  "a19": "machine",
+  "a20": "machine",
+  "a21": "machine",
+  "a22": "machine",
+  "a23": "fabric"
+ },
+ "drops": [
+  4.98,
+  13.3,
+  31.5
+ ]
+}

@@ -1,0 +1,373 @@
+{
+ "fps": 30,
+ "durationInFrames": 540,
+ "style": "aggressive",
+ "bpm": 120,
+ "vo": null,
+ "voFile": "mk-racing18",
+ "shots": [
+  {
+   "id": "r01",
+   "source": "r-hand.mp4",
+   "from": 0,
+   "frames": 45,
+   "srcIn": 0.2,
+   "srcOut": 1.75,
+   "trans": "cut",
+   "interp": false,
+   "y": 110,
+   "scale": 1.13,
+   "drift": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "id": "r02",
+   "source": "r-hand.mp4",
+   "from": 45,
+   "frames": 30,
+   "srcIn": 2.6,
+   "srcOut": 3.8,
+   "trans": "zoom",
+   "interp": false,
+   "y": 110,
+   "scale": 1.13,
+   "drift": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "id": "r03",
+   "source": "r-hand.mp4",
+   "from": 75,
+   "frames": 15,
+   "srcIn": 5.0,
+   "srcOut": 5.6,
+   "trans": "punch",
+   "interp": false,
+   "scale": 1.15
+  },
+  {
+   "id": "r04",
+   "source": "r-jacket.mp4",
+   "from": 90,
+   "frames": 30,
+   "srcIn": 3.5,
+   "srcOut": 4.5,
+   "trans": "impact",
+   "interp": false,
+   "drift": [
+    1.6,
+    1.12
+   ],
+   "origin": {
+    "x": 560,
+    "y": 860
+   }
+  },
+  {
+   "id": "r05",
+   "source": "r-jacket.mp4",
+   "from": 120,
+   "frames": 30,
+   "srcIn": 4.5,
+   "srcOut": 5.5,
+   "trans": "punch",
+   "interp": false,
+   "y": 60,
+   "scale": 1.06
+  },
+  {
+   "id": "r06",
+   "source": "r-jacket.mp4",
+   "from": 150,
+   "frames": 60,
+   "srcIn": 5.5,
+   "srcOut": 7.9,
+   "trans": "zoom",
+   "interp": true,
+   "drift": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "id": "r07",
+   "source": "r-cap.mp4",
+   "from": 210,
+   "frames": 30,
+   "srcIn": 0.0,
+   "srcOut": 1.0,
+   "trans": "impact",
+   "interp": false,
+   "drift": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "id": "r08",
+   "source": "r-cap.mp4",
+   "from": 240,
+   "frames": 30,
+   "srcIn": 3.7,
+   "srcOut": 4.7,
+   "trans": "whip",
+   "interp": false
+  },
+  {
+   "id": "r09",
+   "source": "r-cap2.mp4",
+   "from": 270,
+   "frames": 15,
+   "srcIn": 4.0,
+   "srcOut": 4.5,
+   "trans": "punch",
+   "interp": false,
+   "scale": 1.1
+  },
+  {
+   "id": "r10",
+   "source": "r-cap.mp4",
+   "from": 285,
+   "frames": 45,
+   "srcIn": 5.5,
+   "srcOut": 7.2,
+   "trans": "zoom",
+   "interp": false,
+   "drift": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "id": "r11",
+   "source": "r-bag.mp4",
+   "from": 330,
+   "frames": 30,
+   "srcIn": 0.0,
+   "srcOut": 1.0,
+   "trans": "impact",
+   "interp": false,
+   "drift": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "id": "r12",
+   "source": "r-jacket.mp4",
+   "from": 360,
+   "frames": 8,
+   "srcIn": 7.0,
+   "srcOut": 7.3,
+   "trans": "cut",
+   "interp": false,
+   "scale": 1.2
+  },
+  {
+   "id": "r13",
+   "source": "r-cap.mp4",
+   "from": 368,
+   "frames": 7,
+   "srcIn": 6.0,
+   "srcOut": 6.3,
+   "trans": "cut",
+   "interp": false,
+   "scale": 1.15
+  },
+  {
+   "id": "r14",
+   "source": "r-hand.mp4",
+   "from": 375,
+   "frames": 7,
+   "srcIn": 6.5,
+   "srcOut": 6.8,
+   "trans": "cut",
+   "interp": false,
+   "scale": 1.1
+  },
+  {
+   "id": "r15",
+   "source": "r-bagstill.mp4",
+   "from": 382,
+   "frames": 68,
+   "srcIn": 0.0,
+   "srcOut": 3.0,
+   "trans": "zoom",
+   "interp": false,
+   "drift": [
+    1.12,
+    1.0
+   ],
+   "origin": {
+    "x": 540,
+    "y": 800
+   }
+  }
+ ],
+ "desk": [],
+ "text": [
+  {
+   "type": "head",
+   "from": 4,
+   "to": 44,
+   "top": 270,
+   "size": 110,
+   "lines": [
+    [
+     {
+      "t": "SMALL",
+      "at": 6,
+      "hi": false
+     },
+     {
+      "t": "DETAILS.",
+      "at": 15,
+      "hi": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "head",
+   "from": 45,
+   "to": 74,
+   "top": 270,
+   "size": 110,
+   "lines": [
+    [
+     {
+      "t": "BIG",
+      "at": 46,
+      "hi": false
+     },
+     {
+      "t": "IMPACT.",
+      "at": 57,
+      "hi": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "slam",
+   "from": 120,
+   "to": 208,
+   "text": "JACKET.",
+   "size": 170,
+   "top": 240,
+   "sub": "ON YOUR"
+  },
+  {
+   "type": "slam",
+   "from": 382,
+   "to": 448,
+   "text": "BACKPACK.",
+   "size": 150,
+   "top": 240,
+   "sub": "ON YOUR"
+  }
+ ],
+ "card": {
+  "from": 450,
+  "lines": [
+   [
+    [
+     "CUSTOM",
+     -270
+    ],
+    [
+     "PATCHES.",
+     -210
+    ]
+   ],
+   [
+    [
+     "YOUR",
+     -150
+    ],
+    [
+     "WAY.",
+     -90,
+     true
+    ]
+   ]
+  ],
+  "cta": "GET YOUR QUOTE TODAY",
+  "ctaAt": 22,
+  "urlAt": 32,
+  "size": 90
+ },
+ "flashes": [
+  90,
+  210,
+  330
+ ],
+ "shakes": [
+  90,
+  210,
+  330,
+  450
+ ],
+ "music": [
+  [
+   0.0,
+   3.0,
+   "tension"
+  ],
+  [
+   3.0,
+   7.0,
+   "drop"
+  ],
+  [
+   7.0,
+   11.0,
+   "hook"
+  ],
+  [
+   11.0,
+   14.0,
+   "drop2"
+  ],
+  [
+   14.0,
+   15.0,
+   "build"
+  ],
+  [
+   15.0,
+   18.0,
+   "outro"
+  ]
+ ],
+ "drops": [
+  3.0,
+  15.0
+ ],
+ "doofs": [
+  3.0,
+  7.0,
+  11.0,
+  15.0
+ ],
+ "chops": [
+  7.0,
+  9.0
+ ],
+ "foley": {
+  "r01": "handle",
+  "r02": "handle",
+  "r04": "fabric",
+  "r05": "fabric",
+  "r06": "fabric",
+  "r07": "cap",
+  "r08": "cap",
+  "r10": "cap",
+  "r11": "fabric",
+  "r15": "fabric"
+ }
+}

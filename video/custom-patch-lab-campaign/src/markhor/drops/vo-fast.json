@@ -1,0 +1,310 @@
+{
+ "source": "assets/source/markhor/drops/audio/vo-fast.mp3",
+ "duration": 20.506,
+ "phrases": [
+  {
+   "text": "Your logo deserves more than another print.",
+   "start": 0.07,
+   "end": 2.21,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Your",
+     "start": 0.07,
+     "end": 0.2
+    },
+    {
+     "w": "logo",
+     "start": 0.2,
+     "end": 0.54
+    },
+    {
+     "w": "deserves",
+     "start": 0.54,
+     "end": 0.98
+    },
+    {
+     "w": "more",
+     "start": 0.98,
+     "end": 1.32
+    },
+    {
+     "w": "than",
+     "start": 1.32,
+     "end": 1.49
+    },
+    {
+     "w": "another",
+     "start": 1.49,
+     "end": 1.81
+    },
+    {
+     "w": "print.",
+     "start": 1.81,
+     "end": 2.21
+    }
+   ]
+  },
+  {
+   "text": "Make it a custom patch.",
+   "start": 2.55,
+   "end": 3.76,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Make",
+     "start": 2.55,
+     "end": 2.75
+    },
+    {
+     "w": "it",
+     "start": 2.75,
+     "end": 2.83
+    },
+    {
+     "w": "a",
+     "start": 2.83,
+     "end": 2.88
+    },
+    {
+     "w": "custom",
+     "start": 2.88,
+     "end": 3.28
+    },
+    {
+     "w": "patch.",
+     "start": 3.28,
+     "end": 3.76
+    }
+   ]
+  },
+  {
+   "text": "PVC, embroidery, chenille, woven or leather.",
+   "start": 4.18,
+   "end": 7.75,
+   "method": "measured",
+   "words": [
+    {
+     "w": "PVC,",
+     "start": 4.18,
+     "end": 5.0200000000000005
+    },
+    {
+     "w": "embroidery,",
+     "start": 5.04,
+     "end": 5.800000000000001
+    },
+    {
+     "w": "chenille,",
+     "start": 5.82,
+     "end": 6.54
+    },
+    {
+     "w": "woven",
+     "start": 6.56,
+     "end": 7.140000000000001
+    },
+    {
+     "w": "or",
+     "start": 7.16,
+     "end": 7.28
+    },
+    {
+     "w": "leather.",
+     "start": 7.3,
+     "end": 7.75
+    }
+   ]
+  },
+  {
+   "text": "Bring your design to life.",
+   "start": 8.1,
+   "end": 9.52,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Bring",
+     "start": 8.1,
+     "end": 8.38
+    },
+    {
+     "w": "your",
+     "start": 8.38,
+     "end": 8.5
+    },
+    {
+     "w": "design",
+     "start": 8.5,
+     "end": 8.93
+    },
+    {
+     "w": "to",
+     "start": 8.93,
+     "end": 9.05
+    },
+    {
+     "w": "life.",
+     "start": 9.05,
+     "end": 9.52
+    }
+   ]
+  },
+  {
+   "text": "On jackets, caps, bags, and uniforms.",
+   "start": 10.0,
+   "end": 12.73,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "On",
+     "start": 10.0,
+     "end": 10.15
+    },
+    {
+     "w": "jackets,",
+     "start": 10.15,
+     "end": 10.79
+    },
+    {
+     "w": "caps,",
+     "start": 10.79,
+     "end": 11.35
+    },
+    {
+     "w": "bags,",
+     "start": 11.35,
+     "end": 11.88
+    },
+    {
+     "w": "and",
+     "start": 11.88,
+     "end": 12.07
+    },
+    {
+     "w": "uniforms.",
+     "start": 12.07,
+     "end": 12.73
+    }
+   ]
+  },
+  {
+   "text": "Small details make a big statement.",
+   "start": 12.99,
+   "end": 14.97,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Small",
+     "start": 12.99,
+     "end": 13.32
+    },
+    {
+     "w": "details",
+     "start": 13.32,
+     "end": 13.86
+    },
+    {
+     "w": "make",
+     "start": 13.86,
+     "end": 14.06
+    },
+    {
+     "w": "a",
+     "start": 14.06,
+     "end": 14.15
+    },
+    {
+     "w": "big",
+     "start": 14.15,
+     "end": 14.53
+    },
+    {
+     "w": "statement.",
+     "start": 14.53,
+     "end": 14.97
+    }
+   ]
+  },
+  {
+   "text": "Markhor Patches.",
+   "start": 15.52,
+   "end": 16.52,
+   "method": "measured",
+   "words": [
+    {
+     "w": "Markhor",
+     "start": 15.52,
+     "end": 15.92
+    },
+    {
+     "w": "Patches.",
+     "start": 15.94,
+     "end": 16.52
+    }
+   ]
+  },
+  {
+   "text": "Click below, share your design, and request your custom quote today.",
+   "start": 16.91,
+   "end": 20.29,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Click",
+     "start": 16.91,
+     "end": 17.1
+    },
+    {
+     "w": "below,",
+     "start": 17.1,
+     "end": 17.7
+    },
+    {
+     "w": "share",
+     "start": 17.7,
+     "end": 17.97
+    },
+    {
+     "w": "your",
+     "start": 17.97,
+     "end": 18.08
+    },
+    {
+     "w": "design,",
+     "start": 18.08,
+     "end": 18.61
+    },
+    {
+     "w": "and",
+     "start": 18.61,
+     "end": 18.78
+    },
+    {
+     "w": "request",
+     "start": 18.78,
+     "end": 19.19
+    },
+    {
+     "w": "your",
+     "start": 19.19,
+     "end": 19.29
+    },
+    {
+     "w": "custom",
+     "start": 19.29,
+     "end": 19.66
+    },
+    {
+     "w": "quote",
+     "start": 19.66,
+     "end": 19.92
+    },
+    {
+     "w": "today.",
+     "start": 19.92,
+     "end": 20.29
+    }
+   ]
+  }
+ ]
+}
