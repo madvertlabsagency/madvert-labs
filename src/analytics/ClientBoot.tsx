@@ -69,9 +69,9 @@ export function ClientBoot() {
     const onClick = (ev: MouseEvent) => {
       const link = (ev.target as HTMLElement | null)?.closest<HTMLAnchorElement>("a[href]");
       const href = link?.getAttribute("href") ?? "";
-      if (/^(https?:\/\/)?(wa\.me|api\.whatsapp\.com|chat\.whatsapp\.com)/i.test(href)) track("whatsapp_click", { href, page: window.location.pathname });
-      if (href.startsWith("mailto:")) track("email_click", { href, page: window.location.pathname });
       const el = (ev.target as HTMLElement | null)?.closest<HTMLElement>("[data-track]");
+      if (el?.dataset.track !== "whatsapp_click" && /^(https?:\/\/)?(wa\.me|api\.whatsapp\.com|chat\.whatsapp\.com)/i.test(href)) track("whatsapp_click", { href, page: window.location.pathname });
+      if (el?.dataset.track !== "email_click" && href.startsWith("mailto:")) track("email_click", { href, page: window.location.pathname });
       if (!el) return;
       const event = el.dataset.track as AnalyticsEvent;
       const label = el.dataset.trackLabel ?? el.textContent?.trim() ?? "";

@@ -13,6 +13,7 @@
  */
 
 import { october2026Articles } from "./articles-2026-10";
+import { december2026Articles } from "./articles-2026-12";
 import { november2026Articles } from "./articles-2026-11";
 
 export type ArticleBlock =
@@ -59,7 +60,8 @@ export type Article = {
   eyebrow: string;
   /** Direct answer under the H1: 2–4 self-contained sentences, one string per paragraph. */
   answer: string[];
-  author: "founder";
+  author: "founder" | "organization";
+  cover?: { src: string; alt: string };
   datePublished: string;
   dateModified: string;
   /** Breadcrumb trail after Home, ending with this page. Defaults to Insights → title. */
@@ -1458,7 +1460,7 @@ const allArticles: Article[] = [
 ];
 
 /** Published articles only. Every route, list, sitemap and feed reads from this. */
-export const articles: Article[] = [...allArticles, ...october2026Articles, ...november2026Articles].filter((a) => a.status !== "draft");
+export const articles: Article[] = [...allArticles, ...october2026Articles, ...november2026Articles, ...december2026Articles].filter((a) => a.status !== "draft");
 
 export function getArticle(slug: string) {
   return articles.find((a) => a.slug === slug);

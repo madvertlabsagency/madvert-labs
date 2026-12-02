@@ -1,4 +1,5 @@
 import { TopicLinks } from "@/components/seo/TopicLinks";
+import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { fallbackCaseStudies } from "@/cms/fallback";
@@ -154,10 +155,10 @@ export function ArticleTemplate({
               <p className="sp-byline mt-6">
                 <span>
                   By{" "}
-                  <Link href={founder.path} rel="author">
-                    {founder.name}
+                  <Link href={a.author === "founder" ? founder.path : "/about"} rel="author">
+                    {a.author === "founder" ? founder.name : organization.name}
                   </Link>
-                  , {role}
+                  {a.author === "founder" ? `, ${role}` : ""}
                 </span>
                 <span aria-hidden="true" className="hidden sm:inline">·</span>
                 <span>
@@ -173,6 +174,12 @@ export function ArticleTemplate({
           </div>
         </header>
 
+        {a.cover && (
+          <div className="container-x mb-8">
+            <Image src={a.cover.src} alt={a.cover.alt} width={1280} height={720}
+              sizes="(max-width: 768px) 100vw, 860px" className="h-auto w-full max-w-[860px] rounded-2xl" />
+          </div>
+        )}
         {afterAnswer ? (
           <div className="relative pb-6">
             <div className="container-x">{afterAnswer}</div>
@@ -314,13 +321,13 @@ export function ArticleTemplate({
             "@type": "Article",
             headline: a.title,
             description: a.description,
-            author: { "@id": `${site.url}/#founder` },
+            author: { "@id": `${site.url}/#${a.author === "founder" ? "founder" : "organization"}` },
             publisher: { "@id": `${site.url}/#organization` },
             datePublished: a.datePublished,
             dateModified: a.dateModified,
             mainEntityOfPage: { "@type": "WebPage", "@id": url },
             url,
-            image: absoluteUrl(ogImageUrl(a.metaTitle, path)),
+            image: absoluteUrl(a.cover?.src ?? ogImageUrl(a.metaTitle, path)),
             inLanguage: "en",
             citation: a.sources?.length ? a.sources.map((src) => ({ "@type": "CreativeWork", name: src.title, url: src.url, publisher: { "@type": "Organization", name: src.publisher } })) : undefined,
           }}

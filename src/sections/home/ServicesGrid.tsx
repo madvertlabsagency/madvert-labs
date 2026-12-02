@@ -10,10 +10,10 @@ import "@/styles/service-cards.css";
 type Svc = { key: string; title: string; headline: string; body: string; href: string; visual: ServiceVisualKey };
 
 const services: Svc[] = [
-  { key: "meta", title: "Meta Ads Lead Generation", headline: "Turn Paid Attention Into Qualified Opportunities.", body: "Campaigns, creative, funnels and qualification designed around better lead quality.", href: "/services/client-acquisition#paid-acquisition", visual: "meta" },
-  { key: "google", title: "Google Ads Lead Generation", headline: "Capture Demand When Buyers Are Already Searching.", body: "High intent search campaigns connected to conversion focused landing experiences.", href: "/services/client-acquisition#paid-acquisition", visual: "google" },
-  { key: "seo", title: "SEO", headline: "Build Demand You Don’t Have to Rent.", body: "Technical SEO, content, local visibility and authority designed to compound.", href: "/services/client-acquisition#organic", visual: "seo" },
-  { key: "ai-seo", title: "AI SEO", headline: "Be Discoverable Where Search Is Going Next.", body: "Improve visibility across AI assisted search and modern answer driven discovery.", href: "/services/client-acquisition#search-shift", visual: "ai" },
+  { key: "meta", title: "Meta Ads Lead Generation", headline: "Turn Paid Attention Into Qualified Opportunities.", body: "Campaigns, creative, funnels and qualification designed around better lead quality.", href: "/services/meta-ads", visual: "meta" },
+  { key: "google", title: "Google Ads Lead Generation", headline: "Capture Demand When Buyers Are Already Searching.", body: "High intent search campaigns connected to conversion focused landing experiences.", href: "/services/google-ads", visual: "google" },
+  { key: "seo", title: "SEO", headline: "Build Demand You Don’t Have to Rent.", body: "Technical SEO, content, local visibility and authority designed to compound.", href: "/services/seo", visual: "seo" },
+  { key: "ai-seo", title: "AI SEO", headline: "Be Discoverable Where Search Is Going Next.", body: "Improve visibility across AI assisted search and modern answer driven discovery.", href: "/services/ai-seo-aeo", visual: "ai" },
   { key: "development", title: "Full Stack Development", headline: "If Growth Needs a Tool, We Build the Tool.", body: "Websites, web apps, mobile apps, dashboards, portals and custom business systems.", href: "/services/tech-product-development", visual: "dev" },
   { key: "branding", title: "Branding", headline: "A Serious Business Should Look Like One.", body: "Brand identity, positioning and visual systems designed to make your business recognisable.", href: "/services/branding-marketing", visual: "brand" },
   { key: "short-form", title: "Short Form Video Editing", headline: "Earn the Next Second of Attention.", body: "Fast, polished short form content built for social feeds and modern audiences.", href: "/studios", visual: "short" },
