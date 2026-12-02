@@ -354,5 +354,430 @@ export const december2026Articles: Article[] = [
       "body": "Bring your acceptance rules and a blank CRM record. We can map who owns delivery, contact and reporting.",
       "label": "Book a Business Strategy Call"
     }
+  },
+  {
+    "slug": "local-seo-agency-service-area-brief",
+    "title": "What a Local SEO Agency Needs from a Service-Area Business",
+    "metaTitle": "Local SEO Agency Brief for Service-Area Businesses",
+    "description": "Use a dispatch-based brief to assess a local SEO agency, choose accurate service areas and measure which enquiries your team can actually fulfil.",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
+    "cover": {
+      "src": "/images/insights/local-seo-agency-service-area-brief.webp",
+      "alt": "Two metal pins mark service areas on a folded blue map."
+    },
+    "answer": [
+      "Before you hire a local SEO agency, give it the same territory rules your dispatcher uses. A business can receive more calls and still lose money if the extra enquiries come from neighbourhoods it cannot serve."
+    ],
+    "sections": [
+      {
+        "id": "step-1",
+        "label": "",
+        "title": "Start with the jobs your team can accept",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Take ten recent enquiries. Remove names and contact details, then write down the requested job, neighbourhood, day of the week and whether the team could take it. Keep the reason for each refusal. A repair crew may travel far for a full installation and decline the same trip for a minor callout. One circle drawn around the office hides that difference."
+          }
+        ]
+      },
+      {
+        "id": "step-2",
+        "label": "",
+        "title": "Turn dispatch decisions into a coverage brief",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Imagine an air-conditioning contractor based in Karachi. The owner can handle repairs nearby on weekdays and will send an installation crew farther away by appointment. Give the agency three sample calls and ask what a customer should see before tapping the phone number. Use the following as an illustration and substitute your real rules."
+          },
+          {
+            "type": "table",
+            "caption": "Illustrative dispatch decisions",
+            "rowHeader": "Request",
+            "columns": [
+              "Operations decision",
+              "Website information"
+            ],
+            "rows": [
+              {
+                "label": "Routine repair nearby",
+                "cells": [
+                  "Accept during working hours",
+                  "List repair hours and coverage."
+                ]
+              },
+              {
+                "label": "Installation farther away",
+                "cells": [
+                  "Review by appointment",
+                  "Ask for area and installation details."
+                ]
+              },
+              {
+                "label": "Emergency after closing",
+                "cells": [
+                  "Unavailable",
+                  "Display the next staffed contact window."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "step-3",
+        "label": "",
+        "title": "Check the profile and the website together",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Google distinguishes businesses that visit customers from those that also receive customers at a staffed location. Ask the agency to explain the profile setup that matches your operation. If customers cannot visit the address, follow Google’s service-area guidance about hiding it. Keep ownership with the business and provide the access the agency needs to manage it."
+          },
+          {
+            "type": "p",
+            "text": "Open the landing page on a phone. Can someone confirm territory, opening hours, supported job type and the next step before calling? If two neighbourhoods share all these answers, one clear coverage section may serve both. A separate page earns its place when travel rules, scheduling, completed work or buyer questions genuinely differ."
+          }
+        ]
+      },
+      {
+        "id": "step-4",
+        "label": "",
+        "title": "Judge the first month by dispatchable enquiries",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Have the person answering calls mark each enquiry as serviceable, outside territory, unsupported job or unclear. For example, 12 serviceable requests from 20 attributable enquiries is a 60% serviceable share. Keep the raw counts beside the rate. When the sample is small, examine the reasons first."
+          },
+          {
+            "type": "p",
+            "text": "Ask for an owner-readable change log. If exclusions cluster in one neighbourhood, check the wording and map information. If the enquiries are serviceable but few become bookings, review missed calls, appointment availability and response time before expanding the coverage area."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do I need a profile for each area?",
+        "a": "Google’s guidance describes one profile for the area served by a service-area business. Separate staffed locations require their own eligibility assessment."
+      },
+      {
+        "q": "What should I ask an agency to demonstrate?",
+        "a": "Give it an out-of-area request and an acceptable one. Ask how its proposed pages help both callers decide what to do before contacting dispatch."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Manage your service areas",
+        "publisher": "Google Business Profile Help",
+        "url": "https://support.google.com/business/answer/9157481"
+      },
+      {
+        "title": "Tips to improve local ranking",
+        "publisher": "Google Business Profile Help",
+        "url": "https://support.google.com/business/answer/7091"
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/seo",
+        "anchor": "SEO services",
+        "note": "Review implementation and measurement scope."
+      },
+      {
+        "href": "/case-studies/home-improvement-uae",
+        "anchor": "Home improvement campaign",
+        "note": "Explore a separate example of demand generation for a home-service business."
+      }
+    ],
+    "cta": {
+      "title": "Review your local coverage brief",
+      "body": "Bring your dispatch rules and one page customers use to contact you. We can review where the two disagree.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "ecommerce-seo-agency-category-page-pilot",
+    "title": "How to Run a Category Page Pilot with an Ecommerce SEO Agency",
+    "metaTitle": "Ecommerce SEO Agency Category Page Pilot",
+    "description": "Scope a category page pilot with your ecommerce SEO agency. Test product discovery, filter decisions and merchandising before rolling changes across your store.",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
+    "cover": {
+      "src": "/images/insights/ecommerce-seo-agency-category-page-pilot.webp",
+      "alt": "Folded blue fabrics arranged in three shelf compartments."
+    },
+    "answer": [
+      "Choose one collection with stable inventory, a clear shopping intent and a merchandiser who can maintain it. Ask the agency to demonstrate how a shopper and a crawler can reach products in that collection before approving a storewide rollout."
+    ],
+    "sections": [
+      {
+        "id": "step-1",
+        "label": "",
+        "title": "Pick a collection a shopper can recognise",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Consider a bedding shop with separate duvet covers and full bedding sets. If customers regularly ask whether pillowcases are included, a category called “Bedroom Edit” gives the agency little to work with. Start with the collection whose name, contents and purchase decision you can define. Record current stock, links from navigation and recent promotions before touching the template."
+          }
+        ]
+      },
+      {
+        "id": "step-2",
+        "label": "",
+        "title": "Decide which filters deserve their own destination",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Use a catalogue export and customer questions together. A king-size duvet cover may represent a stable collection with repeat demand. Sorting the same collection by price changes presentation. A colour-and-size pair may temporarily return a single item. Ask for a written reason each time the agency proposes a permanent shopping page."
+          },
+          {
+            "type": "table",
+            "caption": "Three filter decisions for the pilot",
+            "rowHeader": "Shopper action",
+            "columns": [
+              "Page treatment",
+              "Evidence to request"
+            ],
+            "rows": [
+              {
+                "label": "Shop king-size duvet covers",
+                "cells": [
+                  "Consider a dedicated collection",
+                  "Stable inventory, distinct demand and a navigation link."
+                ]
+              },
+              {
+                "label": "Sort by lowest price",
+                "cells": [
+                  "Keep as a sorting control",
+                  "Product set is the same after sorting."
+                ]
+              },
+              {
+                "label": "Combine three narrow filters",
+                "cells": [
+                  "Keep as a browsing refinement initially",
+                  "Review sustained demand and empty-result frequency."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "step-3",
+        "label": "",
+        "title": "Walk a product from menu to checkout",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Start on the homepage in a fresh browser. Follow the category link, open a product beyond the initial row, select an available variation and return to the collection. Then inspect the links in the rendered category. Google recommends linking between menu, category and product pages so its crawler can understand the hierarchy. A product reachable only by typing into search deserves investigation."
+          },
+          {
+            "type": "p",
+            "text": "Ask the developer to repeat the walk with more inventory than fits on one page. If a load-more button reveals the second batch, inspect how individual product URLs become discoverable. Save two example URLs and the path you followed as release evidence."
+          }
+        ]
+      },
+      {
+        "id": "step-4",
+        "label": "",
+        "title": "Write the rollout decision before changing the template",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Record a comparable collection as a reference. Review impressions and clicks for collection-intent searches, product selection from the collection and completed orders where attribution is available. Annotate promotions, stockouts and navigation changes. A sale on one collection can change the comparison even when both templates work perfectly."
+          },
+          {
+            "type": "p",
+            "text": "Roll out when the new structure passes the navigation tests and merchandising can keep its promises. Hold the change if unavailable products dominate the first screen or an important product disappears from navigation. A clean crawl and a weak shopping experience can coexist."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How many collections should the pilot include?",
+        "a": "Start with one template and one clear buying decision. Add a comparison collection to help interpret changes in demand."
+      },
+      {
+        "q": "Who should approve category copy?",
+        "a": "The merchandiser should check product availability, terminology and what buyers actually receive. Have the developer verify product discovery after publication."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Help Google understand ecommerce navigation",
+        "publisher": "Google Search Central",
+        "url": "https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure"
+      },
+      {
+        "title": "Design a URL structure for ecommerce websites",
+        "publisher": "Google Search Central",
+        "url": "https://developers.google.com/search/docs/specialty/ecommerce/designing-a-url-structure-for-ecommerce-sites"
+      }
+    ],
+    "related": [
+      {
+        "href": "/industries/ecommerce",
+        "anchor": "Ecommerce growth services",
+        "note": "See how merchandising, acquisition and conversion fit together."
+      },
+      {
+        "href": "/case-studies/earthly-elementals",
+        "anchor": "Earthly Elementals case study",
+        "note": "Explore a separate ecommerce project."
+      }
+    ],
+    "cta": {
+      "title": "Review one collection",
+      "body": "Bring a collection URL, its inventory constraints and a question shoppers regularly ask. We can scope a pilot around that decision.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "saas-seo-agency-comparison-page-brief",
+    "title": "How to Brief a SaaS SEO Agency on Your First Comparison Page",
+    "metaTitle": "SaaS SEO Agency Brief for Software Comparison Pages",
+    "description": "Give a SaaS SEO agency a reproducible comparison task, a claim-checking worksheet and a publication test that your product and sales teams can both use.",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
+    "cover": {
+      "src": "/images/insights/saas-seo-agency-comparison-page-brief.webp",
+      "alt": "Two glass software panels display different controls side by side."
+    },
+    "answer": [
+      "Ask your SaaS SEO agency to compare how two products complete one buyer task. Give the writer a test account, a target plan and a product owner who can verify the result. A useful page helps a buyer make a shortlist decision even when the other product fits better."
+    ],
+    "sections": [
+      {
+        "id": "step-1",
+        "label": "",
+        "title": "Choose a question that has delayed a sale",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Review recent evaluation calls with your sales team. Find a question that led to a second demo, a technical review or a lost deal. “Can an external approver sign off without buying a full seat?” gives the writer a testable assignment. “Which platform is better?” invites a long feature inventory and leaves that question unanswered."
+          },
+          {
+            "type": "p",
+            "text": "Write the intended audience into the brief. A procurement team evaluating guest access and a freelancer comparing monthly prices need different evidence. Pick one primary reader and name the decision they should be able to make afterward."
+          }
+        ]
+      },
+      {
+        "id": "step-2",
+        "label": "",
+        "title": "Build a claims worksheet before drafting",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For the guest-approval example, record the product, plan, test date, configuration and observed result. Use official documentation for a documented capability and a reproducible walkthrough for a hands-on claim. If the competing plan is unavailable to test, identify the evidence as vendor documentation and leave uncertain details open."
+          },
+          {
+            "type": "table",
+            "caption": "Example evidence worksheet",
+            "rowHeader": "Buyer question",
+            "columns": [
+              "Evidence to capture",
+              "Publication decision"
+            ],
+            "rows": [
+              {
+                "label": "Can a guest approve?",
+                "cells": [
+                  "Reviewer-side walkthrough with plan and test date",
+                  "Publish the observed steps and limitations."
+                ]
+              },
+              {
+                "label": "Does approval history export?",
+                "cells": [
+                  "Plan-specific documentation or repeatable export",
+                  "Name the supported format only if verified."
+                ]
+              },
+              {
+                "label": "What does an extra reviewer cost?",
+                "cells": [
+                  "Current public plan terms or written quote",
+                  "State the billing condition or mark price as quote-based."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "step-3",
+        "label": "",
+        "title": "Show the task from the buyer’s side",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Create a sample approval with fictional data. Invite an external reviewer, open the invitation in a separate session and try to approve. Note whether the reviewer needs an account, which permissions they receive and where the decision becomes visible to the requester. A screenshot of the settings screen alone cannot demonstrate the reviewer experience."
+          },
+          {
+            "type": "p",
+            "text": "Give each product its own fit statement. A team with frequent external reviewers may prioritise guest licensing. A regulated team may value approval history more. Describe the trade-off using the specific task and published evidence. Google’s review guidance recommends showing evidence of experience and explaining meaningful differences."
+          }
+        ]
+      },
+      {
+        "id": "step-4",
+        "label": "",
+        "title": "Give the published page a maintenance owner",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pricing, permissions and packaging can change independently of your copy. Store the source link and last-checked date for each consequential claim. Assign a product marketer to revisit it when a plan changes. If a competitor removes a public price, replace the stale figure with what a buyer can verify today."
+          },
+          {
+            "type": "p",
+            "text": "Measure whether the page helps evaluation. Track relevant search queries and demo requests, then ask sales which comparison questions still recur. A page can attract existing customers looking for support. Review those queries separately before interpreting a traffic increase as new buying demand."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should we publish a competitor table if trial access is limited?",
+        "a": "Use the claims you can substantiate. Distinguish documented features from tested workflows and omit a verdict when the missing evidence could change the choice."
+      },
+      {
+        "q": "What makes the next step useful?",
+        "a": "Offer a demo of the exact workflow the page compares. Tell evaluators what to bring, such as their approval policy or guest-access requirement."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Write high quality reviews",
+        "publisher": "Google Search Central",
+        "url": "https://developers.google.com/search/docs/specialty/ecommerce/write-high-quality-reviews"
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/seo",
+        "anchor": "SEO services",
+        "note": "Review the research and implementation scope."
+      },
+      {
+        "href": "/services/b2b-lead-generation",
+        "anchor": "B2B lead generation",
+        "note": "Connect the evaluation journey to a relevant sales conversation."
+      }
+    ],
+    "cta": {
+      "title": "Scope a comparison page with product evidence",
+      "body": "Bring one sales objection, a product workflow and the competing option buyers mention. We can help define the publication brief.",
+      "label": "Book a Business Strategy Call"
+    }
   }
 ];
