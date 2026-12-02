@@ -25,10 +25,10 @@ Never hand-edit files under `public/custom-patches/_next/`: always rebuild.
 | --- | --- |
 | `src/components/sections/Hero.tsx` | Announcement-bar offset, headline, VSL, main CTA |
 | `src/components/sections/AnnouncementBar.tsx` | Top bar text |
-| `src/components/sections/BookingSection.tsx` | "Book Your Discovery Call": short form, then GHL calendar (used twice on the page) |
-| `src/components/sections/GhlCalendar.tsx` | GoHighLevel calendar embed |
+| `src/components/sections/BookingSection.tsx` | "Book Your Discovery Call": short form, then Calendly (used twice on the page) |
+| `src/components/sections/CalendlyCalendar.tsx` | Calendly inline calendar |
 | `src/components/MobileCTA.tsx` | Floating "Book My Discovery Call" button |
-| `src/lib/site.ts` | Calendar URL, GHL embed script, video file and duration |
+| `src/lib/site.ts` | Calendar URL, video file and duration |
 | `src/lib/application.ts` | Discovery form options and validation |
 | `public/vsl.mp4`, `public/vsl-poster.webp` | The VSL and its poster frame |
 
@@ -40,7 +40,7 @@ It upserts the GHL contact, saves the mapped custom fields, adds the `patches-pa
 tag, creates (or reuses) the open opportunity in New Application and saves every answer as a contact
 note. The page shows the calendar only after that succeeds. Vercel variables used (server-side only):
 `GHL_ACCESS_TOKEN`, `GHL_LOCATION_ID`, `GHL_PIPELINE_ID`, `GHL_STAGE_NEW_APPLICATION_ID`.
-Everything after booking is handled by the GHL workflow "Patches Partnership Call Workflow".
+Completed inline appointments emit MeetingBooked. Calendly owns scheduling and appointment confirmation.
 
 Custom fields ("Patches Partnership Application" folder). The route reads each field's type and options
 from GHL and sends values in that shape (multi-select → list of exact option labels, dropdown/radio →
@@ -61,8 +61,6 @@ went to and anything GHL could not store (for example a dropdown whose options d
 
 | Variable | Default |
 | --- | --- |
-| `NEXT_PUBLIC_GHL_CALENDAR_URL` | `https://api.madvertlabs.com/widget/booking/m2v95rY845IT0tQwdbEL` |
-| `NEXT_PUBLIC_GHL_EMBED_SCRIPT` | `https://api.madvertlabs.com/js/form_embed.js` |
 | `NEXT_PUBLIC_META_PIXEL_ID` | `1410121457947973` (base code in `<head>`; `off` disables it) |
 | `NEXT_PUBLIC_GA4_ID`, `NEXT_PUBLIC_GTM_ID` | none: tags load only when set |
 

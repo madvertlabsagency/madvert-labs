@@ -200,11 +200,8 @@ export const whatsapp = {
   url: `https://wa.me/923222568703?text=${encodeURIComponent("Hi Madvert Labs, I would like to talk about growing my business.")}`,
 };
 
-/** The one booking calendar used everywhere (LeadConnector / GoHighLevel widget). */
-export const booking = {
-  url: process.env.NEXT_PUBLIC_BOOKING_URL ?? "https://api.madvertlabs.com/widget/booking/pvk8u6OhzYeIizvLDelx",
-  embedScript: "https://link.msgsndr.com/js/form_embed.js",
-};
+/** Madvert Labs appointment calendar. */
+export const booking = { url: "https://calendly.com/madvertlabsagency/30min" };
 
 /** Analytics defaults. Env vars override; set NEXT_PUBLIC_GA4_VIA_GTM=true if GA4 is configured inside GTM. */
 export const analyticsIds = {

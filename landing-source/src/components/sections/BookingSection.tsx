@@ -9,7 +9,7 @@ import { submitLead } from "@/lib/submit";
 import { BOOKING_SECTION_IDS, scrollToBooking, useBooking, type BookingInstance } from "../BookingContext";
 import { EASE, Reveal } from "../ui/motion";
 import { Choice, Multi, Text } from "../forms/Fields";
-import { GhlCalendar } from "./GhlCalendar";
+import { CalendlyCalendar } from "./CalendlyCalendar";
 
 type Status = { kind: "idle" } | { kind: "submitting" } | { kind: "error"; message: string };
 
@@ -86,7 +86,7 @@ export function BookingSection({ instance = "book-call" }: { instance?: BookingI
                     Choose a time that works for you to complete your Patches Partnership application.
                   </p>
                 </div>
-                <GhlCalendar />
+                <CalendlyCalendar />
               </m.div>
             ) : elsewhere ? (
               // The calendar is already open in the other booking section; don't load it twice.
