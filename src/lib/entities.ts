@@ -25,15 +25,14 @@ export const organization = {
   /** Primary market first, then international clients. Stated by the business; no office address is claimed. */
   areaServed: [{ "@type": "Country", name: "Pakistan" }, "Worldwide"] as (string | { "@type": "Country"; name: string })[],
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || undefined,
-  /**
-   * Verified official profiles only. LinkedIn and Instagram are confirmed; add more (YouTube,
-   * Clutch…) as a comma separated list of full URLs in NEXT_PUBLIC_SAME_AS. Nothing is invented here.
-   */
+  /** Public company profiles, with additional verified URLs supplied by the deployment. */
   sameAs: [
     ...new Set([
       // Official company profiles confirmed by the owner.
       "https://www.linkedin.com/company/madvert-labs/",
       "https://www.instagram.com/madvertlabsofficial/",
+      "https://clutch.co/profile/madvert-labs",
+      "https://themanifest.com/company/madvert-labs",
       ...(process.env.NEXT_PUBLIC_SAME_AS ?? "")
         .split(",")
         .map((s) => s.trim())
