@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { track } from "@/analytics/track";
 import { notifyEvent } from "@/analytics/hooks";
+import { booking } from "@/lib/site";
 import { CalendlyEmbed } from "./CalendlyEmbed";
 
 /**
@@ -46,8 +47,8 @@ export function MadvertBookingCalendar({
       {show ? (
         <CalendlyEmbed title={title} onBooked={handleBooked} />
       ) : (
-        <div className="grid min-h-[820px] place-items-center rounded-[20px] bg-white/70 text-[14px] text-[#475569]" aria-hidden="true">
-          Loading available times…
+        <div className="grid min-h-[820px] place-items-center rounded-[20px] bg-white/70 text-[14px] text-[#475569]">
+          <a className="p-3 underline" href={booking.url} target="_blank" rel="noopener noreferrer">Open booking calendar</a>
         </div>
       )}
     </div>
