@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { DirectAnswer, formatIsoDate } from "@/components/facts/DirectAnswer";
+import { BlogLibrary } from "@/components/article/BlogLibrary";
+import { blogEntries } from "@/content/blog-index";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Arrow } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Section";
-import { articlePath, articles, CPQL_CALCULATOR_PATH } from "@/content/articles";
-import { founder, organization } from "@/lib/entities";
+import { CPQL_CALCULATOR_PATH } from "@/content/articles";
+import { organization } from "@/lib/entities";
 import { pageMetadata } from "@/lib/seo";
 import { absoluteUrl, site } from "@/lib/site";
 
@@ -16,8 +17,6 @@ const description =
   "Practical articles from Madvert Labs on qualified lead generation, client acquisition, CRM follow-up and growth systems, written for established businesses.";
 
 export const metadata: Metadata = pageMetadata({ title: "Insights on Qualified Leads and Growth Systems", description, path });
-
-const sorted = [...articles].filter((a) => !a.path).sort((x, y) => y.datePublished.localeCompare(x.datePublished));
 
 export default function InsightsIndex() {
   return (
@@ -32,14 +31,9 @@ export default function InsightsIndex() {
               <Eyebrow>Madvert Labs Insights</Eyebrow>
             </div>
             <h1 id="page-title" className="t-display mt-7 !text-[clamp(36px,4.8vw,64px)]">
-              Insights
+              Marketing blog
             </h1>
-            <DirectAnswer
-              className="mt-8"
-              answer={[
-                `${organization.name} Insights are practical articles on qualified lead generation, client acquisition, CRM follow-up and growth systems. Each article defines its terms, shows the working with clearly labelled examples, and uses only real ${organization.name} case studies as proof.`,
-              ]}
-            />
+            <p className="t-lead mt-6">{blogEntries.length} published articles on marketing, search and customer acquisition.</p>
           </div>
         </div>
       </section>
@@ -49,27 +43,7 @@ export default function InsightsIndex() {
           <h2 id="articles-title" className="t-label">
             Articles
           </h2>
-          <ul className="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2">
-            {sorted.map((a) => (
-              <li key={a.slug}>
-                <article className="panel flex h-full flex-col p-6 sm:p-8">
-                  <p className="t-label">{a.eyebrow}</p>
-                  <h3 className="t-h3 mt-3">
-                    <Link href={articlePath(a)} className="hover:text-accent-text">
-                      {a.title}
-                    </Link>
-                  </h3>
-                  <p className="mt-3 text-[15.5px] leading-relaxed text-ink-2">{a.description}</p>
-                  <p className="mt-5 text-[13.5px] text-ink-3">
-                    {founder.name} · <time dateTime={a.dateModified}>{formatIsoDate(a.dateModified)}</time>
-                  </p>
-                  <Link href={articlePath(a)} className="group/btn mt-auto inline-flex items-center gap-2 pt-6 text-[14.5px] font-semibold text-accent-text">
-                    Read the article <Arrow />
-                  </Link>
-                </article>
-              </li>
-            ))}
-          </ul>
+          <BlogLibrary entries={blogEntries} />
 
           <h2 className="t-label mt-16">Tools and reference</h2>
           <ul className="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2">
@@ -107,7 +81,7 @@ export default function InsightsIndex() {
           isPartOf: { "@id": `${site.url}/#website` },
           mainEntity: {
             "@type": "ItemList",
-            itemListElement: sorted.map((a, i) => ({ "@type": "ListItem", position: i + 1, url: absoluteUrl(articlePath(a)), name: a.title })),
+            itemListElement: blogEntries.map((a, i) => ({ "@type": "ListItem", position: i + 1, url: absoluteUrl(a.href), name: a.title })),
           },
         }}
       />

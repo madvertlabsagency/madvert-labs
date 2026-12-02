@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { blogEntries } from "@/content/blog-index";
 import type { Metadata } from "next";
 import { getCaseStudies, getProof, getResources, getSiteSettings, getTestimonials } from "@/cms";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -73,6 +75,22 @@ export default async function HomePage() {
         <p>Bring the business. Bring the numbers. Bring the challenge.</p>
         <p className="mt-1">We will bring the questions.</p>
       </FinalCta>
+      <section className="section-tight" aria-labelledby="home-blog-title">
+        <div className="container-x">
+          <h2 id="home-blog-title" className="t-h2">Marketing blog</h2>
+          <Link href="/insights" className="mt-4 inline-block font-semibold text-accent-text">
+            Browse all {blogEntries.length} articles by topic →
+          </Link>
+          <ul className="mt-6 grid gap-4 md:grid-cols-3">
+            {blogEntries.slice(0, 3).map((entry) => (
+              <li key={entry.href} className="panel p-5">
+                <p className="t-label">{entry.category}</p>
+                <Link href={entry.href} className="mt-2 block font-semibold hover:text-accent-text">{entry.title}</Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
       <JsonLd
         data={[
           schema.webPage(site.name, description, "/"),

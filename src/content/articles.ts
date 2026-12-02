@@ -43,6 +43,7 @@ export type ArticleSection = {
 };
 
 export type Article = {
+  category?: string;
   slug: string;
   /**
    * "draft" keeps an article out of every route, the sitemap, IndexNow, /llms.txt and the insights
