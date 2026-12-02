@@ -39,6 +39,19 @@ export default function ChallengePage() {
       </section>
       <section className="pb-28">
         <div className="container-x max-w-[980px]">
+          <div className="mb-8 max-w-[720px]">
+            <h2 className="t-h3">What to include in your brief</h2>
+            <p className="t-body mt-3">
+              Pick one point where customers drop off. For example, if enquiries come in but few
+              become sales conversations, tell us what counts as a qualified enquiry, who follows
+              up and how long a reply usually takes. An estimate is fine.
+            </p>
+            <p className="t-body mt-3">
+              In the desired outcome field, describe what you want to change and how you would
+              measure it. A weekly count or an anonymised example is enough. Keep customer names
+              and contact details out of any examples you share.
+            </p>
+          </div>
           <ChallengeForm uploadsEnabled={uploadsEnabled} />
         </div>
       </section>

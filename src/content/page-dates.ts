@@ -31,7 +31,7 @@ export const pageDates: Record<string, string> = {
   "/industries/solar-energy": "2026-10-23",
   "/industries/home-services": "2026-10-23",
   "/industries/ecommerce": "2026-10-23",
-  "/about/facts": "2026-10-23",
+  "/about/facts": "2026-12-01",
   "/press": "2026-10-23",
   "/growth-systems": "2026-10-18",
   "/glossary": "2026-10-27",
@@ -43,7 +43,7 @@ export const pageDates: Record<string, string> = {
   "/about": "2026-10-18",
   "/about/usama-abbas-dahri": "2026-10-18",
   "/contact": "2026-10-13",
-  "/challenge": "2026-10-07",
+  "/challenge": "2026-12-01",
   "/privacy": "2026-10-07",
   "/white-label-partnership": "2026-10-23",
   // Static export served from public/custom-patches (source: landing-source/).
