@@ -12,16 +12,7 @@ export const SITE = {
   price: 15,
 } as const;
 
-/** GoHighLevel booking calendar (white-labelled on api.madvertlabs.com). */
-export const BOOKING = {
-  calendarUrl: process.env.NEXT_PUBLIC_GHL_CALENDAR_URL || "https://api.madvertlabs.com/widget/booking/m2v95rY845IT0tQwdbEL",
-  /**
-   * GoHighLevel's embed script. It resizes the booking iframe to fit each step of the flow.
-   * If the embed code in GHL (Calendars → ⋯ → Share → Embed code) shows a different script URL
-   * for your white-label domain, set NEXT_PUBLIC_GHL_EMBED_SCRIPT to that URL.
-   */
-  embedScript: process.env.NEXT_PUBLIC_GHL_EMBED_SCRIPT || "https://api.madvertlabs.com/js/form_embed.js",
-} as const;
+export const BOOKING = { calendarUrl: "https://calendly.com/madvertlabsagency/30min" } as const;
 
 /** The VSL, served from the page's own folder: /custom-patches/vsl.mp4 in production. */
 export const VSL = {
