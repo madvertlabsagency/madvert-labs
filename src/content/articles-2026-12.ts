@@ -779,5 +779,336 @@ export const december2026Articles: Article[] = [
       "body": "Bring one sales objection, a product workflow and the competing option buyers mention. We can help define the publication brief.",
       "label": "Book a Business Strategy Call"
     }
+  },
+  {
+    "slug": "website-migration-seo-sign-off",
+    "title": "What should your SEO agency sign off before a website migration?",
+    "metaTitle": "Website Migration SEO Sign-Off Checklist",
+    "description": "Use a redirect map, a launch rehearsal and a first-week check to decide whether your redesigned website is ready to go live.",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "cover": {
+      "src": "/images/insights/website-migration-seo-sign-off.webp",
+      "alt": "Two sets of index cards connected by a blue thread"
+    },
+    "answer": [
+      "Ask for three pieces of evidence before approving a move that changes URLs: a map from each valuable old page to its destination, a rehearsal using the actual redirect rules, and a named person who can fix a failed route on launch day. Put the launch decision in the quote alongside the design deliverables."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Build the inventory from customer journeys",
+        "title": "Build the inventory from customer journeys",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A Karachi equipment supplier moving from an old catalogue to a new storefront may have PDF specification sheets linked from distributor sites. Its navigation shows only the latest models. Start with the sitemap and crawl, then add organic landing pages, frequently shared PDFs, backlink destinations and URLs in sales emails. Flag entries that still generate requests even if the product has disappeared from the menu."
+          },
+          {
+            "type": "p",
+            "text": "For each old address record the buyer’s task, proposed destination, expected response and owner. Keep a URL unchanged when the page still serves the same purpose and the platform permits it. A genuinely retired product without an equivalent can have an intentional 404 or 410. Ask the product owner to approve ambiguous replacements."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Rehearse three paths with the developer",
+        "title": "Rehearse three paths with the developer",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative sign-off sheet: /pumps/px20 moves permanently in one hop to /products/px20, which opens the same pump with its specification sheet. /downloads/px20.pdf still serves a readable PDF at the old URL. /events/2019-demo has no replacement and returns an intentional 410. A homepage response to all three requests would conceal two broken customer journeys."
+          },
+          {
+            "type": "p",
+            "text": "Ask the developer to show the status, final destination and content for each example. Then run the full mapping through the same rules in staging. Record exceptions separately. Test a representative mobile enquiry from the new product page and remove staging crawl restrictions from the production configuration."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Set the launch decision in writing",
+        "title": "Set the launch decision in writing",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose 117 of 120 mapped paths pass in rehearsal. Two failures are obsolete event pages, but the third is the pump page behind the company's highest-value distributor link. The overall pass rate hides the decision. Hold the move until that route works, or obtain explicit approval for a documented alternative. Agree who can delay launch and who has access to restore the previous release."
+          },
+          {
+            "type": "p",
+            "text": "On production, repeat the checks against the public hostname. Verify that the canonical on the new pump page points to itself, the sitemap lists its final URL, and the category links directly to it. Keep the old domain and its redirects working if the hostname changed."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "label": "Agree the handover after launch",
+        "title": "Agree the handover after launch",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Compare the same group of old and new destinations in Search Console. During a move, traffic can shift between addresses. Inspect both sides together before interpreting a decline. Log broken visits and enquiries alongside crawl evidence and record the last crawl date. A canonical pointing to staging needs an immediate fix. An old URL still appearing in search warrants inspection of its redirect and crawl timing."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do we need a Change of Address request for new product paths?",
+        "a": "Google reserves this tool for qualifying domain or subdomain moves. For a path change on the same host, implement the URL map and update links, canonicals and the sitemap."
+      },
+      {
+        "q": "Who owns the redirect map after launch?",
+        "a": "Have the business retain the editable map, test results and deployment reference. Name a developer with access to the live rules and an owner for decisions about discontinued products."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/seo",
+        "anchor": "SEO services",
+        "note": "Review the scope of technical search work."
+      },
+      {
+        "href": "/insights/seo-audit-deliverables",
+        "anchor": "SEO audit deliverables",
+        "note": "Compare the evidence you receive with an ordinary audit."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Site moves with URL changes",
+        "publisher": "Google Search Central",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
+      }
+    ],
+    "cta": {
+      "title": "Review your migration scope",
+      "body": "Bring your current sitemap, the proposed URL structure and the pages your sales team relies on. We can help define the tests your launch needs.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "branded-search-ads-incrementality-test",
+    "title": "Are branded Google Search ads bringing you additional orders?",
+    "metaTitle": "How to Brief a Branded Search Ads Lift Test",
+    "description": "Ask your Google Ads agency to measure extra orders from brand bidding, account for organic demand and agree a budget decision before the test.",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "cover": {
+      "src": "/images/insights/branded-search-ads-incrementality-test.webp",
+      "alt": "Two groups of glass counters under blue and amber light"
+    },
+    "answer": [
+      "A buyer searching your exact brand name may already intend to purchase. Before increasing brand spend, ask your agency what happens to total fulfilled orders when comparable customers have different exposure to your branded ads. Use the result to decide what you can afford to spend for each additional sale."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Write the decision before choosing the test",
+        "title": "Write the decision before choosing the test",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Start with a concrete question: should we keep the current brand budget in regions where our store already ranks for its name? Specify exact brand terms and variants, the market, the order outcome and the cost ceiling. Separate reseller searches, ambiguous product names and support queries. Decide whether competitor bidding changes the scope."
+          },
+          {
+            "type": "p",
+            "text": "Use a fulfilment measure both groups can observe. For a Pakistani store with cash-on-delivery orders, allow time for cancellations and returns and use the same cutoff in both groups. Ad-platform purchases alone cannot show how many people bought through an organic listing instead."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Ask how the comparison will work",
+        "title": "Ask how the comparison will work",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A geographic holdout keeps the selected ads live in some markets and withholds them in comparable markets. Have the analyst show historical order trends, volumes, the geographic split, the detectable change and the proposed duration. Check whether other campaigns can still serve the brand terms in the holdout. Moving budget into that area through another campaign compromises the comparison."
+          },
+          {
+            "type": "p",
+            "text": "Keep a dated record of promotions, stockouts, shipping interruptions and competitor activity. A Karachi sale that runs only in the exposed geography could explain an order increase. Google’s geographic Conversion Lift has eligibility requirements. If the account or order volume cannot support a credible comparison, ask for that limitation in writing before paying for a study."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Work through the economics",
+        "title": "Work through the economics",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative result: the analyst estimates 500 fulfilled orders would have occurred in the exposed markets without the ads, after adjustment using the control group. The store observes 520. PKR 60,000 of extra spend divided by 20 estimated extra orders gives PKR 3,000 per incremental order. If the dashboard credited 100 orders to brand ads, its PKR 600 attributed cost answers a different question."
+          },
+          {
+            "type": "p",
+            "text": "Suppose each fulfilled order contributes PKR 2,200 after product and variable fulfilment costs, before advertising. Twenty additional orders contribute PKR 44,000, leaving a PKR 16,000 shortfall against spend. Break-even requires at least 28 extra orders at that margin. Ask where 28 falls inside the study’s uncertainty interval."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "label": "Translate uncertainty into a budget decision",
+        "title": "Translate uncertainty into a budget decision",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "If the plausible range spans zero and exceeds break-even at its upper end, report the test as inconclusive. Show the range in extra orders and contribution, and document whether collecting more data is feasible. Avoid dividing spend by a lift estimate near zero. If one region has heavy competitor bidding, treat a proposed defence budget there as a new, narrower question."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can we just turn brand ads off for a weekend?",
+        "a": "That can reveal operational issues. Day-of-week demand, promotions and organic ranking changes make the order difference difficult to attribute to advertising."
+      },
+      {
+        "q": "What should we receive from the agency?",
+        "a": "Ask for the market split, exclusions, actual spend difference, fulfilled-order data, estimated counterfactual, uncertainty interval and the agreed decision threshold."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/google-ads",
+        "anchor": "Google Ads management",
+        "note": "Review campaign measurement and management scope."
+      },
+      {
+        "href": "/insights/compare-google-ads-management-proposals",
+        "anchor": "Compare agency proposals",
+        "note": "Ask how the agency prices testing and reporting."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Set up Conversion Lift based on geography",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/14097193"
+      }
+    ],
+    "cta": {
+      "title": "Scope a brand-search test",
+      "body": "Bring brand campaign spend, regional fulfilled orders and your contribution per order. We can review whether your volume can support a decision.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "appointment-setting-booked-vs-held-pricing",
+    "title": "Should you pay an appointment-setting agency per booking or per held meeting?",
+    "metaTitle": "Appointment Setting Fees: Booked vs Held Meetings",
+    "description": "Compare appointment-setting quotes using attendance, qualification and setup costs. Work out the price per sales-accepted meeting before signing a pilot.",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "cover": {
+      "src": "/images/insights/appointment-setting-booked-vs-held-pricing.webp",
+      "alt": "A balance scale weighing brass tokens against a blue glass cube"
+    },
+    "answer": [
+      "Price both proposals per attended meeting that meets your written buyer criteria. A booking fee transfers much of the attendance risk to you. A held-meeting fee still leaves qualification risk with you unless the contract describes which attendees count and how disputes are resolved."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Define the invoice event",
+        "title": "Define the invoice event",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For a B2B exporter targeting US distributors, a useful meeting might require a purchasing decision-maker at a distributor in the agreed territory who wants to discuss a relevant product category. Record objective criteria the agency can establish before the call. Decide how existing customers, active opportunities and repeat contacts are handled."
+          },
+          {
+            "type": "p",
+            "text": "Write one example into the pilot: a purchasing manager books Tuesday, misses the call and attends Friday. Under a qualified-held agreement, Friday can generate one charge once the criteria are confirmed. Agree separately what happens when your salesperson misses the meeting. These two cases deserve distinct invoice rules."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Put both quotes on the same denominator",
+        "title": "Put both quotes on the same denominator",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative one-month pilot in PKR: Agency A charges 6,000 per booking. Of 20 bookings, 12 attend and nine meet the brief. Total spend is 120,000, or about 13,333 per accepted meeting. Agency B quotes 12,000 per qualified meeting held plus a 24,000 setup fee. At the same nine accepted meetings its first invoice is 132,000, or about 14,667 each."
+          },
+          {
+            "type": "p",
+            "text": "If A delivers only six accepted meetings from those 20 bookings, its effective cost rises to 20,000. At six accepted meetings B costs 96,000 including setup, or 16,000 each. With 20 bookings fixed for A, the two invoices are equal at eight accepted meetings. Ask each provider which expenses and minimums sit outside the quote before using that crossover."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Keep an auditable attendance record",
+        "title": "Keep an auditable attendance record",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Give each appointment a stable reference and record the company, agreed role, scheduled time, attendance outcome and a brief reason for acceptance or rejection. Reschedule the original reference after a no-show. HubSpot’s documented meeting outcomes distinguish completed, cancelled, no-show and rescheduled events. A simple shared register can use the same distinctions."
+          },
+          {
+            "type": "p",
+            "text": "Have both sides reconcile a small sample before the first invoice. For example, a completed call with a student researching the industry is a held conversation but would fail a distributor purchasing-role requirement. Record the failed criterion. A qualified buyer who declines the offer can still meet the original billing terms."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "label": "Choose a pilot you can learn from",
+        "title": "Choose a pilot you can learn from",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Separate appointment quality from closing performance. If nine accepted meetings produce three proposals, review the reasons the other six did not advance. A poorly matched company points back to targeting. A quote delayed for a week points to internal sales capacity. Give opportunities a realistic sales cycle before comparing wins."
+          },
+          {
+            "type": "p",
+            "text": "Specify the pilot cap, a date for reviewing disputed calls, any replacement deadline and whether a setup fee repeats. At review, show total spend, bookings, attended calls, accepted meetings and proposals from the same cohort. The owner can then change targeting, change the commercial terms or extend the pilot with a clear reason."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should every no-show receive a replacement?",
+        "a": "Set the rule before launch. For a bookings contract, a replacement may be limited to specific reasons. For qualified-held billing, a buyer no-show normally falls outside the agreed invoice event."
+      },
+      {
+        "q": "Can an agency guarantee sales from held meetings?",
+        "a": "Attendance measures delivery of the agreed conversation. Pricing, authority, timing and your sales response influence whether a deal closes. Track outcomes separately across the buying cycle."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/b2b-lead-generation",
+        "anchor": "B2B lead generation",
+        "note": "Review acquisition and qualification options."
+      },
+      {
+        "href": "/case-studies/bookkeeping-appointments",
+        "anchor": "Bookkeeping appointment case study",
+        "note": "See how one campaign defined a qualified enquiry."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Default activity properties and meeting outcomes",
+        "publisher": "HubSpot Knowledge Base",
+        "url": "https://knowledge.hubspot.com/properties/hubspots-default-activity-properties"
+      }
+    ],
+    "cta": {
+      "title": "Compare two appointment-setting quotes",
+      "body": "Bring each provider’s invoice trigger, setup fee and your recent attendance figures. We can work through the cost per accepted meeting.",
+      "label": "Book a Business Strategy Call"
+    }
   }
 ];
