@@ -1110,5 +1110,357 @@ export const december2026Articles: Article[] = [
       "body": "Bring each provider’s invoice trigger, setup fee and your recent attendance figures. We can work through the cost per accepted meeting.",
       "label": "Book a Business Strategy Call"
     }
+  },
+  {
+    "slug": "google-ads-agency-account-handover",
+    "title": "Changing Google Ads Agencies? What to Check Before You Unlink",
+    "metaTitle": "Google Ads Agency Handover Checklist",
+    "description": "Use a handover rehearsal to verify Google Ads account access, billing and conversion ownership before your outgoing agency disconnects its manager account.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Paid advertising",
+    "author": "organization",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "cover": {
+      "src": "/images/insights/google-ads-agency-account-handover.webp",
+      "alt": "A silver key beside two navy document folders"
+    },
+    "answer": [
+      "Have a business administrator and the incoming agency open the same Google Ads customer ID. Check who pays for the ads and where the primary conversion is measured before scheduling the outgoing manager’s removal."
+    ],
+    "sections": [
+      {
+        "id": "rehearsal",
+        "label": "Access",
+        "title": "Start with a ten-minute access rehearsal",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Ask the person who will own the account internally to sign in with their own work email. Have them read out the customer ID, open user access, and find last month’s campaigns. An emailed spreadsheet can preserve figures while leaving the business unable to approve the next manager."
+          },
+          {
+            "type": "p",
+            "text": "Record the customer ID, direct business administrator, outgoing manager ID, incoming manager ID and cutover owner in one shared handover sheet. Each party should use their own identity. Keep recovery arrangements with the business."
+          }
+        ]
+      },
+      {
+        "id": "dependencies",
+        "label": "Dependencies",
+        "title": "Trace one conversion and one payment",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pick the action the bidding strategy actually uses. For a quotation form, ask the agency to trace a test enquiry from the submitted form to the tag and the account that owns the conversion action. Document how duplicates are handled. Record whether the action belongs to the client or is supplied across accounts by the manager."
+          },
+          {
+            "type": "p",
+            "text": "Open billing with the person responsible for invoices. If the outgoing agency is the paying manager, agree who will take responsibility and when that change becomes effective. Google documents a separate process for eligible paying-manager transfers. Confirm the arrangement that applies to your account before unlinking."
+          }
+        ]
+      },
+      {
+        "id": "decision",
+        "label": "Worked example",
+        "title": "When the correct decision is to postpone",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative handover: a Lahore distributor has two campaigns in the correct customer account. The owner can see both. Finance confirms the company payment method, but the quote-request goal belongs to the outgoing manager. The sales director receives a test enquiry, while the incoming agency cannot verify the replacement measurement setup."
+          },
+          {
+            "type": "p",
+            "text": "Mark access and billing as passed. Keep the outgoing link in place while the measurement owner prepares and tests the client-controlled setup. Agree which action will drive bids during the transition so one enquiry cannot count twice as a primary conversion."
+          }
+        ]
+      },
+      {
+        "id": "acceptance",
+        "label": "Acceptance",
+        "title": "Sign off with evidence both teams can reopen",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Save the campaign settings, recent change history, open experiments and a dated baseline. Include the report window and timezone. Ask the incoming manager to reproduce a named campaign’s spend over that window. Schedule the unlink only after the owner signs off on payment continuity and measurement."
+          },
+          {
+            "type": "p",
+            "text": "After the change, verify account access from the business login, campaign delivery, billing notices and fresh enquiries. Compare like weekdays and allow for reporting delay before interpreting a movement in conversions."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do we need to start a new ad account?",
+        "a": "Google says an individual account retains its campaign history when unlinked. Verify that you have direct access to the intended customer ID before accepting a proposal to rebuild."
+      },
+      {
+        "q": "Who signs off on the handover?",
+        "a": "Name a business administrator for access, a finance owner for payment and a marketing owner for conversion measurement. One person can hold multiple roles in a small team."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/google-ads",
+        "anchor": "Google Ads management",
+        "note": "Review campaign management and measurement support."
+      },
+      {
+        "href": "/insights/compare-google-ads-management-proposals",
+        "anchor": "Compare Google Ads proposals",
+        "note": "Identify what each provider includes in the handover."
+      }
+    ],
+    "sources": [
+      {
+        "title": "About unlinking accounts from your manager account",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/7458428"
+      },
+      {
+        "title": "Transfer an existing client account to your agency",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/14200924"
+      }
+    ],
+    "cta": {
+      "title": "Review an agency handover",
+      "body": "Bring the customer ID and a list of campaign, payment and measurement owners. Keep credentials private.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "google-ads-search-terms-agency-review",
+    "title": "Which Search Terms Should Your Google Ads Agency Exclude?",
+    "metaTitle": "How to Review an Agency’s Negative Keyword Proposals",
+    "description": "Review an agency’s proposed negative keywords against buyer intent, sales evidence and scope. Use a Pakistani exporter example to protect valuable searches.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Paid advertising",
+    "author": "organization",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "cover": {
+      "src": "/images/insights/google-ads-search-terms-agency-review.webp",
+      "alt": "An optical loupe beside three paper slips"
+    },
+    "answer": [
+      "Ask for the actual search, the proposed exclusion, its match type and where it will apply. Approve an exclusion when you can explain which unservable demand it removes and which valuable searches should still be eligible."
+    ],
+    "sections": [
+      {
+        "id": "scope",
+        "label": "Scope",
+        "title": "Give your agency the boundaries of the offer",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For a custom patch exporter, “custom” means made to a supplied design, while a sewing hobbyist may want a single downloadable file. Give the agency the products you sell, countries served, smallest workable order and support topics your sales team handles. A term such as “design” can belong to either buyer."
+          },
+          {
+            "type": "p",
+            "text": "Google’s search terms report covers qualifying searches that triggered ads. A keyword is your targeting input. The search term is what a person entered. Ask to see both columns and record how much campaign spend is represented in the visible rows."
+          }
+        ]
+      },
+      {
+        "id": "sample",
+        "label": "Worked example",
+        "title": "Review three searches together",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative review: “free PES embroidery file download” cost PKR 3,000. The exporter sells finished patches and offers no downloadable files. Ask the agency to model a narrow exclusion for that file-seeking intent. “Custom embroidered patch design quote” cost PKR 4,000 and produced one qualified enquiry. Keep it eligible."
+          },
+          {
+            "type": "p",
+            "text": "A third term, “patch maker near me”, cost PKR 2,000 and produced one call with no recorded outcome. Ask sales what the caller wanted. A buyer looking for local pickup and a buyer willing to receive a shipment need different decisions. Leave this row under review until the outcome is known."
+          }
+        ]
+      },
+      {
+        "id": "approval",
+        "label": "Approval",
+        "title": "Read the proposed rule against a good query",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Write down one legitimate enquiry that contains part of the proposed negative. If the agency wants to exclude “design” across every campaign, test it against the qualified design-quote search above. Ask exactly which wording would be blocked with the proposed match type. A smaller exclusion can isolate file seekers without losing the design service."
+          },
+          {
+            "type": "p",
+            "text": "Keep a record of scope. An exclusion appropriate for a finished-goods campaign may conflict with another campaign selling digitising services. Specify the campaign or list, match type, reviewer and reason. Date the change so it can be found again."
+          }
+        ]
+      },
+      {
+        "id": "followup",
+        "label": "Follow-up",
+        "title": "Judge the change against qualified enquiries",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For the next review, compare spend on the unwanted intent and the number of accepted enquiries from nearby relevant terms. Check material changes in budget, bids and traffic mix before attributing movement to one exclusion. A quiet week alone cannot establish that the rule improved profitability."
+          },
+          {
+            "type": "p",
+            "text": "If a valuable category loses impressions, reopen the recorded rule and check which campaigns inherited it. Have the agency explain whether it will narrow the match, move the exclusion to one campaign or collect more sales outcomes."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should we exclude every search with zero conversions?",
+        "a": "Look at spend, time since click, tracking and sales feedback. A small number of relevant clicks can justify further observation."
+      },
+      {
+        "q": "Can my agency show every search behind the spend?",
+        "a": "Google limits which search terms appear in the report. Ask the agency to state its coverage and keep any unreported spend visible in the summary."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/google-ads",
+        "anchor": "Google Ads management",
+        "note": "Review campaign management and measurement support."
+      },
+      {
+        "href": "/insights/compare-google-ads-management-proposals",
+        "anchor": "Compare Google Ads proposals",
+        "note": "Identify what each provider includes in the handover."
+      }
+    ],
+    "sources": [
+      {
+        "title": "About the search terms report",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/2472708"
+      },
+      {
+        "title": "About negative keywords",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/2453972"
+      }
+    ],
+    "cta": {
+      "title": "Review a search terms decision",
+      "body": "Bring an anonymised search terms export, a proposed exclusion list and your sales team’s acceptance criteria.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "cod-performance-marketing-delivered-order-roas",
+    "title": "Should a Pakistan COD Store Scale Ads on Placed or Delivered Orders?",
+    "metaTitle": "Delivered-Order ROAS for Pakistan COD Stores",
+    "description": "Compare ad spend with delivered COD revenue, courier settlements and variable costs before approving a budget increase for a Pakistan ecommerce campaign.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Paid advertising",
+    "author": "organization",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "cover": {
+      "src": "/images/insights/cod-performance-marketing-delivered-order-roas.webp",
+      "alt": "A courier parcel, folded invoice and coins on a packing counter"
+    },
+    "answer": [
+      "Use delivered revenue from the same order cohort to judge acquisition, then check contribution and the cash your courier has remitted. A placed order is an early signal. It can still be cancelled, refused or returned."
+    ],
+    "sections": [
+      {
+        "id": "join",
+        "label": "Order cohort",
+        "title": "Match the ad week to the orders it generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Choose a week by order creation date. Export order IDs, order values, attribution convention and subsequent refunds. Join courier tracking numbers to those order IDs. Keep the original order date when a parcel arrives the following week. Exclude test orders and separate prepaid orders before applying a COD delivery rate."
+          },
+          {
+            "type": "p",
+            "text": "Shopify supports cash on delivery as a manual payment method. Track the customer order, courier delivery and cash settlement as separate events. Ask the agency to show unknown attribution and pending deliveries explicitly. A courier deposit may cover parcels acquired in several campaign weeks."
+          }
+        ]
+      },
+      {
+        "id": "math",
+        "label": "Worked example",
+        "title": "Recalculate a 4× campaign after delivery",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative Pakistan store: one campaign spends PKR 60,000 and receives 80 attributed orders at PKR 3,000 each. Placed revenue is PKR 240,000, giving 4× placed-order ROAS. Once this cohort closes, 56 parcels are delivered and kept. Revenue is PKR 168,000, delivered-order ROAS is 2.8×, and media cost per kept order is about PKR 1,071."
+          },
+          {
+            "type": "p",
+            "text": "Suppose product, packaging, payment and successful delivery costs total PKR 1,650 per kept order. The other 24 orders together incur PKR 8,400 in failed-delivery costs. Contribution after ads is 168,000 − 92,400 − 8,400 − 60,000 = PKR 7,200 before fixed overhead and agency fees. Check the actual failed-parcel charges because an order cancelled before dispatch can cost less than a returned shipment."
+          }
+        ]
+      },
+      {
+        "id": "decision",
+        "label": "Budget decision",
+        "title": "Find how much room the next spend increase has",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In this example, contribution before ads is PKR 67,200, or PKR 1,200 per kept order. That is the break-even media cost for this cohort under the stated assumptions. The observed PKR 1,071 leaves about PKR 129 per kept order before overhead. An agency fee allocated to this campaign further reduces that headroom."
+          },
+          {
+            "type": "p",
+            "text": "Ask for a capped increase and a review date tied to your courier’s delivery cycle. Track the cost of additional kept orders. If the next PKR 12,000 yields eight extra kept orders with comparable costs, the incremental media cost is PKR 1,500 each. The original average could still look attractive while the increase loses contribution."
+          }
+        ]
+      },
+      {
+        "id": "cash",
+        "label": "Reconciliation",
+        "title": "Separate margin from cash available to buy more ads",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Compare the expected settlement for delivered parcels against the courier statement and bank deposit. Identify deductions, partial remittances and returns received after delivery. Deduct a courier fee once even if it appears in both the shipment export and the settlement statement."
+          },
+          {
+            "type": "p",
+            "text": "For an open cohort, report delivered, failed and pending counts with a cut-off date. Show how many pending orders would need to succeed for the proposed budget to break even. Reopen the figures when the return window closes. Finance can then set a cash limit alongside the acquisition target."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which denominator belongs in cost per delivered order?",
+        "a": "Divide the campaign spend by attributed delivered orders from the same cohort. If subsequent returns materially affect the business, also report cost per kept order."
+      },
+      {
+        "q": "What if two ad platforms claim one order?",
+        "a": "Use a documented attribution rule for the store-level decision and reconcile by unique order ID. Keep each platform’s own report available for campaign diagnosis."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/performance-marketing",
+        "anchor": "Performance marketing services",
+        "note": "Connect spend decisions to commercial outcomes."
+      },
+      {
+        "href": "/insights/performance-marketing-vs-digital-marketing",
+        "anchor": "Performance marketing and digital marketing",
+        "note": "Compare the scope of the two agency services."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Manual payment methods",
+        "publisher": "Shopify Help Center",
+        "url": "https://help.shopify.com/en/manual/payments/manual-payments"
+      }
+    ],
+    "cta": {
+      "title": "Review a COD campaign before scaling",
+      "body": "Bring a completed order cohort, anonymised courier dispositions and the corresponding campaign spend.",
+      "label": "Book a Business Strategy Call"
+    }
   }
 ];
