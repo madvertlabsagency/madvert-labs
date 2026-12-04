@@ -265,7 +265,7 @@ export const december2026Articles: Article[] = [
           },
           {
             "type": "p",
-            "text": "For a custom manufacturer, an RFQ might require product type, quantity, delivery location, deadline and a reachable buyer. Artwork can be optional when the manufacturer offers design help. Mark each field as required or optional before the form goes live."
+            "text": "For a custom manufacturer, an RFQ might require product type, quantity, delivery location, deadline and a reachable buyer. Artwork can be optional when the manufacturer offers design help. Mark each field as required or optional before the form goes live. Exporters can start from our [accepted RFQ criteria for B2B exporters](/insights/b2b-exporter-accepted-rfq-criteria)."
           }
         ]
       },
@@ -310,7 +310,7 @@ export const december2026Articles: Article[] = [
           },
           {
             "type": "p",
-            "text": "Example: 20 submissions, three duplicates and five out-of-scope requests leave 12 accepted enquiries. If nine were contacted, investigate the three unworked records before buying more traffic. Report opportunities and revenue only when the client has confirmed those stages."
+            "text": "Example: 20 submissions, three duplicates and five out-of-scope requests leave 12 accepted enquiries. If nine were contacted, investigate the three unworked records before buying more traffic. For phone enquiries, the [missed-call audit](/insights/missed-call-audit-before-lead-spend) shows how to measure the same gap. Report opportunities and revenue only when the client has confirmed those stages."
           }
         ]
       }
@@ -1067,7 +1067,7 @@ export const december2026Articles: Article[] = [
         "blocks": [
           {
             "type": "p",
-            "text": "Separate appointment quality from closing performance. If nine accepted meetings produce three proposals, review the reasons the other six did not advance. A poorly matched company points back to targeting. A quote delayed for a week points to internal sales capacity. Give opportunities a realistic sales cycle before comparing wins."
+            "text": "Separate appointment quality from closing performance. If nine accepted meetings produce three proposals, review the reasons the other six did not advance. A poorly matched company points back to targeting. A quote delayed for a week points to internal sales capacity. Give opportunities a realistic sales cycle before comparing wins; our guide to [comparing lead sources with different closing times](/insights/compare-lead-sources-different-sales-cycles) shows a cohort method."
           },
           {
             "type": "p",
@@ -1462,5 +1462,770 @@ export const december2026Articles: Article[] = [
       "body": "Bring a completed order cohort, anonymised courier dispositions and the corresponding campaign spend.",
       "label": "Book a Business Strategy Call"
     }
-  }
+  },
+  {
+      "slug": "b2b-exporter-accepted-rfq-criteria",
+      "title": "What Should a B2B Exporter Count as an Accepted RFQ Before Paying an Agency?",
+      "metaTitle": "Accepted RFQ Criteria for B2B Exporters",
+      "description": "An acceptance sheet for exporters paying an agency per RFQ: required fields, rejection reasons, duplicates and a 48-hour review window agreed before launch.",
+      "eyebrow": "Buyer’s guide",
+      "category": "Lead generation",
+      "author": "organization",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "answer": [
+        "Count an RFQ as accepted only when a reachable business buyer has asked for a price on something you make, with enough detail to quote: product, quantity, destination and timeline. Write those fields, the rejection reasons and the review window into the agreement before the first campaign runs, and pay only for records that pass."
+      ],
+      "sections": [
+        {
+          "id": "definition",
+          "label": "Definition",
+          "title": "Separate an enquiry from a quotable request",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "An exporter receives many messages that look like demand: a catalogue request, a supplier pitch, a student project, a buyer asking for prices with no quantity. A [qualified RFQ](/glossary/qualified-rfq) is narrower. Your estimator can open it and start pricing without a discovery call."
+            },
+            {
+              "type": "p",
+              "text": "Agree that definition in writing with the agency, using your own product lines. A garment exporter, a surgical instrument maker and a custom patch manufacturer will each need different minimum details. The test is simple: could your sales team send a quotation or a precise follow-up question within one working day?"
+            }
+          ]
+        },
+        {
+          "id": "acceptance-sheet",
+          "label": "Acceptance sheet",
+          "title": "The RFQ acceptance sheet",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Copy this sheet into the agreement and into the CRM as required fields. Mark each line as required or optional for your business before launch, not after the first invoice."
+            },
+            {
+              "type": "table",
+              "caption": "RFQ acceptance sheet (adapt the fields to your product lines)",
+              "rowHeader": "Field",
+              "columns": [
+                "Accept when",
+                "Reject or hold when"
+              ],
+              "rows": [
+                {
+                  "label": "Buyer identity",
+                  "cells": [
+                    "Named person with a business email, company website or verifiable company page",
+                    "No name, a free email with no company trace, or a known competitor"
+                  ]
+                },
+                {
+                  "label": "Product",
+                  "cells": [
+                    "Matches a product line or capability you list",
+                    "Asks for something you do not make or source"
+                  ]
+                },
+                {
+                  "label": "Quantity",
+                  "cells": [
+                    "A number or a range at or above your minimum order quantity",
+                    "No quantity, or below your minimum with no sample request agreed"
+                  ]
+                },
+                {
+                  "label": "Specification",
+                  "cells": [
+                    "Size, material, finish or a reference file, as your line requires",
+                    "Too vague to price, after one clarification attempt"
+                  ]
+                },
+                {
+                  "label": "Destination",
+                  "cells": [
+                    "Country and city, or delivery terms such as FOB or DDP",
+                    "Missing, when freight changes the price"
+                  ]
+                },
+                {
+                  "label": "Timeline",
+                  "cells": [
+                    "A required delivery or decision date",
+                    "No timeline, if you have agreed it is required"
+                  ]
+                },
+                {
+                  "label": "Contactability",
+                  "cells": [
+                    "Answers email, phone or WhatsApp within the review window",
+                    "Bounced email, wrong number or no reply after the agreed attempts"
+                  ]
+                },
+                {
+                  "label": "Uniqueness",
+                  "cells": [
+                    "First record from this buyer for this product in the period",
+                    "Repeat submission or correction of an existing request"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Keep the sheet short. Every extra required field lowers form completion, so only require what changes the price or the decision to quote. Specification can often be collected in the first reply rather than on the form."
+            }
+          ]
+        },
+        {
+          "id": "billing-rules",
+          "label": "Billing rules",
+          "title": "Write the edge cases into the agreement",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Most disputes come from records nobody discussed. Settle these before launch:"
+            },
+            {
+              "type": "checklist",
+              "label": "Clauses to agree",
+              "items": [
+                {
+                  "text": "Review window",
+                  "detail": "The exporter accepts or rejects each record within an agreed period, for example 48 working hours. Records not reviewed in time count as accepted."
+                },
+                {
+                  "text": "Rejection reasons",
+                  "detail": "Each rejection carries one reason from the sheet, so the agency can fix targeting or the form."
+                },
+                {
+                  "text": "Duplicates",
+                  "detail": "A correction or second submission from the same buyer attaches to the original record and is billed once."
+                },
+                {
+                  "text": "Unreachable buyers",
+                  "detail": "Agree the number of contact attempts and the channels before a record can be rejected as unreachable."
+                },
+                {
+                  "text": "Won and lost deals",
+                  "detail": "Acceptance is about quotability, not the outcome. A lost quote is still an accepted RFQ."
+                },
+                {
+                  "text": "Credits",
+                  "detail": "State whether rejected records are credited against the next invoice or never billed."
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "label": "Why acceptance, not sales",
+              "text": [
+                "An agency controls the targeting, offer and form. It does not control your pricing, lead time or follow-up. Paying on accepted RFQs keeps each side responsible for what it can change. Track quotes sent and orders won separately to judge the channel over time."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "worked-example",
+          "label": "Worked example",
+          "title": "Reconcile one month of records",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Illustrative month for a Sialkot exporter paying per accepted RFQ:"
+            },
+            {
+              "type": "table",
+              "caption": "Illustrative reconciliation, not a client result",
+              "rowHeader": "Stage",
+              "columns": [
+                "Records",
+                "Note"
+              ],
+              "rows": [
+                {
+                  "label": "Form submissions",
+                  "cells": [
+                    "64",
+                    "Everything the campaign delivered"
+                  ]
+                },
+                {
+                  "label": "Duplicates merged",
+                  "cells": [
+                    "6",
+                    "Corrections and repeat submissions"
+                  ]
+                },
+                {
+                  "label": "Rejected: out of scope",
+                  "cells": [
+                    "9",
+                    "Products the factory does not make"
+                  ]
+                },
+                {
+                  "label": "Rejected: below minimum order",
+                  "cells": [
+                    "7",
+                    "No sample order agreed"
+                  ]
+                },
+                {
+                  "label": "Rejected: unreachable",
+                  "cells": [
+                    "4",
+                    "Three attempts over two days"
+                  ]
+                },
+                {
+                  "label": "Accepted RFQs",
+                  "cells": [
+                    "38",
+                    "Billable at the agreed rate"
+                  ]
+                },
+                {
+                  "label": "Quotes sent",
+                  "cells": [
+                    "31",
+                    "Seven accepted RFQs not yet quoted"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Two decisions follow. The agency should address the 16 out-of-scope and below-minimum records, perhaps by stating the minimum order on the landing page. The exporter should ask why seven accepted RFQs have no quote before buying more volume. The [cost per qualified lead calculator](/tools/cost-per-qualified-lead-calculator) turns the same counts into cost per accepted RFQ and cost per order."
+            }
+          ]
+        },
+        {
+          "id": "before-signing",
+          "label": "Before you sign",
+          "title": "Test the definition on sample records",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Write five sample records, including one borderline case, and ask the agency and your sales lead to classify them separately. Where they disagree, tighten the sheet and repeat. If the agency also handles delivery into your CRM, use the checks in our guide to [white-label lead generation handoffs](/insights/white-label-lead-generation-handoff), which covers record identifiers, notifications and stage ownership."
+            },
+            {
+              "type": "p",
+              "text": "When you compare providers, ask each one to fill in the same acceptance sheet and quote a price per accepted RFQ. Our [B2B lead generation service](/services/b2b-lead-generation) works this way, and the [agency lead generation case study](/case-studies/agency-lead-generation) shows how qualified applications were reported."
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Should an exporter pay per RFQ or per order?",
+          "a": "Per accepted RFQ is usually fairer, because the agency cannot control pricing, lead time or follow-up. Track orders separately to judge the channel over several months."
+        },
+        {
+          "q": "Who decides whether an RFQ is accepted?",
+          "a": "The exporter, using the written sheet and within the agreed review window. Each rejection should carry a reason the agency can act on."
+        },
+        {
+          "q": "What about buyers who only want a sample?",
+          "a": "Decide in advance. Some exporters accept sample requests above a stated value; others treat them as a separate, lower-priced record type."
+        }
+      ],
+      "related": [
+        {
+          "href": "/services/b2b-lead-generation",
+          "anchor": "B2B lead generation",
+          "note": "How we price and report qualified RFQs."
+        },
+        {
+          "href": "/glossary/qualified-rfq",
+          "anchor": "What is a qualified RFQ?",
+          "note": "The short definition behind the acceptance sheet."
+        },
+        {
+          "href": "/insights/white-label-lead-generation-handoff",
+          "anchor": "White-label lead handoff",
+          "note": "Record delivery, notifications and stage ownership."
+        }
+      ],
+      "cta": {
+        "title": "Agree your RFQ definition before launch",
+        "body": "Send us your product lines and minimum order quantities. We will draft an acceptance sheet your sales team can review.",
+        "label": "Book a Business Strategy Call"
+      }
+    },
+    {
+      "slug": "missed-call-audit-before-lead-spend",
+      "title": "Should You Buy More Leads or Fix Missed Calls First?",
+      "metaTitle": "Audit Missed Calls Before Raising Lead Spend",
+      "description": "Use last week's call log to work out how many paid enquiries went unanswered, and decide whether to raise ad spend or improve callback coverage first.",
+      "eyebrow": "Buyer’s guide",
+      "category": "Lead generation",
+      "author": "organization",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "answer": [
+        "Pull last week's inbound calls and count how many were answered live, returned within an hour, returned later or never returned. If more than about one in ten paid calls had no answer and no callback, fix coverage before you raise spend, because extra budget will buy more calls that meet the same gap."
+      ],
+      "sections": [
+        {
+          "id": "data",
+          "label": "Step 1",
+          "title": "Collect one week of call data",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "You need four numbers per day: calls received, calls answered live, missed calls returned within one hour, and missed calls returned later or not at all. Your phone system, PBX or call-tracking report usually has the first two. The callback columns may need a manual check of outgoing calls against missed numbers."
+            },
+            {
+              "type": "p",
+              "text": "If calls come from Google Ads, the [call reporting in Google Ads](https://support.google.com/google-ads/answer/6095882) shows call start time, duration and whether a call was missed, when a Google forwarding number is used. Add WhatsApp calls and messages to the sheet if your ads offer that route, since they wait in the same queue."
+            }
+          ]
+        },
+        {
+          "id": "worksheet",
+          "label": "Step 2",
+          "title": "Fill in the missed-call worksheet",
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Missed-call worksheet, with an illustrative week filled in",
+              "rowHeader": "Line",
+              "columns": [
+                "How to get it",
+                "Illustrative week"
+              ],
+              "rows": [
+                {
+                  "label": "A. Calls received",
+                  "cells": [
+                    "Phone system or call report",
+                    "140"
+                  ]
+                },
+                {
+                  "label": "B. Answered live",
+                  "cells": [
+                    "Phone system",
+                    "98"
+                  ]
+                },
+                {
+                  "label": "C. Missed, returned within 1 hour",
+                  "cells": [
+                    "Outgoing calls matched to missed numbers",
+                    "18"
+                  ]
+                },
+                {
+                  "label": "D. Missed, returned after 1 hour",
+                  "cells": [
+                    "Same check",
+                    "9"
+                  ]
+                },
+                {
+                  "label": "E. Missed, never returned",
+                  "cells": [
+                    "A − B − C − D",
+                    "15"
+                  ]
+                },
+                {
+                  "label": "F. Unanswered share",
+                  "cells": [
+                    "E ÷ A",
+                    "10.7%"
+                  ]
+                },
+                {
+                  "label": "G. Late or no response share",
+                  "cells": [
+                    "(D + E) ÷ A",
+                    "17.1%"
+                  ]
+                },
+                {
+                  "label": "H. Ad cost for the week",
+                  "cells": [
+                    "Ads accounts",
+                    "PKR 210,000"
+                  ]
+                },
+                {
+                  "label": "I. Cost per call",
+                  "cells": [
+                    "H ÷ A",
+                    "PKR 1,500"
+                  ]
+                },
+                {
+                  "label": "J. Spend on calls nobody returned",
+                  "cells": [
+                    "E × I",
+                    "PKR 22,500"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Line J is the number owners usually find persuasive: in this illustrative week, about PKR 22,500 of ad spend bought calls that nobody ever returned. Calls returned after an hour (line D) are not lost, but in many service categories the caller has already contacted the next business by then."
+            }
+          ]
+        },
+        {
+          "id": "decision",
+          "label": "Step 3",
+          "title": "Decide: more spend or better coverage",
+          "blocks": [
+            {
+              "type": "diagram",
+              "label": "Decision path",
+              "steps": [
+                {
+                  "name": "Unanswered share above 10%?",
+                  "text": "Fix coverage first. Hold spend steady until it falls."
+                },
+                {
+                  "name": "Late or no response above 20%?",
+                  "text": "Add a callback rule and an owner for each shift before scaling."
+                },
+                {
+                  "name": "Both below the line?",
+                  "text": "Coverage is not the bottleneck. Judge spend on cost per qualified enquiry."
+                },
+                {
+                  "name": "Misses bunched in hours?",
+                  "text": "Change ad scheduling or staffing for those hours, not the whole budget."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "The 10% and 20% lines are starting thresholds, not industry standards. Set your own based on what a missed caller is worth. A clinic booking appointments and an exporter taking RFQs will tolerate different gaps."
+            },
+            {
+              "type": "p",
+              "text": "Look at when the misses happen. If most fall during lunch, after 6 pm or on Fridays, the fix might be a shift change or an ad schedule that pauses call-only ads outside staffed hours. Google Ads lets you show [call assets](https://support.google.com/google-ads/answer/2453991) only when your business can answer."
+            }
+          ]
+        },
+        {
+          "id": "fixes",
+          "label": "Step 4",
+          "title": "Coverage fixes, cheapest first",
+          "blocks": [
+            {
+              "type": "checklist",
+              "label": "Fixes to try before raising spend",
+              "items": [
+                {
+                  "text": "Name an owner per shift",
+                  "detail": "One person is responsible for returning every missed call in that period."
+                },
+                {
+                  "text": "Set a callback rule",
+                  "detail": "For example, every missed call is returned within 15 minutes during working hours."
+                },
+                {
+                  "text": "Send an instant text or WhatsApp reply",
+                  "detail": "Acknowledge the missed call and offer a time. Follow WhatsApp Business messaging rules."
+                },
+                {
+                  "text": "Match ad hours to staffed hours",
+                  "detail": "Schedule call-focused ads for the hours someone can answer."
+                },
+                {
+                  "text": "Log the outcome of every call",
+                  "detail": "Qualified, not a fit, spam or wrong number, so the ads can be judged on quality."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "If callbacks keep slipping, automation helps: missed-call alerts, an instant reply and a task in the CRM. Our guide on [how to automate lead follow-up](/insights/how-to-automate-lead-follow-up) explains the setup, and a [revenue response system](/glossary/revenue-response-system) describes the full loop from enquiry to booked appointment."
+            }
+          ]
+        },
+        {
+          "id": "measure",
+          "label": "Step 5",
+          "title": "Re-run the worksheet after two weeks",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Repeat the worksheet with the same definitions. If the unanswered share falls and spend is unchanged, the extra conversations came from better coverage, not from more budget. Only then test a spend increase, and judge it on qualified calls rather than total calls."
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What if my phone system does not show missed calls?",
+          "a": "Use a call-tracking number or a Google forwarding number for ad traffic, or ask the receptionist to log missed calls by hand for one week. One honest week is enough to decide."
+        },
+        {
+          "q": "Does a voicemail count as answered?",
+          "a": "No. Count it as missed until someone returns the call, and record when they did."
+        },
+        {
+          "q": "Should I stop ads when no one can answer?",
+          "a": "For call-focused campaigns, usually yes. Form and WhatsApp campaigns can keep running if someone replies first thing next morning."
+        }
+      ],
+      "related": [
+        {
+          "href": "/services/automation-revenue-systems",
+          "anchor": "CRM and follow-up automation",
+          "note": "Missed-call alerts, instant replies and callback tasks."
+        },
+        {
+          "href": "/insights/how-to-automate-lead-follow-up",
+          "anchor": "Automate lead follow-up",
+          "note": "The steps behind a reliable first response."
+        },
+        {
+          "href": "/services/ai-agents",
+          "anchor": "AI lead response agents",
+          "note": "Out-of-hours replies on WhatsApp and website chat."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Measure calls from ads",
+          "publisher": "Google Ads Help",
+          "url": "https://support.google.com/google-ads/answer/6095882"
+        },
+        {
+          "title": "About call assets",
+          "publisher": "Google Ads Help",
+          "url": "https://support.google.com/google-ads/answer/2453991"
+        }
+      ],
+      "cta": {
+        "title": "Bring last week's call log",
+        "body": "We will fill in the worksheet with you and show whether your next rupee should go to ads or to callback coverage.",
+        "label": "Book a Business Strategy Call"
+      }
+    },
+    {
+      "slug": "compare-lead-sources-different-sales-cycles",
+      "title": "How Can a Sales Manager Compare Two Lead Sources with Different Closing Times?",
+      "metaTitle": "Compare Lead Sources with Different Sales Cycles",
+      "description": "Compare lead sources fairly when one closes in days and another in months: monthly cohorts, a fixed observation window and cost per won deal at the same age.",
+      "eyebrow": "Buyer’s guide",
+      "category": "Measurement",
+      "author": "organization",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "answer": [
+        "Group leads by the month they arrived, then compare each source at the same age, for example 30, 60 and 90 days after arrival. Judge them on cost per qualified lead early and cost per won deal once both cohorts have had the same time to close, rather than on whichever source closes first."
+      ],
+      "sections": [
+        {
+          "id": "problem",
+          "label": "The problem",
+          "title": "Why this month's report favours the fast source",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Suppose Meta lead forms close in about two weeks and Google Search enquiries for larger projects close in about two months. A report on deals won this month counts most of Meta's recent leads and almost none of Google's. The slow source looks worse even if its leads are worth more."
+            },
+            {
+              "type": "p",
+              "text": "Ad platforms face the same issue. Google Ads only credits a conversion within its [conversion window](https://support.google.com/google-ads/answer/3123169), so a sale that closes after the window is not counted unless the window is long enough. Your CRM report should not repeat that mistake."
+            }
+          ]
+        },
+        {
+          "id": "cohorts",
+          "label": "Method",
+          "title": "Build a cohort table",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Export leads with three fields: source, date created and date won (blank if open). Group by source and month created. Then count, for each cohort, how many were won within 30, 60 and 90 days of arrival."
+            },
+            {
+              "type": "table",
+              "caption": "Illustrative September cohorts, not client results",
+              "rowHeader": "Measure",
+              "columns": [
+                "Source A: Meta lead forms",
+                "Source B: Google Search"
+              ],
+              "rows": [
+                {
+                  "label": "Ad spend",
+                  "cells": [
+                    "PKR 300,000",
+                    "PKR 300,000"
+                  ]
+                },
+                {
+                  "label": "Leads",
+                  "cells": [
+                    "200",
+                    "60"
+                  ]
+                },
+                {
+                  "label": "Qualified leads",
+                  "cells": [
+                    "50",
+                    "36"
+                  ]
+                },
+                {
+                  "label": "Cost per qualified lead",
+                  "cells": [
+                    "PKR 6,000",
+                    "PKR 8,333"
+                  ]
+                },
+                {
+                  "label": "Won by day 30",
+                  "cells": [
+                    "6",
+                    "2"
+                  ]
+                },
+                {
+                  "label": "Won by day 60",
+                  "cells": [
+                    "8",
+                    "7"
+                  ]
+                },
+                {
+                  "label": "Won by day 90",
+                  "cells": [
+                    "8",
+                    "10"
+                  ]
+                },
+                {
+                  "label": "Cost per won deal at day 90",
+                  "cells": [
+                    "PKR 37,500",
+                    "PKR 30,000"
+                  ]
+                },
+                {
+                  "label": "Average deal value",
+                  "cells": [
+                    "PKR 90,000",
+                    "PKR 160,000"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "At day 30, Source A looks three times better. At day 90, Source B has won more deals for the same spend, at a higher average value. Neither number is wrong; they answer different questions. Day-30 figures tell you about cash flow. Day-90 figures tell you which source builds more revenue."
+            }
+          ]
+        },
+        {
+          "id": "window",
+          "label": "Observation window",
+          "title": "Pick the window from your own sales data",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Look at deals won last quarter and find how many days most of them took from first enquiry to signature. Choose a window that covers most of them, perhaps 60 or 90 days. Compare sources only on cohorts old enough to have completed that window."
+            },
+            {
+              "type": "checklist",
+              "label": "Rules that keep the comparison fair",
+              "items": [
+                {
+                  "text": "Same qualification rule for both sources",
+                  "detail": "Write it down. See [what a qualified lead means](/glossary/qualified-lead)."
+                },
+                {
+                  "text": "Same follow-up speed",
+                  "detail": "A source that waits two days for a callback will close less, whatever its quality."
+                },
+                {
+                  "text": "Same cost basis",
+                  "detail": "Include agency fees and creative costs for both, or for neither."
+                },
+                {
+                  "text": "Only compare mature cohorts",
+                  "detail": "Mark open cohorts as provisional in the report."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "decision",
+          "label": "Decision",
+          "title": "Turn the cohort table into a budget decision",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "While cohorts mature, judge both sources on cost per qualified lead and the share of qualified leads booked into a meeting.",
+                "Once a cohort completes the window, compare cost per won deal and revenue per rupee spent.",
+                "Move budget gradually towards the better mature result, and keep the faster source if you need near-term cash flow.",
+                "Feed won deals back to the ad platforms. Google Ads supports [offline conversion imports](https://support.google.com/google-ads/answer/7012522), so bidding can learn from closed revenue rather than form fills."
+              ]
+            },
+            {
+              "type": "p",
+              "text": "The [cost per qualified lead calculator](/tools/cost-per-qualified-lead-calculator) works out cost per qualified lead and cost per closed deal for each source. For the wider choice between platforms, read [Meta Ads vs Google Ads for lead generation](/insights/meta-ads-vs-google-ads-lead-generation)."
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How many leads does a cohort need?",
+          "a": "Enough that one extra won deal does not swing the result. With fewer than about five won deals per source, treat the comparison as a direction, not a verdict."
+        },
+        {
+          "q": "What if a lead touches both sources?",
+          "a": "Pick one rule, such as first touch or the source on the lead form, and apply it to both cohorts. Changing the rule mid-comparison breaks the table."
+        },
+        {
+          "q": "Can the agency produce this report?",
+          "a": "Yes, if it has read access to the CRM stages and won dates. Ask for the cohort table monthly, with open cohorts marked provisional."
+        }
+      ],
+      "related": [
+        {
+          "href": "/tools/cost-per-qualified-lead-calculator",
+          "anchor": "CPL and CPQL calculator",
+          "note": "Cost per qualified lead and per closed deal."
+        },
+        {
+          "href": "/insights/meta-ads-vs-google-ads-lead-generation",
+          "anchor": "Meta Ads vs Google Ads",
+          "note": "How the two platforms differ for lead generation."
+        },
+        {
+          "href": "/services/client-acquisition",
+          "anchor": "Client acquisition",
+          "note": "Campaigns judged on qualified leads and revenue."
+        }
+      ],
+      "sources": [
+        {
+          "title": "About conversion windows",
+          "publisher": "Google Ads Help",
+          "url": "https://support.google.com/google-ads/answer/3123169"
+        },
+        {
+          "title": "Set up offline conversions using Google Click ID (GCLID)",
+          "publisher": "Google Ads Help",
+          "url": "https://support.google.com/google-ads/answer/7012522"
+        }
+      ],
+      "cta": {
+        "title": "Compare your sources on the same clock",
+        "body": "Share an export of last quarter's leads. We will build the cohort table and show which source earns more at the same age.",
+        "label": "Book a Business Strategy Call"
+      }
+    }
 ];

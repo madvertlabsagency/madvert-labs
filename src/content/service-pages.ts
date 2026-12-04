@@ -602,6 +602,7 @@ export const servicePages: Record<string, ServicePageContent> = {
       { key: "google-ads", anchor: "Google Ads for buyers already searching", note: "Capture B2B demand that already exists." },
       { key: "automation-revenue-systems", anchor: "CRM and follow up for longer sales cycles", note: "Pipelines, nurture and booking after the enquiry." },
       { href: "/glossary/qualified-rfq", anchor: "What is a qualified RFQ?", note: "The standard for manufacturer and supplier enquiries." },
+      { href: "/insights/b2b-exporter-accepted-rfq-criteria", anchor: "Accepted RFQ criteria for exporters", note: "An acceptance sheet to agree before paying per RFQ." },
       { href: "/white-label-partnership", anchor: "White label lead generation for agencies", note: "The same system delivered under an agency's brand." },
     ],
     resources: ["qualified-lead-generation-playbook", "automated-lead-engine", "build-that-offer"],
