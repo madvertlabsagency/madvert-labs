@@ -1462,5 +1462,350 @@ export const december2026Articles: Article[] = [
       "body": "Bring a completed order cohort, anonymised courier dispositions and the corresponding campaign spend.",
       "label": "Book a Business Strategy Call"
     }
+  },
+  {
+    "slug": "seo-agency-backlink-proposal",
+    "title": "Should You Approve the Backlink Package in Your SEO Proposal?",
+    "metaTitle": "How to Review an SEO Agency’s Backlink Package",
+    "description": "Evaluate an SEO agency’s proposed placements, distinguish editorial outreach from paid distribution and set acceptance criteria before funding a backlink package.",
+    "category": "SEO & AI search",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "cover": {
+      "src": "/images/insights/seo-agency-backlink-proposal.webp",
+      "alt": "Chain link and magnifying glass resting on an editorial proof"
+    },
+    "answer": [
+      "Ask the agency to walk through one proposed placement. Who reads the publication, why would its editor cite your page, and does money change hands? Approve a budget once you understand what you are buying and how you will assess delivery."
+    ],
+    "sections": [
+      {
+        "id": "sample",
+        "label": "Publisher sample",
+        "title": "Follow one proposed link from pitch to reader",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A Pakistani bedding exporter receives an offer for ten placements. Ask for one comparable published article and its intended destination. A sourcing guide read by hotel procurement teams could send someone to a fabric specification sheet. A general lifestyle post linking to the homepage offers a different audience and a much less specific next step."
+          },
+          {
+            "type": "p",
+            "text": "Read the surrounding paragraph with the link removed. Does the claim still need evidence? Open the destination on a phone and locate that evidence. If the only available asset is a product catalogue, the first purchase may need to be a credible specification or comparison page."
+          }
+        ]
+      },
+      {
+        "id": "payment",
+        "label": "Commercial terms",
+        "title": "Separate the editor’s decision from the invoice",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Ask in writing who receives payment, whether a placement or particular anchor is guaranteed, and who decides the final wording. Google identifies buying links for ranking purposes as link spam. For paid placements Google prefers rel=\"sponsored\" and also accepts nofollow. A publisher can sell useful distribution without promising a ranking benefit."
+          },
+          {
+            "type": "p",
+            "text": "For earned outreach, agree to review the pitch list, outreach work and editorial responses. An independent editor may decline. For sponsorship, request the audience description, disclosure, destination, reporting window and link qualification. Review the published link as well as the contract."
+          }
+        ]
+      },
+      {
+        "id": "example",
+        "label": "Worked example",
+        "title": "Give the two budgets different acceptance tests",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative quote: PKR 60,000 covers outreach to six relevant trade editors. A second PKR 60,000 quote buys two newsletter sponsorships. Dividing the first fee by six gives the cost per pitch, not the cost per published article. The second costs PKR 30,000 per insertion before production. Neither figure predicts a lead."
+          },
+          {
+            "type": "p",
+            "text": "For outreach, inspect the six pitches and any resulting citations. For the newsletter, check the two insertions, tagged destination and referral enquiries. If five attributable enquiries include two hotels that meet the sales criteria, the illustrative sponsorship cost is PKR 30,000 per qualified enquiry. Record the reporting period and any untracked replies."
+          }
+        ]
+      },
+      {
+        "id": "decision",
+        "label": "Approval",
+        "title": "Write a one-paragraph purchase condition",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Name the audience, destination, paid or earned basis, editorial control and evidence due. Require approval for substitutions. If a vendor withholds the payment arrangement or guarantees a paid link will pass ranking credit, hold that line item and request a revised scope."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does a high domain score settle the decision?",
+        "a": "A third-party score does not tell you who reads the specific page, how the link was obtained or whether the linked material helps the reader."
+      },
+      {
+        "q": "What if a publisher removes a link?",
+        "a": "Agree how removals are reported and what the supplier can remedy. A replacement sponsorship and a new editorial pitch require different approvals."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/seo",
+        "anchor": "SEO services",
+        "note": "Discuss outreach and the pages worth citing."
+      },
+      {
+        "href": "/insights/seo-audit-deliverables",
+        "anchor": "SEO audit deliverables",
+        "note": "Check whether the proposed destination is ready."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Spam policies for Google web search",
+        "publisher": "Google Search Central",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies#link-spam"
+      },
+      {
+        "title": "Qualify outbound links",
+        "publisher": "Google Search Central",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+      }
+    ],
+    "cta": {
+      "title": "Review a proposed backlink package",
+      "body": "Bring a redacted quote, one publisher sample and the page you want prospective buyers to visit.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "google-ads-out-of-area-enquiries",
+    "title": "Why Is Your Google Ads Agency Sending Out-of-Area Enquiries?",
+    "metaTitle": "Google Ads Location Targeting for Service Businesses",
+    "description": "Compare campaign settings, matched locations and actual job addresses to decide whether your Google Ads agency should narrow targeting for a local service.",
+    "category": "Paid advertising",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "cover": {
+      "src": "/images/insights/google-ads-out-of-area-enquiries.webp",
+      "alt": "Two map pins on either side of a blue service boundary"
+    },
+    "answer": [
+      "Compare the location Google matched with the address where the customer needs service. Someone calling from Lahore may be booking a repair in Karachi. Decide which jobs you can fulfil before asking the agency to exclude a city."
+    ],
+    "sections": [
+      {
+        "id": "brief",
+        "label": "Service boundary",
+        "title": "Give the agency a dispatch rule",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "List areas served every day, areas served only above a minimum order, and places you cannot reach. Have the dispatcher describe one borderline job. A radius around an office can include an area across a river where travel time makes a small repair uneconomic."
+          },
+          {
+            "type": "p",
+            "text": "Record job area, service requested and acceptance reason against each enquiry. Use an area label in the reporting sheet. An agency reviewing delivery coverage seldom needs a customer’s full address."
+          }
+        ]
+      },
+      {
+        "id": "report",
+        "label": "Campaign evidence",
+        "title": "Ask which location matched the click",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Request the active campaign’s targeted and excluded areas, its advanced location option and a matched-locations report for the same dates as the enquiry log. Google can use physical presence or interest, depending on campaign settings. Its location signals are estimates. A matched location is not a verified job address."
+          },
+          {
+            "type": "p",
+            "text": "For a local emergency repair, discuss a presence-focused test. A property manager booking repairs remotely changes the economics. Keep those enquiries identifiable so you can tell whether narrowing reach loses customers."
+          }
+        ]
+      },
+      {
+        "id": "numbers",
+        "label": "Worked example",
+        "title": "Calculate the cost per serviceable enquiry",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative week: PKR 48,000 buys 24 enquiries. Dispatch confirms 15 local jobs, rejects six outside the area and still needs an address for three. Report PKR 2,000 per enquiry and PKR 3,200 per confirmed serviceable enquiry. Leave the three unknowns visible. If all qualify, the latter cost falls to about PKR 2,667."
+          },
+          {
+            "type": "p",
+            "text": "After a location change, PKR 42,000 produces 14 confirmed serviceable enquiries, or PKR 3,000 each. That is a lower unit cost alongside one fewer confirmed opportunity. Compare booked work, margin, unresolved enquiries and staffing capacity before expanding the change."
+          }
+        ]
+      },
+      {
+        "id": "action",
+        "label": "Decision",
+        "title": "Choose the smallest change that addresses the cause",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "If the setting includes interest and most rejected requests are for distant jobs, test a tighter setting in the affected campaign. If callers misunderstand the offer, clarify coverage on the ad and booking page. If dispatch labels are missing, repair that evidence first. Record the date and keep a comparable period for review."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can the agency guarantee every click comes from my city?",
+        "a": "Google combines several signals to estimate location. Ask for a review process for exceptions and an explicit service-area message."
+      },
+      {
+        "q": "Should a caller’s phone prefix trigger an exclusion?",
+        "a": "Confirm the actual job location. A remote owner may purchase work inside the service area."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/google-ads",
+        "anchor": "Google Ads management",
+        "note": "Review campaign settings and measurement."
+      },
+      {
+        "href": "/insights/local-seo-agency-service-area-brief",
+        "anchor": "Service-area brief",
+        "note": "Use dispatch coverage to describe the business accurately."
+      }
+    ],
+    "sources": [
+      {
+        "title": "About targeting geographic locations",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/2453995"
+      },
+      {
+        "title": "View matched locations and distance reports",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/7492954"
+      }
+    ],
+    "cta": {
+      "title": "Review a service-area campaign",
+      "body": "Bring a campaign location export, your coverage rules and an anonymised sample of accepted and rejected jobs.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "social-media-retainer-originals-and-versions",
+    "title": "How Many Original Videos Are in Your Social Media Retainer?",
+    "metaTitle": "Compare Social Media Retainers by Original Video",
+    "description": "Compare shoot days, original concepts, edits, versions and posting responsibilities so your social media production quote covers the work your team needs.",
+    "category": "Marketing strategy",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "cover": {
+      "src": "/images/insights/social-media-retainer-originals-and-versions.webp",
+      "alt": "Product photo contact sheet beside a clapperboard and carton"
+    },
+    "answer": [
+      "Ask each agency to turn its monthly post count into a delivery calendar. Label each item as a new concept, a version of an existing edit or a distribution task. Then price the filming and approvals your team must supply."
+    ],
+    "sections": [
+      {
+        "id": "inventory",
+        "label": "Deliverables",
+        "title": "Trace one concept through the calendar",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A bedding brand wants to show how a duvet cover fastens. One demonstration might become a full vertical video, a shorter cut with a different opening and three platform uploads. That is one filmed demonstration. The shorter cut can be valuable when the buyer is testing an opening, and three uploads can save staff time. Count each against its actual purpose."
+          },
+          {
+            "type": "p",
+            "text": "Ask for a sample line with concept, filming owner, edit length, variants, channel, caption, approval date and posting owner. Mark any item that requires your staff to provide usable footage. A package that starts at editing will slip if nobody owns the shoot."
+          }
+        ]
+      },
+      {
+        "id": "example",
+        "label": "Worked comparison",
+        "title": "Normalise two quotes against the same brief",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative brief: four distinct product demonstrations, each with two opening variants, across two platforms. Quote A costs PKR 80,000 and includes the shoot, four masters and four alternate edits. Quote B costs PKR 54,000 for editing the same outputs from supplied footage. Your estimated filming and coordination cost is PKR 30,000. The comparable totals are PKR 80,000 and PKR 84,000 before any distribution costs."
+          },
+          {
+            "type": "p",
+            "text": "Ask both teams whether the final eight edits include captions, clean versions and platform-ready exports. If Quote B also includes publishing while A ends at file delivery, add your publishing cost to A before choosing. Treat every unpriced assumption as a question for the vendor."
+          }
+        ]
+      },
+      {
+        "id": "shoot",
+        "label": "Production",
+        "title": "Rehearse one difficult shot before committing",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For the fastening demonstration, give the producer the actual cover, the hand movement, required close-up and the product detail that must remain visible after cropping. Name who checks continuity and who signs off the first cut. A correction to a caption and a reshoot for the wrong fastening mechanism consume different resources."
+          },
+          {
+            "type": "p",
+            "text": "Put music, talent, paid advertising use, editable files and delivery duration on the approval sheet. Ask the supplier to identify any permissions or fees that change when an organic video becomes an ad. Get its answer for the intended channels before booking the shoot."
+          }
+        ]
+      },
+      {
+        "id": "renew",
+        "label": "Renewal",
+        "title": "Renew against the work your team used",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "At month end, reconcile approved concepts, delivered edits, posted versions and missed slots by owner. For each opening you tested, record the audience and distribution conditions. A cut that received paid reach and another that ran organically provide weak evidence for choosing a winning opening. Use the delivery log to adjust next month’s mix."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does cross-posting count as a deliverable?",
+        "a": "Yes, when scheduling, caption adaptation or moderation is included. Give it a separate line so you can also see the original production volume."
+      },
+      {
+        "q": "What counts as a revision round?",
+        "a": "Define one consolidated set of notes, the person responsible for submitting them and the turnaround. Agree which changes require a new concept or shoot."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/social-media-management",
+        "anchor": "Social media management",
+        "note": "Discuss planning, publishing and channel ownership."
+      },
+      {
+        "href": "/studios",
+        "anchor": "Madvert Studios",
+        "note": "Scope filming, edits and platform versions."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Monthly content packages and production responsibilities",
+        "publisher": "Virtuoso Media",
+        "url": "https://virtuosomedia.io/packages/"
+      },
+      {
+        "title": "Karachi shoot and content package inclusions",
+        "publisher": "The Qalam Studio",
+        "url": "https://theqalamstudio.com/"
+      }
+    ],
+    "cta": {
+      "title": "Compare two production quotes",
+      "body": "Bring your monthly offers, the footage you can supply and both vendors’ delivery lists.",
+      "label": "Book a Business Strategy Call"
+    }
   }
 ];
