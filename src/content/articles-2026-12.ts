@@ -1807,5 +1807,350 @@ export const december2026Articles: Article[] = [
       "body": "Bring your monthly offers, the footage you can supply and both vendors’ delivery lists.",
       "label": "Book a Business Strategy Call"
     }
+  },
+  {
+    "slug": "urdu-seo-translation-pilot",
+    "title": "Should You Pay an SEO Agency to Translate Your Site into Urdu?",
+    "metaTitle": "How to Scope an Urdu SEO Pilot in Pakistan",
+    "description": "Test demand, translation quality and the mobile enquiry journey on one Urdu service page before commissioning a site-wide multilingual SEO rollout.",
+    "eyebrow": "Buyer’s guide",
+    "category": "SEO & AI search",
+    "author": "organization",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "cover": {
+      "src": "/images/insights/urdu-seo-translation-pilot.webp",
+      "alt": "Two printed page proofs laid side by side on a blue desk"
+    },
+    "answer": [
+      "Buy one complete path from search question to enquiry before buying a page count. Pick a service where buyers already ask questions in Urdu, and include the estimate form, confirmation and follow-up instructions in the pilot."
+    ],
+    "sections": [
+      {
+        "id": "evidence",
+        "label": "Demand",
+        "title": "Start with the words buyers use before they ask for a price",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A Karachi installer might hear customers ask in Urdu whether an existing inverter can be reused, even when the product name on the quotation is in English. Collect anonymised questions from sales and compare them with available Search Console queries. Keep Urdu script, Roman Urdu and English examples separate. The language someone speaks on the phone does not establish which script they search in."
+          },
+          {
+            "type": "p",
+            "text": "Give the agency three real questions and ask which destination answers each one today. If an English product page already serves the model-number query, the best pilot might be a new Urdu explanation of the installation decision. Ask a fluent reviewer familiar with the product to check terminology, limitations and the promise in the call to action."
+          }
+        ]
+      },
+      {
+        "id": "scope",
+        "label": "Delivery",
+        "title": "Walk the page with someone who can approve the quote",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Hand the reviewer a phone. Ask them to find an eligibility condition, enter a mixed-script model number and understand what happens after submission. Check the right-to-left layout, phone numbers, units, error messages and the language switcher. Keep screenshots of the first broken step so the developer can reproduce it."
+          },
+          {
+            "type": "p",
+            "text": "Ask for separate accessible URLs for the language versions. If the agency uses hreflang, the corresponding pages should reference themselves and each other with the intended language labels and full URLs. Check the returned markup and follow the switcher in both directions. The annotations help Google understand alternatives. They cannot repair a mistranslated offer."
+          }
+        ]
+      },
+      {
+        "id": "cost",
+        "label": "Worked example",
+        "title": "Price the complete enquiry path",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative proposal: PKR 24,000 for copy and review, PKR 12,000 for form localisation and PKR 9,000 for template work. The pilot costs PKR 45,000. If a completed job contributes PKR 15,000 after variable costs, three additional jobs cover that one-time cost before ongoing maintenance. Three form submissions would only cover it if all three became additional completed jobs."
+          },
+          {
+            "type": "p",
+            "text": "Log the landing page, enquiry language and completed job where known. Compare against the English journey and ask whether customers switched language mid-visit. More Urdu submissions alongside fewer English submissions may indicate a better language choice for existing customers. That can justify a usability investment while leaving incremental acquisition uncertain."
+          }
+        ]
+      },
+      {
+        "id": "rollout",
+        "label": "Decision",
+        "title": "Expand the pages that share the proven need",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Request a rollout quote split between reusable template work and review per page. A pricing page with changing terms needs an owner for both versions. If translation approval repeatedly delays price updates, fix that workflow before adding the rest of the catalogue."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does every English page need an Urdu counterpart?",
+        "a": "Prioritise pages where the language changes a buying decision and someone can maintain both versions. A smaller, complete journey is easier to evaluate."
+      },
+      {
+        "q": "How soon can we judge the pilot?",
+        "a": "Check usability and technical delivery at launch. Wait for enough relevant visits and completed buying cycles before drawing a commercial conclusion."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/seo",
+        "anchor": "SEO services",
+        "note": "Scope language demand and implementation."
+      },
+      {
+        "href": "/insights/seo-audit-deliverables",
+        "anchor": "SEO audit deliverables",
+        "note": "Agree who tests the final URLs and handoff."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Tell Google about localized versions of your page",
+        "publisher": "Google Search Central",
+        "url": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+      },
+      {
+        "title": "Managing multi-regional and multilingual sites",
+        "publisher": "Google Search Central",
+        "url": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites"
+      }
+    ],
+    "cta": {
+      "title": "Scope an Urdu service-page pilot",
+      "body": "Bring one service page, three buyer questions and the person who approves product language.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "google-ads-primary-conversion-goal",
+    "title": "Which Conversion Should Your Google Ads Agency Bid On?",
+    "metaTitle": "Choosing a Primary Conversion Goal for Google Ads",
+    "description": "Audit the actions inside your campaign goal, trace duplicate events and calculate cost per genuine enquiry before approving a Google Ads bidding change.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Paid advertising",
+    "author": "organization",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "cover": {
+      "src": "/images/insights/google-ads-primary-conversion-goal.webp",
+      "alt": "Balance scale weighing a brass cube against small glass beads"
+    },
+    "answer": [
+      "Ask the agency to name the customer action that earns its budget and show where that action enters the campaign’s bidding goal. A click on a quote button, a completed request and a sale answer different questions about the same customer."
+    ],
+    "sections": [
+      {
+        "id": "inventory",
+        "label": "Account review",
+        "title": "Read the settings for one live campaign",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Start with the campaign paying for your main offer. Ask for its bid strategy, the goals it uses, and every action inside those goals. Record the source, what triggers it and whether it is primary or secondary. Check if the campaign uses the account default, campaign-specific standard goals or a custom goal. An account-level screenshot alone cannot settle the question."
+          },
+          {
+            "type": "p",
+            "text": "For standard goals, a primary action can inform bidding when its goal is selected. Secondary actions generally sit in All conversions for observation. Google documents an important exception for custom goals: included actions can be used for bidding even when marked secondary. Ask the agency to show the contents of the selected goal."
+          }
+        ]
+      },
+      {
+        "id": "test",
+        "label": "Acceptance test",
+        "title": "Try a failed form as well as a successful one",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Consider a manufacturer buying quote enquiries. Open the page on a phone and submit with a required field missing. If an event labelled quote submitted fires at the first button press, the label is too strong. Repeat with a valid test request and match its receipt to the success event. Identify the test record so sales can exclude it from its totals."
+          },
+          {
+            "type": "p",
+            "text": "Trace each event source. A native Ads tag and an imported analytics event can both describe the same successful form. Ask which action drives bidding, which serves diagnosis and how reloads or repeat clicks are treated. Keep a record of the trigger and its owner."
+          }
+        ]
+      },
+      {
+        "id": "math",
+        "label": "Worked example",
+        "title": "Rebuild the reported cost per action",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative dashboard: PKR 90,000 spend, 60 button clicks and 15 completed requests. If the report adds all 75 actions, it shows PKR 1,200 per action. If all 15 requests are unique, the cost per completed request is PKR 6,000. With nine sales-accepted requests from the same cohort, cost per accepted request is PKR 10,000. The 75 actions can include several steps by the same person."
+          },
+          {
+            "type": "p",
+            "text": "Choose the deepest event you can measure reliably and supply in time to inform the campaign. If sales acceptance arrives weeks later or is recorded inconsistently, a validated form completion may be a workable interim goal. Keep the sales outcome as a separate quality check and record what would justify moving deeper."
+          }
+        ]
+      },
+      {
+        "id": "cutover",
+        "label": "Change approval",
+        "title": "Make the reporting break visible",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Before changing settings, export action-level totals and date the change. Agree on a review window that accounts for sales lag. Compare like-for-like completed requests, spend and quality on both sides of the change. A jump in the displayed cost per conversion can follow directly from removing a high-volume click action even when the same number of enquiries arrives."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should we delete old click events?",
+        "a": "A diagnostic click can show where a journey stalls. Review its use in bidding and reports before deciding whether it still merits collection."
+      },
+      {
+        "q": "Can we use a thank-you page view?",
+        "a": "Test direct visits, refreshes and repeat submissions. A success signal tied to a valid request gives the buyer stronger evidence than a page that anyone can revisit."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/google-ads",
+        "anchor": "Google Ads management",
+        "note": "Review campaign goals and measurement."
+      },
+      {
+        "href": "/insights/compare-google-ads-management-proposals",
+        "anchor": "Compare management proposals",
+        "note": "Ask bidders to explain their measurement scope."
+      }
+    ],
+    "sources": [
+      {
+        "title": "About primary and secondary conversion actions",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/11461796"
+      },
+      {
+        "title": "About conversion goals",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/10995103"
+      }
+    ],
+    "cta": {
+      "title": "Review the goal behind your bids",
+      "body": "Bring your campaign goal settings, an action-level report and the definition sales uses for a genuine enquiry.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "b2b-agency-target-account-list",
+    "title": "Is Your B2B Agency’s Target-Account List Worth Buying?",
+    "metaTitle": "How to Accept a B2B Target-Account List",
+    "description": "Test a supplier’s company research, remove duplicate buying units and compare cost per accepted account before commissioning a larger B2B prospect list.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Lead generation",
+    "author": "organization",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "cover": {
+      "src": "/images/insights/b2b-agency-target-account-list.webp",
+      "alt": "Grouped company folders with coloured tabs and a brass magnifier"
+    },
+    "answer": [
+      "Ask for a sample you can check against written buying criteria. Decide first whether you are buying companies, buying locations or individual contacts. A restaurant group with eight branches can represent one procurement decision or eight, depending on who can sign."
+    ],
+    "sections": [
+      {
+        "id": "unit",
+        "label": "Purchase unit",
+        "title": "Describe the organisation that can actually buy",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A packaging exporter wants UK food brands that commission their own retail packaging. A supermarket selling packaged food, a design consultancy serving food brands and the manufacturer behind a private label can all appear in an industry search. Only some control the packaging order. Give the researcher one clear fit, one plausible false positive and one parent company with multiple brands."
+          },
+          {
+            "type": "p",
+            "text": "Ask for the company domain, buying unit, linked parent if known, evidence URL, verification date and one sentence explaining the fit. A company website showing its own product range is stronger evidence for this brief than a broad industry label. If procurement control remains unclear, retain an unknown status."
+          }
+        ]
+      },
+      {
+        "id": "sample",
+        "label": "Sample review",
+        "title": "Check a slice the supplier did not curate",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Have the vendor deliver the proposed sample under the agreed terms. Select rows across the supplied batch for review, including subsidiaries and accounts with generic descriptions. Follow each evidence link. Have sales and the researcher independently label the same few rows, then resolve disagreements before accepting the full delivery."
+          },
+          {
+            "type": "p",
+            "text": "Account research and contact research are separate deliverables. A relevant company with an outdated buyer contact can pass the account test and fail the contact test. A verified work address at a company outside the brief cannot rescue the account. Agree how the supplier handles replacements in each case."
+          }
+        ]
+      },
+      {
+        "id": "yield",
+        "label": "Worked example",
+        "title": "Calculate the price per unique eligible account",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative sample: PKR 36,000 buys 120 company rows. Fifteen are repeated buying units. Of the 105 remaining, 18 fall outside the brief and 12 lack sufficient evidence. That leaves 75 accepted accounts at PKR 480 each, compared with PKR 300 per delivered row. The unresolved 12 belong in a review queue."
+          },
+          {
+            "type": "p",
+            "text": "If the supplier substantiates nine of the unresolved rows, the accepted total rises to 84 and the price falls to about PKR 429 per account. That arithmetic values research only. It cannot establish the price per meeting or the likelihood that any account intends to buy."
+          }
+        ]
+      },
+      {
+        "id": "terms",
+        "label": "Order terms",
+        "title": "Put the replacement rule on the purchase order",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Specify the population, geography, exclusions, buying-unit rule, sample review window and who can approve a disputed row. Set a deadline for missing evidence. If errors cluster around one business model, pause that segment and repair its rule before commissioning the next thousand rows."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are several contacts at one company duplicates?",
+        "a": "That depends on the purchased unit. Distinct relevant people can be useful for a contact brief while all belonging to one accepted account."
+      },
+      {
+        "q": "Does a target-account list prove buying intent?",
+        "a": "It establishes fit to the extent supported by the evidence. An active requirement, budget or buying timeline requires separate confirmation."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/b2b-lead-generation",
+        "anchor": "B2B lead generation",
+        "note": "Define the audience and commercial outcome."
+      },
+      {
+        "href": "/insights/appointment-setting-booked-vs-held-pricing",
+        "anchor": "Appointment-setting pricing",
+        "note": "Cost the next stage separately when comparing proposals."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sales Navigator account pages",
+        "publisher": "LinkedIn Sales Solutions",
+        "url": "https://business.linkedin.com/sales-solutions/learning-center/resources/tip-sheets/ts033"
+      },
+      {
+        "title": "Data services price list and record definitions",
+        "publisher": "ExtractHelp",
+        "url": "https://extracthelp.com/pricing/?currency=PKR"
+      }
+    ],
+    "cta": {
+      "title": "Review a supplier’s target-account sample",
+      "body": "Bring your ideal customer criteria, a redacted sample and two examples of companies sales would reject.",
+      "label": "Book a Business Strategy Call"
+    }
   }
 ];
