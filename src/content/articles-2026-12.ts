@@ -2152,5 +2152,345 @@ export const december2026Articles: Article[] = [
       "body": "Bring your ideal customer criteria, a redacted sample and two examples of companies sales would reject.",
       "label": "Book a Business Strategy Call"
     }
+  },
+  {
+    "slug": "sold-out-product-page-seo",
+    "title": "Should Your SEO Agency Remove a Sold-Out Product Page?",
+    "metaTitle": "Sold-Out Product Pages: Keep, Redirect or Retire?",
+    "description": "Decide which sold-out product URLs to keep, redirect or retire. Use stock records, buyer intent and a storefront test before approving changes in bulk.",
+    "category": "SEO & AI search",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-06",
+    "dateModified": "2026-12-06",
+    "cover": {
+      "src": "/images/insights/sold-out-product-page-seo.webp",
+      "alt": "Folded garments beside an empty shelf in a textile stockroom"
+    },
+    "answer": [
+      "Ask merchandising two questions before approving a redirect sheet. Will the exact item return, and what would a person following its old link still need? A temporary stockout, a replacement model and an obsolete item with useful instructions deserve different decisions."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Restock",
+        "title": "Start with the item a buyer actually selected",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A home-textile shop sells a duvet cover in three sizes. The queen size is sold out while king and single are ready to ship. Open the link a queen-size shopper would receive. Does that size stay selected, show the correct availability and prevent an unavailable order? Removing the entire product would also remove two valid purchases."
+          },
+          {
+            "type": "p",
+            "text": "For a temporary shortage, keep useful product information accessible and state what you know about replenishment. Give an estimated date only when purchasing can support it. Check the selected variant, checkout, product markup and any Merchant Center feed together. An available blue variant cannot make the sold-out ivory variant available."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Replacement",
+        "title": "Make the agency defend each destination",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For a discontinued item with a genuine successor, compare the attributes that made the old item worth finding. A replacement cartridge must fit the same appliance. A link to the entire appliance department leaves that compatibility question unanswered. If a permanent redirect is proposed, follow it and try to answer the original buyer’s question on the destination."
+          },
+          {
+            "type": "p",
+            "text": "Some discontinued products still earn their place as reference pages. A machine manual, spare-part number or compatible accessory can help existing owners. Mark the item discontinued and keep the useful material. Where the page has no remaining purpose and no suitable replacement, an appropriate 404 or 410 lets crawlers and visitors recognise that the resource is gone."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Example",
+        "title": "Turn a bulk deletion request into a decision sheet",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative batch: an agency proposes removing 40 unavailable URLs. Purchasing confirms 22 restocks. Eight items have exact successors, six still attract support questions and four have neither a replacement nor useful reference material. The resulting review covers 22 availability updates, eight redirect checks, six retained support pages and four removals. A single blanket rule would mishandle most of the batch."
+          },
+          {
+            "type": "p",
+            "text": "Give each row an inventory owner, reason, destination if any and test result. Sample one product from each group on mobile before applying the bulk change. After release, check the old URLs directly, follow updated internal links and check that the sitemap lists the intended indexable destinations."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "label": "Follow-up",
+        "title": "Judge the commercial effect by product group",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Track restocked items separately from permanent replacements. Monitor whether shoppers can buy the available variant, find the successor or download the manual. A drop in traffic to a deliberately retired URL can be expected. The question is whether the remaining pages serve those buyers."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should sold-out products disappear from category pages?",
+        "a": "Merchandising can move unavailable items lower while preserving a useful product URL. Consider how much browsing space they consume and whether shoppers use them to compare options."
+      },
+      {
+        "q": "Can the agency promise rankings transfer to a replacement?",
+        "a": "Ask for a relevant destination and a correctly implemented redirect. Search engines determine which URL to show and how it ranks."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/seo",
+        "anchor": "SEO services",
+        "note": "Scope catalogue changes with the team maintaining your store."
+      },
+      {
+        "href": "/insights/ecommerce-seo-agency-category-page-pilot",
+        "anchor": "Category page pilot",
+        "note": "Test discovery and navigation in one category."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Availability attribute",
+        "publisher": "Google Merchant Center Help",
+        "url": "https://support.google.com/merchants/answer/6324448"
+      },
+      {
+        "title": "Troubleshoot crawling errors",
+        "publisher": "Google Search Central",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors"
+      }
+    ],
+    "cta": {
+      "title": "Review a sold-out catalogue sample",
+      "body": "Bring a stock export, the proposed URL changes and three examples buyers still ask about.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "performance-agency-new-customer-commission",
+    "title": "Should Your Performance Agency Earn Commission on Repeat Orders?",
+    "metaTitle": "How to Set an Ecommerce Agency’s Commission Base",
+    "description": "Compare an all-sales fee with a first-order commission. Reconcile refunds, customer history and channel overlap on a sample invoice before agreeing a rate.",
+    "category": "Marketing strategy",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-06",
+    "dateModified": "2026-12-06",
+    "cover": {
+      "src": "/images/insights/performance-agency-new-customer-commission.webp",
+      "alt": "Two groups of sales receipts clipped separately on an accounting ledger"
+    },
+    "answer": [
+      "Have both parties calculate one sample invoice from order records. Specify which orders qualify, what amount the percentage applies to and when refunds are credited. A rate on all store sales and the same rate on first orders purchase very different services."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Mandate",
+        "title": "Match the fee to the work the agency controls",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose a Karachi bedding brand manages its own email list and wholesale reorders while an agency runs prospecting ads. A repeat order after a stock notification may appear in an ad platform report as well as the store report. Decide whether retention work is in scope, whether wholesale is excluded and which source settles a disagreement."
+          },
+          {
+            "type": "p",
+            "text": "Write the rule in plain language. For example, first completed retail orders from customers with no earlier qualifying purchase, measured on merchandise after discounts and refunds, excluding shipping and tax. Decide how to handle cancelled earlier orders, guest checkout, multiple email addresses and imported order history. Keep unresolved matches in a separate row for review."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Example",
+        "title": "Run the same percentage against two different bases",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative month: first-order merchandise after discounts totals PKR 600,000 and repeat orders total PKR 400,000. First-order refunds are PKR 40,000 and repeat-order refunds are PKR 20,000. At 5% of all net merchandise the fee is PKR 47,000. At 5% of first-order net merchandise it is PKR 28,000. The PKR 19,000 difference is exactly the fee attached to net repeat sales."
+          },
+          {
+            "type": "p",
+            "text": "If a refund on an eligible order arrives the next month, show its original order ID and the credit on the next invoice. An illustrative PKR 8,000 refund reduces the fee by PKR 400 at that rate. Agree how credits work if the relationship ends before another invoice is due."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Evidence",
+        "title": "Use customer history and acquisition evidence separately",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Shopify customer reports distinguish first-time and returning customers. Inspect ambiguous orders against available purchase history. Being a new customer establishes a customer classification. It does not identify the channel that persuaded that person to buy. A first-time buyer could have arrived through a retailer referral without ever seeing the campaign."
+          },
+          {
+            "type": "p",
+            "text": "If commission is also channel-dependent, specify the attribution rule, time window and handling of missing evidence. Let finance trace one included, one excluded and one disputed order using a redacted worksheet. A mutually accepted allocation rule makes an invoice reproducible. Incremental sales require a separate evaluation."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "label": "Decision",
+        "title": "Price the responsibilities left outside the percentage",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Compare any fixed retainer, creative production and media spend separately. Ask the agency what work it will do for existing customers if repeat sales earn a fee. For an acquisition-only engagement, look at contribution after acquisition costs and fees before agreeing to expand the rate to the entire store."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should two agencies both receive credit for the same order?",
+        "a": "Define the split or precedence before the first invoice. One order ID should reconcile to the total fee the merchant agreed to pay."
+      },
+      {
+        "q": "What if our store history starts after a platform migration?",
+        "a": "Mark customers with incomplete history as unknown, agree an interim rule and test it against a sample of older sales records."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/performance-marketing",
+        "anchor": "Performance marketing services",
+        "note": "Define the agency’s acquisition and retention responsibilities."
+      },
+      {
+        "href": "/insights/cod-performance-marketing-delivered-order-roas",
+        "anchor": "Delivered-order economics",
+        "note": "Reconcile delivery and payment status for COD orders."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Customers reports",
+        "publisher": "Shopify Help Center",
+        "url": "https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports"
+      }
+    ],
+    "cta": {
+      "title": "Compare two agency fee proposals",
+      "body": "Bring the proposed fee definitions and an anonymised month of first orders, repeat orders and refunds.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "branding-agency-editable-file-handover",
+    "title": "Can Your Team Use the Files Your Branding Agency Hands Over?",
+    "metaTitle": "How to Test a Branding Agency’s Editable File Handover",
+    "description": "Test a real packaging edit, print export and website asset before signing off a branding project. Find missing links, fonts and ownership gaps at handover.",
+    "category": "Marketing strategy",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-06",
+    "dateModified": "2026-12-06",
+    "cover": {
+      "src": "/images/insights/branding-agency-editable-file-handover.webp",
+      "alt": "Unfolded printed carton beside an assembled box and colour swatches"
+    },
+    "answer": [
+      "Ask someone outside the design agency to complete one normal change with the delivered files. The most revealing test is the next job you already expect to do, such as changing a pack size and producing a printer proof from your own computer."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Brief",
+        "title": "Choose a handover test before requesting a quote",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A textile brand needs a woven label, a paper sleeve and a logo for its shop header. The printer needs artwork prepared to its specifications. The ecommerce manager needs a clean export that reads at header size. The production designer needs editable artwork for the next sleeve size. Give each user a named file and a task to complete."
+          },
+          {
+            "type": "p",
+            "text": "Ask bidders to list the authoring application and version, editable masters, supporting images, fonts, approved exports and any assets licensed separately. Specify who controls shared design documents after handover. Ask for a small sample package so the team can check its software and access before paying for an entire identity."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Rehearsal",
+        "title": "Open the job away from the designer’s machine",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Download the handover into a fresh folder on a second workstation. Open the sleeve master, change the size label, swap one product photograph and export a proof using the printer’s agreed dimensions and bleed. Look for missing-image warnings, substituted type, unexpected reflow and cut lines that appeared in the print artwork."
+          },
+          {
+            "type": "p",
+            "text": "Illustrator’s package function can gather the document and linked materials. Ask the agency to identify what is embedded, what must be supplied separately and which fonts the recipient needs licensed access to. An outlined logo can be fine as finished artwork. A pack-size text field that must change next month needs a workable editing route."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Example",
+        "title": "Compare the cost of the next three variants",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative proposals for the same design: one costs PKR 100,000 and includes finished exports plus PKR 12,000 for each future sleeve variant. Another costs PKR 120,000 with editable masters. Assume an internal designer costs PKR 3,000 per variant and already has the software and fonts. Three variants bring the first total to PKR 136,000 and the second to PKR 129,000."
+          },
+          {
+            "type": "p",
+            "text": "At only one variant the totals are PKR 112,000 and PKR 123,000. An editable package makes more financial sense as repeat work grows, provided the internal designer can perform the test. Add any required subscription, font purchase or prepress charge to the comparison before choosing."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "label": "Acceptance",
+        "title": "Write down what passed and who keeps the master",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Have the printer approve the proof, the website owner check the small logo against light and dark backgrounds, and the designer save the updated master under a new version. Record the accepted archive, application version, access owner and remaining exceptions. The next supplier should be able to find the approved source without searching an old chat thread."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is a PDF an editable source file?",
+        "a": "Some PDFs retain editable objects. Test the exact change you need and ask for the native master where future layout edits are part of the deal."
+      },
+      {
+        "q": "Should every font file be included?",
+        "a": "Ask for the font name, source and permitted handover method. Arrange the recipient’s own access where the supplied licence requires it."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/branding-marketing",
+        "anchor": "Branding and marketing",
+        "note": "Scope an identity system around the team that will use it."
+      },
+      {
+        "href": "/insights/social-media-retainer-originals-and-versions",
+        "anchor": "Compare creative production quotes",
+        "note": "Distinguish original creative work from future versions."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Package files with fonts and linked images",
+        "publisher": "Adobe Illustrator Help",
+        "url": "https://helpx.adobe.com/illustrator/using/package-files.html"
+      },
+      {
+        "title": "Font licensing",
+        "publisher": "Adobe Fonts",
+        "url": "https://helpx.adobe.com/fonts/using/font-licensing.html"
+      }
+    ],
+    "cta": {
+      "title": "Review a brand handover scope",
+      "body": "Bring the proposed deliverables, your printer’s requirements and the first edit your team expects to make.",
+      "label": "Book a Business Strategy Call"
+    }
   }
 ];
