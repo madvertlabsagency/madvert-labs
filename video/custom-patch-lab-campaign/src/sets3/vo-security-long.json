@@ -1,0 +1,548 @@
+{
+ "source": "assets/source/sets3/audio/security-long.mp3",
+ "duration": 32.415,
+ "phrases": [
+  {
+   "text": "Your team wears more than a uniform.",
+   "start": 0.11,
+   "end": 1.63,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Your",
+     "start": 0.11,
+     "end": 0.17
+    },
+    {
+     "w": "team",
+     "start": 0.17,
+     "end": 0.44
+    },
+    {
+     "w": "wears",
+     "start": 0.44,
+     "end": 0.67
+    },
+    {
+     "w": "more",
+     "start": 0.67,
+     "end": 0.83
+    },
+    {
+     "w": "than",
+     "start": 0.83,
+     "end": 0.97
+    },
+    {
+     "w": "a",
+     "start": 0.97,
+     "end": 1.0
+    },
+    {
+     "w": "uniform.",
+     "start": 1.0,
+     "end": 1.63
+    }
+   ]
+  },
+  {
+   "text": "It wears a badge.",
+   "start": 2.06,
+   "end": 2.91,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "It",
+     "start": 2.06,
+     "end": 2.1
+    },
+    {
+     "w": "wears",
+     "start": 2.1,
+     "end": 2.31
+    },
+    {
+     "w": "a",
+     "start": 2.31,
+     "end": 2.36
+    },
+    {
+     "w": "badge.",
+     "start": 2.36,
+     "end": 2.91
+    }
+   ]
+  },
+  {
+   "text": "This custom security patch",
+   "start": 3.6,
+   "end": 5.03,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "This",
+     "start": 3.6,
+     "end": 3.75
+    },
+    {
+     "w": "custom",
+     "start": 3.75,
+     "end": 4.12
+    },
+    {
+     "w": "security",
+     "start": 4.12,
+     "end": 4.55
+    },
+    {
+     "w": "patch",
+     "start": 4.55,
+     "end": 5.03
+    }
+   ]
+  },
+  {
+   "text": "The flag, the officer, every detail sharp.",
+   "start": 5.41,
+   "end": 7.84,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "The",
+     "start": 5.41,
+     "end": 5.46
+    },
+    {
+     "w": "flag,",
+     "start": 5.46,
+     "end": 5.96
+    },
+    {
+     "w": "the",
+     "start": 5.96,
+     "end": 6.08
+    },
+    {
+     "w": "officer,",
+     "start": 6.08,
+     "end": 6.64
+    },
+    {
+     "w": "every",
+     "start": 6.64,
+     "end": 6.86
+    },
+    {
+     "w": "detail",
+     "start": 6.86,
+     "end": 7.43
+    },
+    {
+     "w": "sharp.",
+     "start": 7.43,
+     "end": 7.84
+    }
+   ]
+  },
+  {
+   "text": "Made for the gear your team carries every day.",
+   "start": 8.68,
+   "end": 10.82,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Made",
+     "start": 8.68,
+     "end": 8.83
+    },
+    {
+     "w": "for",
+     "start": 8.83,
+     "end": 8.93
+    },
+    {
+     "w": "the",
+     "start": 8.93,
+     "end": 9.02
+    },
+    {
+     "w": "gear",
+     "start": 9.02,
+     "end": 9.32
+    },
+    {
+     "w": "your",
+     "start": 9.32,
+     "end": 9.44
+    },
+    {
+     "w": "team",
+     "start": 9.44,
+     "end": 9.8
+    },
+    {
+     "w": "carries",
+     "start": 9.8,
+     "end": 10.17
+    },
+    {
+     "w": "every",
+     "start": 10.17,
+     "end": 10.52
+    },
+    {
+     "w": "day.",
+     "start": 10.52,
+     "end": 10.82
+    }
+   ]
+  },
+  {
+   "text": "In your hand, it feels solid.",
+   "start": 11.42,
+   "end": 13.03,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "In",
+     "start": 11.42,
+     "end": 11.5
+    },
+    {
+     "w": "your",
+     "start": 11.5,
+     "end": 11.61
+    },
+    {
+     "w": "hand,",
+     "start": 11.61,
+     "end": 12.07
+    },
+    {
+     "w": "it",
+     "start": 12.07,
+     "end": 12.22
+    },
+    {
+     "w": "feels",
+     "start": 12.22,
+     "end": 12.53
+    },
+    {
+     "w": "solid.",
+     "start": 12.53,
+     "end": 13.03
+    }
+   ]
+  },
+  {
+   "text": "On the sleeve it stands for something.",
+   "start": 13.65,
+   "end": 15.42,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "On",
+     "start": 13.65,
+     "end": 13.75
+    },
+    {
+     "w": "the",
+     "start": 13.75,
+     "end": 13.81
+    },
+    {
+     "w": "sleeve",
+     "start": 13.81,
+     "end": 14.22
+    },
+    {
+     "w": "it",
+     "start": 14.22,
+     "end": 14.34
+    },
+    {
+     "w": "stands",
+     "start": 14.34,
+     "end": 14.81
+    },
+    {
+     "w": "for",
+     "start": 14.81,
+     "end": 15.06
+    },
+    {
+     "w": "something.",
+     "start": 15.06,
+     "end": 15.42
+    }
+   ]
+  },
+  {
+   "text": "On the cap, it's seen from across the room.",
+   "start": 16.07,
+   "end": 18.3,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "On",
+     "start": 16.07,
+     "end": 16.14
+    },
+    {
+     "w": "the",
+     "start": 16.14,
+     "end": 16.2
+    },
+    {
+     "w": "cap,",
+     "start": 16.2,
+     "end": 16.67
+    },
+    {
+     "w": "it's",
+     "start": 16.67,
+     "end": 17.09
+    },
+    {
+     "w": "seen",
+     "start": 17.09,
+     "end": 17.41
+    },
+    {
+     "w": "from",
+     "start": 17.41,
+     "end": 17.55
+    },
+    {
+     "w": "across",
+     "start": 17.55,
+     "end": 17.91
+    },
+    {
+     "w": "the",
+     "start": 17.91,
+     "end": 17.97
+    },
+    {
+     "w": "room.",
+     "start": 17.97,
+     "end": 18.3
+    }
+   ]
+  },
+  {
+   "text": "And on the backpack, it goes wherever the job does.",
+   "start": 18.97,
+   "end": 21.7,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "And",
+     "start": 18.97,
+     "end": 19.31
+    },
+    {
+     "w": "on",
+     "start": 19.31,
+     "end": 19.39
+    },
+    {
+     "w": "the",
+     "start": 19.39,
+     "end": 19.46
+    },
+    {
+     "w": "backpack,",
+     "start": 19.46,
+     "end": 20.11
+    },
+    {
+     "w": "it",
+     "start": 20.11,
+     "end": 20.23
+    },
+    {
+     "w": "goes",
+     "start": 20.23,
+     "end": 20.6
+    },
+    {
+     "w": "wherever",
+     "start": 20.6,
+     "end": 20.92
+    },
+    {
+     "w": "the",
+     "start": 20.92,
+     "end": 21.02
+    },
+    {
+     "w": "job",
+     "start": 21.02,
+     "end": 21.32
+    },
+    {
+     "w": "does.",
+     "start": 21.32,
+     "end": 21.7
+    }
+   ]
+  },
+  {
+   "text": "security teams, guards, agencies, and departments",
+   "start": 22.07,
+   "end": 24.98,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "security",
+     "start": 22.07,
+     "end": 22.48
+    },
+    {
+     "w": "teams,",
+     "start": 22.48,
+     "end": 23.06
+    },
+    {
+     "w": "guards,",
+     "start": 23.06,
+     "end": 23.71
+    },
+    {
+     "w": "agencies,",
+     "start": 23.71,
+     "end": 24.3
+    },
+    {
+     "w": "and",
+     "start": 24.3,
+     "end": 24.39
+    },
+    {
+     "w": "departments",
+     "start": 24.39,
+     "end": 24.98
+    }
+   ]
+  },
+  {
+   "text": "Your design.",
+   "start": 25.49,
+   "end": 26.27,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Your",
+     "start": 25.49,
+     "end": 25.66
+    },
+    {
+     "w": "design.",
+     "start": 25.66,
+     "end": 26.27
+    }
+   ]
+  },
+  {
+   "text": "Your colors.",
+   "start": 26.58,
+   "end": 27.29,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Your",
+     "start": 26.58,
+     "end": 26.75
+    },
+    {
+     "w": "colors.",
+     "start": 26.75,
+     "end": 27.29
+    }
+   ]
+  },
+  {
+   "text": "Your standard.",
+   "start": 27.58,
+   "end": 28.29,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Your",
+     "start": 27.58,
+     "end": 27.75
+    },
+    {
+     "w": "standard.",
+     "start": 27.75,
+     "end": 28.29
+    }
+   ]
+  },
+  {
+   "text": "Send us your design and get your custom patch quote today.",
+   "start": 29.33,
+   "end": 32.12,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Send",
+     "start": 29.33,
+     "end": 29.62
+    },
+    {
+     "w": "us",
+     "start": 29.62,
+     "end": 29.78
+    },
+    {
+     "w": "your",
+     "start": 29.78,
+     "end": 29.9
+    },
+    {
+     "w": "design",
+     "start": 29.9,
+     "end": 30.36
+    },
+    {
+     "w": "and",
+     "start": 30.36,
+     "end": 30.52
+    },
+    {
+     "w": "get",
+     "start": 30.52,
+     "end": 30.76
+    },
+    {
+     "w": "your",
+     "start": 30.76,
+     "end": 30.87
+    },
+    {
+     "w": "custom",
+     "start": 30.87,
+     "end": 31.21
+    },
+    {
+     "w": "patch",
+     "start": 31.21,
+     "end": 31.47
+    },
+    {
+     "w": "quote",
+     "start": 31.47,
+     "end": 31.78
+    },
+    {
+     "w": "today.",
+     "start": 31.78,
+     "end": 32.12
+    }
+   ]
+  }
+ ]
+}

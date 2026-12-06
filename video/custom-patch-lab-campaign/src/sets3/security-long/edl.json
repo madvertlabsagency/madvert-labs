@@ -1,0 +1,247 @@
+{
+ "fps": 30,
+ "shots": [
+  {
+   "id": "s01",
+   "source": "s-jacket.mp4",
+   "from": 0,
+   "frames": 80,
+   "srcIn": 2.6,
+   "srcOut": 4.4,
+   "trans": "cut",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s02",
+   "source": "s-hand.mp4",
+   "from": 80,
+   "frames": 56,
+   "srcIn": 0.4,
+   "srcOut": 1.8,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s03",
+   "source": "s-hand.mp4",
+   "from": 136,
+   "frames": 63,
+   "srcIn": 1.8,
+   "srcOut": 3.4,
+   "trans": "zoom",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s04",
+   "source": "s-hand.mp4",
+   "from": 199,
+   "frames": 36,
+   "srcIn": 3.4,
+   "srcOut": 4.6,
+   "trans": "punch",
+   "interp": false,
+   "scale": 1.35,
+   "origin": {
+    "x": 380,
+    "y": 860
+   }
+  },
+  {
+   "id": "s05",
+   "source": "s-hand.mp4",
+   "from": 235,
+   "frames": 35,
+   "srcIn": 4.6,
+   "srcOut": 5.8,
+   "trans": "punch",
+   "interp": false,
+   "scale": 1.35,
+   "origin": {
+    "x": 640,
+    "y": 900
+   }
+  },
+  {
+   "id": "s06",
+   "source": "s-hand.mp4",
+   "from": 270,
+   "frames": 36,
+   "srcIn": 5.8,
+   "srcOut": 7.6,
+   "trans": "zoom",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s07",
+   "source": "s-bag.mp4",
+   "from": 306,
+   "frames": 46,
+   "srcIn": 1.0,
+   "srcOut": 2.8,
+   "trans": "whip",
+   "interp": false
+  },
+  {
+   "id": "s08",
+   "source": "s-cap.mp4",
+   "from": 352,
+   "frames": 45,
+   "srcIn": 0.3,
+   "srcOut": 1.8,
+   "trans": "whip",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s09",
+   "source": "s-hand.mp4",
+   "from": 397,
+   "frames": 76,
+   "srcIn": 0.8,
+   "srcOut": 2.6,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s10",
+   "source": "s-jacket.mp4",
+   "from": 473,
+   "frames": 82,
+   "srcIn": 4.4,
+   "srcOut": 7.9,
+   "trans": "zoom",
+   "interp": true
+  },
+  {
+   "id": "s11",
+   "source": "s-cap.mp4",
+   "from": 555,
+   "frames": 48,
+   "srcIn": 0.0,
+   "srcOut": 2.8,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s12",
+   "source": "s-cap.mp4",
+   "from": 603,
+   "frames": 48,
+   "srcIn": 4.8,
+   "srcOut": 6.6,
+   "trans": "zoom",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s13",
+   "source": "s-bag.mp4",
+   "from": 651,
+   "frames": 51,
+   "srcIn": 2.8,
+   "srcOut": 5.2,
+   "trans": "impact",
+   "interp": false
+  },
+  {
+   "id": "s14",
+   "source": "s-bag.mp4",
+   "from": 702,
+   "frames": 51,
+   "srcIn": 5.2,
+   "srcOut": 7.9,
+   "trans": "zoom",
+   "interp": true
+  },
+  {
+   "id": "s15",
+   "source": "s-jacket.mp4",
+   "from": 753,
+   "frames": 28,
+   "srcIn": 6.2,
+   "srcOut": 6.8,
+   "trans": "cut",
+   "interp": false
+  },
+  {
+   "id": "s16",
+   "source": "s-cap.mp4",
+   "from": 781,
+   "frames": 28,
+   "srcIn": 6.6,
+   "srcOut": 7.2,
+   "trans": "cut",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s17",
+   "source": "s-bag.mp4",
+   "from": 809,
+   "frames": 27,
+   "srcIn": 6.9,
+   "srcOut": 7.5,
+   "trans": "cut",
+   "interp": false
+  },
+  {
+   "id": "s18",
+   "source": "s-hand.mp4",
+   "from": 836,
+   "frames": 28,
+   "srcIn": 6.8,
+   "srcOut": 7.4,
+   "trans": "cut",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s19",
+   "source": "s-cap.mp4",
+   "from": 864,
+   "frames": 42,
+   "srcIn": 2.0,
+   "srcOut": 3.0,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s20",
+   "source": "s-bag.mp4",
+   "from": 906,
+   "frames": 39,
+   "srcIn": 7.0,
+   "srcOut": 7.9,
+   "trans": "punch",
+   "interp": false
+  },
+  {
+   "id": "s21",
+   "source": "s-jacket.mp4",
+   "from": 945,
+   "frames": 59,
+   "srcIn": 6.6,
+   "srcOut": 7.9,
+   "trans": "impact",
+   "interp": true
+  }
+ ]
+}

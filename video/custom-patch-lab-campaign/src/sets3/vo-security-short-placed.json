@@ -1,0 +1,237 @@
+{
+ "source": "assets/source/sets3/audio/security-short.mp3",
+ "phrases": [
+  {
+   "start": 0.3,
+   "end": 1.92,
+   "words": [
+    {
+     "w": "your",
+     "start": 0.3,
+     "end": 0.51
+    },
+    {
+     "w": "team,",
+     "start": 0.51,
+     "end": 1.2
+    },
+    {
+     "w": "your",
+     "start": 1.2,
+     "end": 1.34
+    },
+    {
+     "w": "badge.",
+     "start": 1.34,
+     "end": 1.92
+    }
+   ]
+  },
+  {
+   "start": 2.77,
+   "end": 5.27,
+   "words": [
+    {
+     "w": "a",
+     "start": 2.77,
+     "end": 2.9
+    },
+    {
+     "w": "custom",
+     "start": 2.9,
+     "end": 3.3
+    },
+    {
+     "w": "security",
+     "start": 3.3,
+     "end": 3.7
+    },
+    {
+     "w": "patch",
+     "start": 3.7,
+     "end": 4.05
+    },
+    {
+     "w": "with",
+     "start": 4.05,
+     "end": 4.32
+    },
+    {
+     "w": "every",
+     "start": 4.32,
+     "end": 4.57
+    },
+    {
+     "w": "detail",
+     "start": 4.57,
+     "end": 4.93
+    },
+    {
+     "w": "sharp.",
+     "start": 4.93,
+     "end": 5.27
+    }
+   ]
+  },
+  {
+   "start": 6.18,
+   "end": 7.07,
+   "words": [
+    {
+     "w": "on",
+     "start": 6.18,
+     "end": 6.44
+    },
+    {
+     "w": "the",
+     "start": 6.44,
+     "end": 6.5
+    },
+    {
+     "w": "sleeve.",
+     "start": 6.5,
+     "end": 7.07
+    }
+   ]
+  },
+  {
+   "start": 7.75,
+   "end": 8.14,
+   "words": [
+    {
+     "w": "The",
+     "start": 7.75,
+     "end": 7.79
+    },
+    {
+     "w": "cap.",
+     "start": 7.79,
+     "end": 8.14
+    }
+   ]
+  },
+  {
+   "start": 8.82,
+   "end": 9.38,
+   "words": [
+    {
+     "w": "and",
+     "start": 8.82,
+     "end": 8.99
+    },
+    {
+     "w": "the",
+     "start": 8.99,
+     "end": 9.06
+    },
+    {
+     "w": "pack.",
+     "start": 9.06,
+     "end": 9.38
+    }
+   ]
+  },
+  {
+   "start": 10.38,
+   "end": 12.01,
+   "words": [
+    {
+     "w": "made",
+     "start": 10.38,
+     "end": 10.65
+    },
+    {
+     "w": "for",
+     "start": 10.65,
+     "end": 10.75
+    },
+    {
+     "w": "the",
+     "start": 10.75,
+     "end": 10.82
+    },
+    {
+     "w": "people",
+     "start": 10.82,
+     "end": 11.16
+    },
+    {
+     "w": "who",
+     "start": 11.16,
+     "end": 11.34
+    },
+    {
+     "w": "keep",
+     "start": 11.34,
+     "end": 11.59
+    },
+    {
+     "w": "watch.",
+     "start": 11.59,
+     "end": 12.01
+    }
+   ]
+  },
+  {
+   "start": 13.03,
+   "end": 15.85,
+   "words": [
+    {
+     "w": "Send",
+     "start": 13.03,
+     "end": 13.26
+    },
+    {
+     "w": "us",
+     "start": 13.26,
+     "end": 13.39
+    },
+    {
+     "w": "your",
+     "start": 13.39,
+     "end": 13.52
+    },
+    {
+     "w": "design",
+     "start": 13.52,
+     "end": 14.01
+    },
+    {
+     "w": "and",
+     "start": 14.01,
+     "end": 14.36
+    },
+    {
+     "w": "get",
+     "start": 14.36,
+     "end": 14.51
+    },
+    {
+     "w": "your",
+     "start": 14.51,
+     "end": 14.73
+    },
+    {
+     "w": "custom",
+     "start": 14.73,
+     "end": 15.1
+    },
+    {
+     "w": "patch",
+     "start": 15.1,
+     "end": 15.35
+    },
+    {
+     "w": "quote",
+     "start": 15.35,
+     "end": 15.56
+    },
+    {
+     "w": "today.",
+     "start": 15.56,
+     "end": 15.85
+    }
+   ]
+  }
+ ]
+}

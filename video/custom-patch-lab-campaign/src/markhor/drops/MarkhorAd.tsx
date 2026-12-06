@@ -37,7 +37,8 @@ type Text =
   | {type: 'material'; from: number; to: number; text: string; idx: number; of?: number};
 type VoWord = {w: string; start: number; end: number};
 type VoPhrase = {start: number; end: number; words: VoWord[]};
-type Card = {from: number; lines: [string, number, boolean?][][]; cta: string; ctaAt: number; urlAt: number; size?: number};
+/** `plain`: unbranded card (no logo, no website) — for sets whose brand is decided later. */
+type Card = {from: number; lines: [string, number, boolean?][][]; cta: string; ctaAt: number; urlAt: number; size?: number; plain?: boolean};
 export type MkSpec = {
   durationInFrames: number;
   voFile: string;
@@ -202,6 +203,19 @@ const Reveal: React.FC<{spec: NonNullable<MkSpec['reveal']>}> = ({spec}) => {
 const EndCard: React.FC<{card: Card}> = ({card}) => {
   const f = useCurrentFrame();
   const url = prog(f, card.urlAt, 12, easeOut);
+  if (card.plain) {
+    return (
+      <AbsoluteFill>
+        <BrightField />
+        <div style={{position: 'absolute', top: 560, left: 40, right: 40, display: 'flex', flexDirection: 'column', gap: 18}}>
+          {card.lines.map((l, i) => (
+            <Line key={i} words={l.map(([t, at, hi]) => ({t, at, hi: !!hi}) as Word)} size={card.size ?? 130} dark />
+          ))}
+        </div>
+        <CtaPill at={card.ctaAt} text={card.cta} top={1000} variant="navy" size={card.cta.length > 22 ? 48 : 56} />
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill>
       <BrightField />

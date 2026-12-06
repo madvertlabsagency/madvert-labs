@@ -1,0 +1,233 @@
+{
+ "source": "assets/source/sets3/audio/horse-short.mp3",
+ "duration": 14.443,
+ "phrases": [
+  {
+   "text": "Wild, bold, yours.",
+   "start": 0.0,
+   "end": 2.03,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Wild,",
+     "start": 0.0,
+     "end": 0.57
+    },
+    {
+     "w": "bold,",
+     "start": 0.57,
+     "end": 1.28
+    },
+    {
+     "w": "yours.",
+     "start": 1.45,
+     "end": 2.03
+    }
+   ]
+  },
+  {
+   "text": "A custom horse patch with every detail in place on your jacket, your cap, your backpack.",
+   "start": 2.32,
+   "end": 7.44,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "A",
+     "start": 2.32,
+     "end": 2.39
+    },
+    {
+     "w": "custom",
+     "start": 2.39,
+     "end": 2.79
+    },
+    {
+     "w": "horse",
+     "start": 2.79,
+     "end": 3.01
+    },
+    {
+     "w": "patch",
+     "start": 3.01,
+     "end": 3.37
+    },
+    {
+     "w": "with",
+     "start": 3.37,
+     "end": 3.59
+    },
+    {
+     "w": "every",
+     "start": 3.59,
+     "end": 3.88
+    },
+    {
+     "w": "detail",
+     "start": 3.88,
+     "end": 4.28
+    },
+    {
+     "w": "in",
+     "start": 4.28,
+     "end": 4.37
+    },
+    {
+     "w": "place",
+     "start": 4.37,
+     "end": 5.09
+    },
+    {
+     "w": "on",
+     "start": 5.09,
+     "end": 5.35
+    },
+    {
+     "w": "your",
+     "start": 5.35,
+     "end": 5.46
+    },
+    {
+     "w": "jacket,",
+     "start": 5.46,
+     "end": 6.02
+    },
+    {
+     "w": "your",
+     "start": 6.02,
+     "end": 6.17
+    },
+    {
+     "w": "cap,",
+     "start": 6.17,
+     "end": 6.81
+    },
+    {
+     "w": "your",
+     "start": 6.81,
+     "end": 6.93
+    },
+    {
+     "w": "backpack.",
+     "start": 6.93,
+     "end": 7.44
+    }
+   ]
+  },
+  {
+   "text": "made for ranches, teams, and brands that run free.",
+   "start": 7.99,
+   "end": 11.0,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "made",
+     "start": 7.99,
+     "end": 8.21
+    },
+    {
+     "w": "for",
+     "start": 8.21,
+     "end": 8.34
+    },
+    {
+     "w": "ranches,",
+     "start": 8.34,
+     "end": 8.98
+    },
+    {
+     "w": "teams,",
+     "start": 8.98,
+     "end": 9.53
+    },
+    {
+     "w": "and",
+     "start": 9.53,
+     "end": 9.76
+    },
+    {
+     "w": "brands",
+     "start": 9.76,
+     "end": 10.18
+    },
+    {
+     "w": "that",
+     "start": 10.18,
+     "end": 10.44
+    },
+    {
+     "w": "run",
+     "start": 10.44,
+     "end": 10.66
+    },
+    {
+     "w": "free.",
+     "start": 10.66,
+     "end": 11.0
+    }
+   ]
+  },
+  {
+   "text": "Send us your design and get your custom patch quote today.",
+   "start": 11.8,
+   "end": 14.17,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Send",
+     "start": 11.8,
+     "end": 12.03
+    },
+    {
+     "w": "us",
+     "start": 12.03,
+     "end": 12.15
+    },
+    {
+     "w": "your",
+     "start": 12.15,
+     "end": 12.24
+    },
+    {
+     "w": "design",
+     "start": 12.24,
+     "end": 12.58
+    },
+    {
+     "w": "and",
+     "start": 12.58,
+     "end": 12.78
+    },
+    {
+     "w": "get",
+     "start": 12.78,
+     "end": 12.95
+    },
+    {
+     "w": "your",
+     "start": 12.95,
+     "end": 13.04
+    },
+    {
+     "w": "custom",
+     "start": 13.04,
+     "end": 13.39
+    },
+    {
+     "w": "patch",
+     "start": 13.39,
+     "end": 13.63
+    },
+    {
+     "w": "quote",
+     "start": 13.63,
+     "end": 13.85
+    },
+    {
+     "w": "today.",
+     "start": 13.85,
+     "end": 14.17
+    }
+   ]
+  }
+ ]
+}

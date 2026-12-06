@@ -1,0 +1,265 @@
+{
+ "source": "assets/source/sets3/audio/bear-short.mp3",
+ "duration": 15.279,
+ "phrases": [
+  {
+   "text": "Built for the wild.",
+   "start": 0.0,
+   "end": 0.93,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Built",
+     "start": 0.0,
+     "end": 0.27
+    },
+    {
+     "w": "for",
+     "start": 0.27,
+     "end": 0.41
+    },
+    {
+     "w": "the",
+     "start": 0.41,
+     "end": 0.48
+    },
+    {
+     "w": "wild.",
+     "start": 0.48,
+     "end": 0.93
+    }
+   ]
+  },
+  {
+   "text": "A custom bear patch.",
+   "start": 1.44,
+   "end": 2.61,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "A",
+     "start": 1.44,
+     "end": 1.61
+    },
+    {
+     "w": "custom",
+     "start": 1.61,
+     "end": 1.96
+    },
+    {
+     "w": "bear",
+     "start": 1.96,
+     "end": 2.15
+    },
+    {
+     "w": "patch.",
+     "start": 2.15,
+     "end": 2.61
+    }
+   ]
+  },
+  {
+   "text": "mountain, moon, and pines,",
+   "start": 2.95,
+   "end": 4.31,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "mountain,",
+     "start": 2.95,
+     "end": 3.37
+    },
+    {
+     "w": "moon,",
+     "start": 3.37,
+     "end": 3.63
+    },
+    {
+     "w": "and",
+     "start": 3.63,
+     "end": 3.79
+    },
+    {
+     "w": "pines,",
+     "start": 3.79,
+     "end": 4.31
+    }
+   ]
+  },
+  {
+   "text": "in every detail.",
+   "start": 4.83,
+   "end": 5.52,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "in",
+     "start": 4.83,
+     "end": 4.93
+    },
+    {
+     "w": "every",
+     "start": 4.93,
+     "end": 5.1
+    },
+    {
+     "w": "detail.",
+     "start": 5.1,
+     "end": 5.52
+    }
+   ]
+  },
+  {
+   "text": "on your jacket, your cap,",
+   "start": 6.44,
+   "end": 7.67,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "on",
+     "start": 6.44,
+     "end": 6.53
+    },
+    {
+     "w": "your",
+     "start": 6.53,
+     "end": 6.62
+    },
+    {
+     "w": "jacket,",
+     "start": 6.62,
+     "end": 7.19
+    },
+    {
+     "w": "your",
+     "start": 7.19,
+     "end": 7.33
+    },
+    {
+     "w": "cap,",
+     "start": 7.33,
+     "end": 7.67
+    }
+   ]
+  },
+  {
+   "text": "your backpack.",
+   "start": 8.03,
+   "end": 8.56,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "your",
+     "start": 8.03,
+     "end": 8.11
+    },
+    {
+     "w": "backpack.",
+     "start": 8.11,
+     "end": 8.56
+    }
+   ]
+  },
+  {
+   "text": "for outdoor brands, clubs, and crews.",
+   "start": 8.98,
+   "end": 11.51,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "for",
+     "start": 8.98,
+     "end": 9.11
+    },
+    {
+     "w": "outdoor",
+     "start": 9.11,
+     "end": 9.38
+    },
+    {
+     "w": "brands,",
+     "start": 9.38,
+     "end": 9.95
+    },
+    {
+     "w": "clubs,",
+     "start": 9.95,
+     "end": 10.77
+    },
+    {
+     "w": "and",
+     "start": 10.77,
+     "end": 10.97
+    },
+    {
+     "w": "crews.",
+     "start": 10.97,
+     "end": 11.51
+    }
+   ]
+  },
+  {
+   "text": "Send us your design and get your custom patch quote today.",
+   "start": 12.56,
+   "end": 15.0,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Send",
+     "start": 12.56,
+     "end": 12.77
+    },
+    {
+     "w": "us",
+     "start": 12.77,
+     "end": 12.9
+    },
+    {
+     "w": "your",
+     "start": 12.9,
+     "end": 12.99
+    },
+    {
+     "w": "design",
+     "start": 12.99,
+     "end": 13.45
+    },
+    {
+     "w": "and",
+     "start": 13.45,
+     "end": 13.56
+    },
+    {
+     "w": "get",
+     "start": 13.56,
+     "end": 13.72
+    },
+    {
+     "w": "your",
+     "start": 13.72,
+     "end": 13.81
+    },
+    {
+     "w": "custom",
+     "start": 13.81,
+     "end": 14.18
+    },
+    {
+     "w": "patch",
+     "start": 14.18,
+     "end": 14.44
+    },
+    {
+     "w": "quote",
+     "start": 14.44,
+     "end": 14.65
+    },
+    {
+     "w": "today.",
+     "start": 14.65,
+     "end": 15.0
+    }
+   ]
+  }
+ ]
+}
