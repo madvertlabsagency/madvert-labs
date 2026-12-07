@@ -2492,5 +2492,350 @@ export const december2026Articles: Article[] = [
       "body": "Bring the proposed deliverables, your printer’s requirements and the first edit your team expects to make.",
       "label": "Book a Business Strategy Call"
     }
+  },
+  {
+    "slug": "search-impression-share-budget-increase",
+    "title": "Does Lost Search Impression Share Justify a Bigger Google Ads Budget?",
+    "metaTitle": "When Lost Impression Share Supports a Budget Increase",
+    "description": "Read Search lost impression share by budget and rank, then test whether the extra spend buys enough accepted enquiries to justify an agency’s proposed increase.",
+    "category": "Paid advertising",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "cover": {
+      "src": "/images/insights/search-impression-share-budget-increase.webp",
+      "alt": "Brass auction paddle in front of rows of navy auction seats"
+    },
+    "answer": [
+      "Ask which campaign ran out of budget and what an additional qualified enquiry is worth. Lost impression share describes an opportunity to show an ad. The case for spending more depends on the cost and value of the extra business."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Campaign evidence",
+        "title": "Read one campaign row before reviewing an account average",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Ask for Search impression share, Search lost IS (budget), Search lost IS (rank), spend and accepted enquiries for the same Search campaign and dates. Google estimates eligible impressions using the auctions your ads could enter. Changing targeting changes that pool. Comparing last month’s national campaign with this month’s Karachi-only campaign can give the same percentage a different meaning."
+          },
+          {
+            "type": "p",
+            "text": "Budget loss estimates missed exposure attributable to insufficient budget. Rank loss points to Ad Rank as the constraint. If rank loss dominates, ask the agency to inspect bids, ad relevance and the landing experience. More campaign budget alone does little for auctions the ad cannot win at its current rank."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Worked decision",
+        "title": "Calculate the price of the next enquiry",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative baseline: PKR 90,000 produces 30 sales-accepted enquiries, or PKR 3,000 each. The agency wants another PKR 30,000. Your maximum acquisition cost per accepted enquiry is PKR 4,000, based on close rate and contribution per sale. The extra spend must produce at least eight additional accepted enquiries to meet that limit."
+          },
+          {
+            "type": "p",
+            "text": "Suppose spend rises to PKR 120,000 and accepted enquiries reach 36. The blended average looks affordable at roughly PKR 3,333. But the extra six enquiries cost PKR 5,000 each if the difference is attributable to the budget change. If the same increase produced ten extra enquiries, the marginal cost would be PKR 3,000. The additional spend deserves its own denominator."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Trial design",
+        "title": "Agree when the agency can spend and when it must stop",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Write down the campaign, extra amount, review date and decision rule. Avoid changing the landing offer, geographic scope and bidding goal during the same test where practical. Check whether sales can handle additional enquiries during the hours the campaign will run."
+          },
+          {
+            "type": "p",
+            "text": "Compare matched weekdays and allow time for qualification. Separate brand searches from non-brand work, record material demand changes and describe a before-and-after comparison as directional. A holiday surge could improve both impression volume and lead quality without any help from the budget increase."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "label": "Approval",
+        "title": "Choose the action that fits the evidence",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Approve a capped test when budget loss is meaningful, enquiries are relevant and the incremental economics are plausible. If the campaign already buys unsuitable traffic, review the query mix first. Keep the old settings and a dated export so the buyer can reconstruct the decision."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does 20% lost impression share mean 20% more sales are available?",
+        "a": "No. The estimate concerns impressions in eligible auctions. Auction prices, click rates and conversion quality for the additional exposure can differ."
+      },
+      {
+        "q": "Should we aim for full impression share?",
+        "a": "Set a business constraint first. Some auctions are worth leaving to competitors when their expected acquisition cost exceeds what a sale contributes."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/google-ads",
+        "anchor": "Google Ads management",
+        "note": "Assess campaign constraints and budget decisions."
+      },
+      {
+        "href": "/insights/google-ads-search-terms-agency-review",
+        "anchor": "Search terms review",
+        "note": "Check which demand the campaign would buy."
+      }
+    ],
+    "sources": [
+      {
+        "title": "About impression share",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/2497703"
+      },
+      {
+        "title": "Get impression share data",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/7103314"
+      }
+    ],
+    "cta": {
+      "title": "Review a budget increase",
+      "body": "Bring the campaign-level impression-share export, recent spend and the cost ceiling for an accepted enquiry.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "core-web-vitals-agency-sign-off",
+    "title": "What Should You Accept as Proof of a Website Speed Fix?",
+    "metaTitle": "How to Sign Off an Agency’s Core Web Vitals Work",
+    "description": "Scope a speed project around a buyer journey, compare reproducible lab tests and check real-user evidence before signing off an agency’s performance work.",
+    "category": "SEO & AI search",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "cover": {
+      "src": "/images/insights/core-web-vitals-agency-sign-off.webp",
+      "alt": "Phone beside a steel stopwatch on a slate surface"
+    },
+    "answer": [
+      "Have the agency reproduce the delay on a page that matters to customers. Agree how to verify the repair immediately and how to check its effect on real visitors later. A score from one desktop homepage run answers only a small part of that brief."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Baseline",
+        "title": "Choose the task that is slow",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For a furniture retailer, the complaint may be that changing a fabric swatch makes the mobile product page freeze. Start on the actual product URL, select the swatch and try to add the selected variant to the basket. Record the device, connection, starting state and what the customer experiences. A fast homepage can coexist with an unusable selector."
+          },
+          {
+            "type": "p",
+            "text": "Ask the agency to distinguish slow display of the main content (LCP), delayed response to interactions (INP) and unexpected layout movement (CLS). For the swatch complaint, a trace of that interaction is more informative than an image-compression proposal alone."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Evidence",
+        "title": "Separate a repeatable repair test from a field result",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "PageSpeed Insights combines a controlled Lighthouse test with real-user data when Chrome’s dataset has enough observations. Check whether the field panel refers to the exact URL or the wider origin, and whether it covers phones or desktops. The rolling field window includes visits from before a new release."
+          },
+          {
+            "type": "p",
+            "text": "Have the developer keep the lab settings and browser conditions consistent. Run the same path several times before and after the change. A scripted swatch interaction needs its own test when the standard page-load audit never clicks it. Keep the trace and an export of the basket showing the correct variant."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Worked example",
+        "title": "Read two apparently conflicting results",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative test: five comparable mobile lab runs yield a median LCP of 3.8 seconds before a change and 2.4 seconds after it. A field report still shows mobile LCP of 3.4 seconds at the 75th percentile for the whole origin. These numbers use different populations and statistics. They can both be accurate on the release date."
+          },
+          {
+            "type": "p",
+            "text": "Accept a narrowly defined loading repair if the agreed lab test passes and the purchase journey still works. Leave the origin-wide outcome pending and review after the field window contains post-release visits. Neither LCP result establishes that the swatch delay was fixed. Re-test the actual interaction before signing that item off."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "label": "Delivery",
+        "title": "Write the acceptance note so the next release can be checked",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Record the affected template, URLs, deployment date, before-and-after evidence and owner for regression checks. When a low-traffic URL has no field data, report that gap and consider consent-appropriate first-party performance measurement. A public performance score cannot tell the owner whether checkout, form validation or product selection still works."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can the supplier guarantee every page passes the field assessment immediately?",
+        "a": "A new deployment cannot replace historical field observations immediately. Agree on what can be demonstrated at release and the later measurement window."
+      },
+      {
+        "q": "Should a faster page automatically increase sales?",
+        "a": "Faster use can remove friction. Establishing a sales effect also requires comparable traffic, offer, stock and purchase tracking."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/seo",
+        "anchor": "SEO services",
+        "note": "Scope technical work and its acceptance criteria."
+      },
+      {
+        "href": "/insights/seo-audit-deliverables",
+        "anchor": "SEO audit deliverables",
+        "note": "Ask for reproducible issues and a developer handover."
+      }
+    ],
+    "sources": [
+      {
+        "title": "About PageSpeed Insights",
+        "publisher": "Google for Developers",
+        "url": "https://developers.google.com/speed/docs/insights/v5/about"
+      },
+      {
+        "title": "Web Vitals",
+        "publisher": "web.dev",
+        "url": "https://web.dev/articles/vitals"
+      }
+    ],
+    "cta": {
+      "title": "Review a website speed proposal",
+      "body": "Bring the affected mobile journey, the agency’s baseline and the sign-off criteria in its quote.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "b2b-quote-form-artwork-upload",
+    "title": "Should Your B2B Quote Form Require an Artwork Upload?",
+    "metaTitle": "When to Require Artwork on a B2B Quote Form",
+    "description": "Choose when buyers must attach artwork or specifications. Compare quote-ready requests, estimator workload and mobile upload failures before making the field mandatory.",
+    "category": "Lead generation",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "cover": {
+      "src": "/images/insights/b2b-quote-form-artwork-upload.webp",
+      "alt": "Embroidered mountain patch beside its pencil sketch and a caliper"
+    },
+    "answer": [
+      "Ask your estimator which decision genuinely depends on the file. A buyer exploring a custom patch may know quantity, dimensions and backing before the artwork is ready. A repeat buyer requesting exact reproduction may have a specification that changes the entire quote."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Buyer stage",
+        "title": "Distinguish an estimate from a firm quotation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Give sales two anonymised requests. One asks for a rough price for 200 embroidered patches, eight centimetres wide. Another asks to reproduce fine lettering on an exact shape for a fixed delivery date. The first might support a range after a short description. The second may need artwork review before anyone commits to price or feasibility."
+          },
+          {
+            "type": "p",
+            "text": "Have the agency label the next step accurately. A buyer submitting a description can request an estimate or design discussion. A buyer with approved artwork can request a production quote. If both routes promise the same firm quote but only one collects the necessary input, the form shifts its ambiguity onto sales."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Mobile test",
+        "title": "Try the form with and without a usable file",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Start on a phone with a brief but no artwork stored locally. Can the buyer explain the design and see what will happen next? Then test a valid image, an oversized file and an unsupported format. Give size and format instructions before selection, preserve other answers after an error and confirm which attachment reached the estimator."
+          },
+          {
+            "type": "p",
+            "text": "Review what the team actually needs at this stage. A photo may support a rough discussion while final pricing requires a vector file or dimensioned drawing. Spell out that distinction and offer an appropriate later handoff for confidential or unavailable material."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Worked example",
+        "title": "Count requests the estimator can act on",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative comparison: 200 starts with a required upload yield 40 submissions, of which 32 are ready for pricing. Another 200 starts with an optional upload yield 60 submissions, of which 36 are ready immediately. The ready share of submissions falls from 80% to 60%, yet ready requests per 100 starts rise from 16 to 18."
+          },
+          {
+            "type": "p",
+            "text": "The optional version also leaves 24 requests needing follow-up, compared with eight under the required version. At five minutes each, the extra sixteen consume 80 minutes. If four additional quote-ready requests justify that time, optional upload may be worthwhile. Check comparable traffic, product complexity and downstream orders before rolling the change across every product."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "label": "Pilot",
+        "title": "Write the acceptance rule with sales",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For a pilot, record starts, successful submissions, files received, immediately priceable requests and time spent chasing details. Assign a reason to each unusable request. A cluster of missing dimensions calls for clearer size guidance. A cluster of failed uploads calls for a technical fix. Requiring artwork for every buyer would treat both problems as the same one."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What if the buyer cannot share a drawing before a confidentiality agreement?",
+        "a": "Offer an initial scoping route that asks for non-confidential quantities and requirements. Explain who arranges the later file exchange and when a firm price becomes possible."
+      },
+      {
+        "q": "Should a file attachment count as a qualified lead?",
+        "a": "Assess product fit, quantity, timing and whether sales can take a defined next step. An attachment by itself establishes none of those conditions."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/b2b-lead-generation",
+        "anchor": "B2B lead generation",
+        "note": "Agree what makes an enquiry useful to sales."
+      },
+      {
+        "href": "/insights/lead-generation-vs-qualified-lead-generation",
+        "anchor": "Qualified lead criteria",
+        "note": "Define the acceptance rule before comparing channels."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Form instructions",
+        "publisher": "W3C Web Accessibility Initiative",
+        "url": "https://www.w3.org/WAI/tutorials/forms/instructions/"
+      },
+      {
+        "title": "Request a quotation",
+        "publisher": "APEX",
+        "url": "https://apexcps.net/request-a-quote"
+      }
+    ],
+    "cta": {
+      "title": "Review a quote-form brief",
+      "body": "Bring your quote form, two requests sales could price immediately and two that needed further information.",
+      "label": "Book a Business Strategy Call"
+    }
   }
 ];
