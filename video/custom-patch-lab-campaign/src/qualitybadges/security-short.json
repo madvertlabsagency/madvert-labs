@@ -1,0 +1,308 @@
+{
+ "fps": 30,
+ "durationInFrames": 626,
+ "style": "aggressive",
+ "vo": "security-short",
+ "voPath": "assets/source/qualitybadges/audio/security-short.wav",
+ "voBlocks": [
+  [
+   0.0,
+   1.845,
+   0.3
+  ],
+  [
+   1.845,
+   4.825,
+   2.545
+  ],
+  [
+   4.825,
+   6.11,
+   5.925
+  ],
+  [
+   6.11,
+   6.78,
+   7.61
+  ],
+  [
+   6.78,
+   7.78,
+   8.68
+  ],
+  [
+   7.78,
+   10.02,
+   10.08
+  ],
+  [
+   10.02,
+   13.421,
+   14.12
+  ],
+  [
+   13.921,
+   14.971,
+   13.03
+  ]
+ ],
+ "voFile": "qb-security-short",
+ "shots": [
+  {
+   "id": "s01",
+   "source": "s-hand.mp4",
+   "from": 0,
+   "frames": 81,
+   "srcIn": 0.4,
+   "srcOut": 1.8,
+   "trans": "cut",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s02",
+   "source": "s-hand.mp4",
+   "from": 81,
+   "frames": 51,
+   "srcIn": 3.4,
+   "srcOut": 4.8,
+   "trans": "impact",
+   "interp": false,
+   "scale": 1.3,
+   "origin": {
+    "x": 520,
+    "y": 900
+   }
+  },
+  {
+   "id": "s03",
+   "source": "s-hand.mp4",
+   "from": 132,
+   "frames": 51,
+   "srcIn": 5.6,
+   "srcOut": 7.4,
+   "trans": "zoom",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s04",
+   "source": "s-jacket.mp4",
+   "from": 183,
+   "frames": 47,
+   "srcIn": 4.6,
+   "srcOut": 6.4,
+   "trans": "impact",
+   "interp": false
+  },
+  {
+   "id": "s05",
+   "source": "s-cap.mp4",
+   "from": 230,
+   "frames": 32,
+   "srcIn": 0.2,
+   "srcOut": 1.4,
+   "trans": "punch",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s06",
+   "source": "s-bag.mp4",
+   "from": 262,
+   "frames": 47,
+   "srcIn": 3.4,
+   "srcOut": 5.4,
+   "trans": "punch",
+   "interp": false
+  },
+  {
+   "id": "s07",
+   "source": "s-bag.mp4",
+   "from": 309,
+   "frames": 77,
+   "srcIn": 5.4,
+   "srcOut": 7.9,
+   "trans": "zoom",
+   "interp": true
+  }
+ ],
+ "desk": [],
+ "text": [
+  {
+   "type": "slam",
+   "from": 14,
+   "to": 38,
+   "text": "YOUR TEAM.",
+   "size": 170,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 39,
+   "to": 79,
+   "text": "YOUR BADGE.",
+   "size": 160,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 136,
+   "to": 182,
+   "text": "EVERY DETAIL.",
+   "size": 140,
+   "top": 250,
+   "sub": "SHARP"
+  },
+  {
+   "type": "slam",
+   "from": 194,
+   "to": 229,
+   "text": "SLEEVE.",
+   "size": 200,
+   "top": 250,
+   "sub": "ON THE"
+  },
+  {
+   "type": "slam",
+   "from": 233,
+   "to": 261,
+   "text": "CAP.",
+   "size": 240,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 271,
+   "to": 308,
+   "text": "PACK.",
+   "size": 240,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "head",
+   "from": 309,
+   "to": 385,
+   "top": 260,
+   "size": 92,
+   "lines": [
+    [
+     {
+      "t": "FOR",
+      "at": 319,
+      "hi": false
+     },
+     {
+      "t": "THE",
+      "at": 322,
+      "hi": false
+     },
+     {
+      "t": "PEOPLE",
+      "at": 325,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "WHO",
+      "at": 335,
+      "hi": false
+     },
+     {
+      "t": "KEEP",
+      "at": 340,
+      "hi": false
+     },
+     {
+      "t": "WATCH.",
+      "at": 348,
+      "hi": true
+     }
+    ]
+   ]
+  }
+ ],
+ "card": {
+  "from": 386,
+  "size": 110,
+  "cta": "GET CUSTOM QUOTE",
+  "lines": [
+   [
+    [
+     "SEND",
+     46
+    ],
+    [
+     "US",
+     53
+    ]
+   ],
+   [
+    [
+     "YOUR",
+     57
+    ],
+    [
+     "DESIGN.",
+     61,
+     true
+    ]
+   ]
+  ],
+  "ctaAt": 116,
+  "urlAt": 126
+ },
+ "capsOff": [
+  [
+   386,
+   626
+  ]
+ ],
+ "flashes": [],
+ "shakes": [],
+ "music": [
+  [
+   0.0,
+   2.69,
+   "hook"
+  ],
+  [
+   2.69,
+   6.18,
+   "drop"
+  ],
+  [
+   6.18,
+   8.82,
+   "drop2"
+  ],
+  [
+   8.82,
+   12.88,
+   "groove"
+  ],
+  [
+   12.88,
+   20.85,
+   "outro"
+  ]
+ ],
+ "drops": [
+  2.69,
+  12.88
+ ],
+ "foley": {
+  "s01": "handle",
+  "s03": "handle",
+  "s05": "cap",
+  "s07": "fabric"
+ }
+}

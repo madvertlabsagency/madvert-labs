@@ -1,0 +1,597 @@
+{
+ "fps": 30,
+ "durationInFrames": 1231,
+ "style": "premium",
+ "vo": "security-long",
+ "voPath": "assets/source/qualitybadges/audio/security-long.wav",
+ "voBlocks": [
+  [
+   0.0,
+   1.845,
+   0.4
+  ],
+  [
+   1.845,
+   3.255,
+   2.545
+  ],
+  [
+   3.255,
+   5.22,
+   4.255
+  ],
+  [
+   5.22,
+   8.26,
+   6.52
+  ],
+  [
+   8.26,
+   11.12,
+   9.86
+  ],
+  [
+   11.12,
+   13.34,
+   13.02
+  ],
+  [
+   13.34,
+   15.745,
+   15.54
+  ],
+  [
+   15.745,
+   18.635,
+   18.245
+  ],
+  [
+   18.635,
+   21.885,
+   21.435
+  ],
+  [
+   21.885,
+   25.235,
+   24.985
+  ],
+  [
+   25.235,
+   26.425,
+   28.635
+  ],
+  [
+   26.425,
+   27.435,
+   30.125
+  ],
+  [
+   27.435,
+   28.81,
+   31.435
+  ],
+  [
+   28.81,
+   32.415,
+   34.51
+  ],
+  [
+   32.915,
+   33.965,
+   33.63
+  ]
+ ],
+ "voFile": "qb-security-long",
+ "shots": [
+  {
+   "id": "s01",
+   "source": "s-jacket.mp4",
+   "from": 0,
+   "frames": 80,
+   "srcIn": 2.6,
+   "srcOut": 4.4,
+   "trans": "cut",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s02",
+   "source": "s-hand.mp4",
+   "from": 80,
+   "frames": 56,
+   "srcIn": 0.4,
+   "srcOut": 1.8,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s03",
+   "source": "s-hand.mp4",
+   "from": 136,
+   "frames": 63,
+   "srcIn": 1.8,
+   "srcOut": 3.4,
+   "trans": "zoom",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s04",
+   "source": "s-hand.mp4",
+   "from": 199,
+   "frames": 36,
+   "srcIn": 3.4,
+   "srcOut": 4.6,
+   "trans": "punch",
+   "interp": false,
+   "scale": 1.35,
+   "origin": {
+    "x": 380,
+    "y": 860
+   }
+  },
+  {
+   "id": "s05",
+   "source": "s-hand.mp4",
+   "from": 235,
+   "frames": 35,
+   "srcIn": 4.6,
+   "srcOut": 5.8,
+   "trans": "punch",
+   "interp": false,
+   "scale": 1.35,
+   "origin": {
+    "x": 640,
+    "y": 900
+   }
+  },
+  {
+   "id": "s06",
+   "source": "s-hand.mp4",
+   "from": 270,
+   "frames": 36,
+   "srcIn": 5.8,
+   "srcOut": 7.6,
+   "trans": "zoom",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s07",
+   "source": "s-bag.mp4",
+   "from": 306,
+   "frames": 46,
+   "srcIn": 1.0,
+   "srcOut": 2.8,
+   "trans": "whip",
+   "interp": false
+  },
+  {
+   "id": "s08",
+   "source": "s-cap.mp4",
+   "from": 352,
+   "frames": 45,
+   "srcIn": 0.3,
+   "srcOut": 1.8,
+   "trans": "whip",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s09",
+   "source": "s-hand.mp4",
+   "from": 397,
+   "frames": 76,
+   "srcIn": 0.8,
+   "srcOut": 2.6,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s10",
+   "source": "s-jacket.mp4",
+   "from": 473,
+   "frames": 82,
+   "srcIn": 4.4,
+   "srcOut": 7.9,
+   "trans": "zoom",
+   "interp": true
+  },
+  {
+   "id": "s11",
+   "source": "s-cap.mp4",
+   "from": 555,
+   "frames": 48,
+   "srcIn": 0.0,
+   "srcOut": 2.8,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s12",
+   "source": "s-cap.mp4",
+   "from": 603,
+   "frames": 48,
+   "srcIn": 4.8,
+   "srcOut": 6.6,
+   "trans": "zoom",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s13",
+   "source": "s-bag.mp4",
+   "from": 651,
+   "frames": 51,
+   "srcIn": 2.8,
+   "srcOut": 5.2,
+   "trans": "impact",
+   "interp": false
+  },
+  {
+   "id": "s14",
+   "source": "s-bag.mp4",
+   "from": 702,
+   "frames": 51,
+   "srcIn": 5.2,
+   "srcOut": 7.9,
+   "trans": "zoom",
+   "interp": true
+  },
+  {
+   "id": "s15",
+   "source": "s-jacket.mp4",
+   "from": 753,
+   "frames": 28,
+   "srcIn": 6.2,
+   "srcOut": 6.8,
+   "trans": "cut",
+   "interp": false
+  },
+  {
+   "id": "s16",
+   "source": "s-cap.mp4",
+   "from": 781,
+   "frames": 28,
+   "srcIn": 6.6,
+   "srcOut": 7.2,
+   "trans": "cut",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s17",
+   "source": "s-bag.mp4",
+   "from": 809,
+   "frames": 27,
+   "srcIn": 6.9,
+   "srcOut": 7.5,
+   "trans": "cut",
+   "interp": false
+  },
+  {
+   "id": "s18",
+   "source": "s-hand.mp4",
+   "from": 836,
+   "frames": 28,
+   "srcIn": 6.8,
+   "srcOut": 7.4,
+   "trans": "cut",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s19",
+   "source": "s-cap.mp4",
+   "from": 864,
+   "frames": 42,
+   "srcIn": 2.0,
+   "srcOut": 3.0,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s20",
+   "source": "s-bag.mp4",
+   "from": 906,
+   "frames": 39,
+   "srcIn": 7.0,
+   "srcOut": 7.9,
+   "trans": "punch",
+   "interp": false
+  },
+  {
+   "id": "s21",
+   "source": "s-jacket.mp4",
+   "from": 945,
+   "frames": 59,
+   "srcIn": 6.6,
+   "srcOut": 7.9,
+   "trans": "impact",
+   "interp": true
+  }
+ ],
+ "desk": [],
+ "text": [
+  {
+   "type": "head",
+   "from": 0,
+   "to": 79,
+   "top": 260,
+   "size": 104,
+   "lines": [
+    [
+     {
+      "t": "MORE",
+      "at": 32,
+      "hi": false
+     },
+     {
+      "t": "THAN",
+      "at": 37,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "A",
+      "at": 41,
+      "hi": false
+     },
+     {
+      "t": "UNIFORM.",
+      "at": 42,
+      "hi": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "head",
+   "from": 80,
+   "to": 134,
+   "top": 260,
+   "size": 110,
+   "lines": [
+    [
+     {
+      "t": "IT",
+      "at": 83,
+      "hi": false
+     },
+     {
+      "t": "WEARS",
+      "at": 84,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "A",
+      "at": 90,
+      "hi": false
+     },
+     {
+      "t": "BADGE.",
+      "at": 92,
+      "hi": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "label",
+   "from": 136,
+   "to": 198,
+   "text": "CUSTOM SECURITY PATCH"
+  },
+  {
+   "type": "label",
+   "from": 199,
+   "to": 219,
+   "text": "THE FLAG"
+  },
+  {
+   "type": "label",
+   "from": 220,
+   "to": 236,
+   "text": "THE OFFICER"
+  },
+  {
+   "type": "label",
+   "from": 237,
+   "to": 305,
+   "text": "EVERY DETAIL"
+  },
+  {
+   "type": "label",
+   "from": 306,
+   "to": 396,
+   "text": "MADE FOR YOUR GEAR"
+  },
+  {
+   "type": "slam",
+   "from": 432,
+   "to": 472,
+   "text": "SOLID.",
+   "size": 190,
+   "top": 250,
+   "sub": "IN YOUR HAND"
+  },
+  {
+   "type": "slam",
+   "from": 479,
+   "to": 554,
+   "text": "SLEEVE.",
+   "size": 200,
+   "top": 250,
+   "sub": "ON THE"
+  },
+  {
+   "type": "slam",
+   "from": 560,
+   "to": 650,
+   "text": "CAP.",
+   "size": 230,
+   "top": 250,
+   "sub": "ON THE"
+  },
+  {
+   "type": "slam",
+   "from": 667,
+   "to": 752,
+   "text": "BACKPACK.",
+   "size": 170,
+   "top": 250,
+   "sub": "ON THE"
+  },
+  {
+   "type": "label",
+   "from": 753,
+   "to": 782,
+   "text": "SECURITY TEAMS"
+  },
+  {
+   "type": "label",
+   "from": 783,
+   "to": 802,
+   "text": "GUARDS"
+  },
+  {
+   "type": "label",
+   "from": 803,
+   "to": 822,
+   "text": "AGENCIES"
+  },
+  {
+   "type": "label",
+   "from": 823,
+   "to": 863,
+   "text": "DEPARTMENTS"
+  },
+  {
+   "type": "slam",
+   "from": 871,
+   "to": 905,
+   "text": "YOUR DESIGN.",
+   "size": 150,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 913,
+   "to": 944,
+   "text": "YOUR COLORS.",
+   "size": 150,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 952,
+   "to": 1003,
+   "text": "YOUR STANDARD.",
+   "size": 130,
+   "top": 250,
+   "sub": null
+  }
+ ],
+ "card": {
+  "from": 1004,
+  "size": 110,
+  "cta": "GET CUSTOM QUOTE",
+  "lines": [
+   [
+    [
+     "SEND",
+     47
+    ],
+    [
+     "US",
+     55
+    ]
+   ],
+   [
+    [
+     "YOUR",
+     60
+    ],
+    [
+     "DESIGN.",
+     64,
+     true
+    ]
+   ]
+  ],
+  "ctaAt": 111,
+  "urlAt": 121
+ },
+ "capsOff": [
+  [
+   1004,
+   1231
+  ]
+ ],
+ "flashes": [],
+ "shakes": [],
+ "music": [
+  [
+   0.0,
+   2.68,
+   "intro"
+  ],
+  [
+   2.68,
+   10.28,
+   "groove"
+  ],
+  [
+   10.28,
+   25.17,
+   "drop"
+  ],
+  [
+   25.17,
+   33.48,
+   "drop2"
+  ],
+  [
+   33.48,
+   41.02,
+   "outro"
+  ]
+ ],
+ "drops": [
+  2.68,
+  33.48
+ ],
+ "foley": {
+  "s01": "fabric",
+  "s03": "handle",
+  "s05": "handle",
+  "s07": "fabric",
+  "s09": "handle",
+  "s11": "cap",
+  "s13": "fabric",
+  "s15": "fabric",
+  "s17": "fabric",
+  "s19": "cap",
+  "s21": "fabric"
+ }
+}

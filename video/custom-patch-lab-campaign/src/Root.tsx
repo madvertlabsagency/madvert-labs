@@ -46,6 +46,7 @@ import {FPP_ADS, FPP_COMPS} from './fpp/compositions';
 import {AC_ADS} from './americancustom/compositions';
 import {MK_ADS} from './markhor/drops/compositions';
 import {SETS3} from './sets3/compositions';
+import {QB_ADS} from './qualitybadges/compositions';
 import {BillysReel15} from './billys/reel15/BillysReel15';
 import edlBR15 from './billys/reel15/edl.json';
 import {BillysReelLaser} from './billys/reel15laser/BillysReelLaser';
@@ -95,6 +96,11 @@ export const RemotionRoot: React.FC = () => (
   <Folder name="Future-PVC-Patch">
     {[...FPP_ADS, ...FPP_COMPS].map((c) => (
       <Composition key={c.id} id={c.id} component={c.Comp} durationInFrames={c.durationInFrames} fps={30} width={c.width} height={c.height} />
+    ))}
+  </Folder>
+  <Folder name="Quality-Badges">
+    {QB_ADS.map((c) => (
+      <Composition key={c.id} id={c.id} component={c.Comp} durationInFrames={c.durationInFrames} fps={30} width={1080} height={1920} />
     ))}
   </Folder>
   <Folder name="Patch-Sets-Security-Horse-Bear">

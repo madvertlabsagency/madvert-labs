@@ -1,0 +1,535 @@
+{
+ "source": "assets/source/sets3/audio/security-long.mp3",
+ "phrases": [
+  {
+   "start": 0.51,
+   "end": 2.03,
+   "words": [
+    {
+     "w": "Your",
+     "start": 0.51,
+     "end": 0.57
+    },
+    {
+     "w": "team",
+     "start": 0.57,
+     "end": 0.84
+    },
+    {
+     "w": "wears",
+     "start": 0.84,
+     "end": 1.07
+    },
+    {
+     "w": "more",
+     "start": 1.07,
+     "end": 1.23
+    },
+    {
+     "w": "than",
+     "start": 1.23,
+     "end": 1.37
+    },
+    {
+     "w": "a",
+     "start": 1.37,
+     "end": 1.4
+    },
+    {
+     "w": "uniform.",
+     "start": 1.4,
+     "end": 2.03
+    }
+   ]
+  },
+  {
+   "start": 2.76,
+   "end": 3.61,
+   "words": [
+    {
+     "w": "It",
+     "start": 2.76,
+     "end": 2.8
+    },
+    {
+     "w": "wears",
+     "start": 2.8,
+     "end": 3.01
+    },
+    {
+     "w": "a",
+     "start": 3.01,
+     "end": 3.06
+    },
+    {
+     "w": "badge.",
+     "start": 3.06,
+     "end": 3.61
+    }
+   ]
+  },
+  {
+   "start": 4.6,
+   "end": 6.03,
+   "words": [
+    {
+     "w": "This",
+     "start": 4.6,
+     "end": 4.75
+    },
+    {
+     "w": "custom",
+     "start": 4.75,
+     "end": 5.12
+    },
+    {
+     "w": "security",
+     "start": 5.12,
+     "end": 5.55
+    },
+    {
+     "w": "patch",
+     "start": 5.55,
+     "end": 6.03
+    }
+   ]
+  },
+  {
+   "start": 6.71,
+   "end": 9.14,
+   "words": [
+    {
+     "w": "The",
+     "start": 6.71,
+     "end": 6.76
+    },
+    {
+     "w": "flag,",
+     "start": 6.76,
+     "end": 7.26
+    },
+    {
+     "w": "the",
+     "start": 7.26,
+     "end": 7.38
+    },
+    {
+     "w": "officer,",
+     "start": 7.38,
+     "end": 7.94
+    },
+    {
+     "w": "every",
+     "start": 7.94,
+     "end": 8.16
+    },
+    {
+     "w": "detail",
+     "start": 8.16,
+     "end": 8.73
+    },
+    {
+     "w": "sharp.",
+     "start": 8.73,
+     "end": 9.14
+    }
+   ]
+  },
+  {
+   "start": 10.28,
+   "end": 12.42,
+   "words": [
+    {
+     "w": "Made",
+     "start": 10.28,
+     "end": 10.43
+    },
+    {
+     "w": "for",
+     "start": 10.43,
+     "end": 10.53
+    },
+    {
+     "w": "the",
+     "start": 10.53,
+     "end": 10.62
+    },
+    {
+     "w": "gear",
+     "start": 10.62,
+     "end": 10.92
+    },
+    {
+     "w": "your",
+     "start": 10.92,
+     "end": 11.04
+    },
+    {
+     "w": "team",
+     "start": 11.04,
+     "end": 11.4
+    },
+    {
+     "w": "carries",
+     "start": 11.4,
+     "end": 11.77
+    },
+    {
+     "w": "every",
+     "start": 11.77,
+     "end": 12.12
+    },
+    {
+     "w": "day.",
+     "start": 12.12,
+     "end": 12.42
+    }
+   ]
+  },
+  {
+   "start": 13.32,
+   "end": 14.93,
+   "words": [
+    {
+     "w": "In",
+     "start": 13.32,
+     "end": 13.4
+    },
+    {
+     "w": "your",
+     "start": 13.4,
+     "end": 13.51
+    },
+    {
+     "w": "hand,",
+     "start": 13.51,
+     "end": 13.97
+    },
+    {
+     "w": "it",
+     "start": 13.97,
+     "end": 14.12
+    },
+    {
+     "w": "feels",
+     "start": 14.12,
+     "end": 14.43
+    },
+    {
+     "w": "solid.",
+     "start": 14.43,
+     "end": 14.93
+    }
+   ]
+  },
+  {
+   "start": 15.85,
+   "end": 17.62,
+   "words": [
+    {
+     "w": "On",
+     "start": 15.85,
+     "end": 15.95
+    },
+    {
+     "w": "the",
+     "start": 15.95,
+     "end": 16.01
+    },
+    {
+     "w": "sleeve",
+     "start": 16.01,
+     "end": 16.42
+    },
+    {
+     "w": "it",
+     "start": 16.42,
+     "end": 16.54
+    },
+    {
+     "w": "stands",
+     "start": 16.54,
+     "end": 17.01
+    },
+    {
+     "w": "for",
+     "start": 17.01,
+     "end": 17.26
+    },
+    {
+     "w": "something.",
+     "start": 17.26,
+     "end": 17.62
+    }
+   ]
+  },
+  {
+   "start": 18.57,
+   "end": 20.8,
+   "words": [
+    {
+     "w": "On",
+     "start": 18.57,
+     "end": 18.64
+    },
+    {
+     "w": "the",
+     "start": 18.64,
+     "end": 18.7
+    },
+    {
+     "w": "cap,",
+     "start": 18.7,
+     "end": 19.17
+    },
+    {
+     "w": "it's",
+     "start": 19.17,
+     "end": 19.59
+    },
+    {
+     "w": "seen",
+     "start": 19.59,
+     "end": 19.91
+    },
+    {
+     "w": "from",
+     "start": 19.91,
+     "end": 20.05
+    },
+    {
+     "w": "across",
+     "start": 20.05,
+     "end": 20.41
+    },
+    {
+     "w": "the",
+     "start": 20.41,
+     "end": 20.47
+    },
+    {
+     "w": "room.",
+     "start": 20.47,
+     "end": 20.8
+    }
+   ]
+  },
+  {
+   "start": 21.77,
+   "end": 24.5,
+   "words": [
+    {
+     "w": "And",
+     "start": 21.77,
+     "end": 22.11
+    },
+    {
+     "w": "on",
+     "start": 22.11,
+     "end": 22.19
+    },
+    {
+     "w": "the",
+     "start": 22.19,
+     "end": 22.26
+    },
+    {
+     "w": "backpack,",
+     "start": 22.26,
+     "end": 22.91
+    },
+    {
+     "w": "it",
+     "start": 22.91,
+     "end": 23.03
+    },
+    {
+     "w": "goes",
+     "start": 23.03,
+     "end": 23.4
+    },
+    {
+     "w": "wherever",
+     "start": 23.4,
+     "end": 23.72
+    },
+    {
+     "w": "the",
+     "start": 23.72,
+     "end": 23.82
+    },
+    {
+     "w": "job",
+     "start": 23.82,
+     "end": 24.12
+    },
+    {
+     "w": "does.",
+     "start": 24.12,
+     "end": 24.5
+    }
+   ]
+  },
+  {
+   "start": 25.17,
+   "end": 28.08,
+   "words": [
+    {
+     "w": "security",
+     "start": 25.17,
+     "end": 25.58
+    },
+    {
+     "w": "teams,",
+     "start": 25.58,
+     "end": 26.16
+    },
+    {
+     "w": "guards,",
+     "start": 26.16,
+     "end": 26.81
+    },
+    {
+     "w": "agencies,",
+     "start": 26.81,
+     "end": 27.4
+    },
+    {
+     "w": "and",
+     "start": 27.4,
+     "end": 27.49
+    },
+    {
+     "w": "departments",
+     "start": 27.49,
+     "end": 28.08
+    }
+   ]
+  },
+  {
+   "start": 28.89,
+   "end": 29.67,
+   "words": [
+    {
+     "w": "Your",
+     "start": 28.89,
+     "end": 29.06
+    },
+    {
+     "w": "design.",
+     "start": 29.06,
+     "end": 29.67
+    }
+   ]
+  },
+  {
+   "start": 30.28,
+   "end": 30.99,
+   "words": [
+    {
+     "w": "Your",
+     "start": 30.28,
+     "end": 30.45
+    },
+    {
+     "w": "colors.",
+     "start": 30.45,
+     "end": 30.99
+    }
+   ]
+  },
+  {
+   "start": 31.58,
+   "end": 32.29,
+   "words": [
+    {
+     "w": "Your",
+     "start": 31.58,
+     "end": 31.75
+    },
+    {
+     "w": "standard.",
+     "start": 31.75,
+     "end": 32.29
+    }
+   ]
+  },
+  {
+   "start": 33.73,
+   "end": 34.63,
+   "words": [
+    {
+     "w": "Quality",
+     "start": 33.73,
+     "end": 34.07
+    },
+    {
+     "w": "Badges.",
+     "start": 34.09,
+     "end": 34.63
+    }
+   ]
+  },
+  {
+   "start": 35.03,
+   "end": 37.82,
+   "words": [
+    {
+     "w": "Send",
+     "start": 35.03,
+     "end": 35.32
+    },
+    {
+     "w": "us",
+     "start": 35.32,
+     "end": 35.48
+    },
+    {
+     "w": "your",
+     "start": 35.48,
+     "end": 35.6
+    },
+    {
+     "w": "design",
+     "start": 35.6,
+     "end": 36.06
+    },
+    {
+     "w": "and",
+     "start": 36.06,
+     "end": 36.22
+    },
+    {
+     "w": "get",
+     "start": 36.22,
+     "end": 36.46
+    },
+    {
+     "w": "your",
+     "start": 36.46,
+     "end": 36.57
+    },
+    {
+     "w": "custom",
+     "start": 36.57,
+     "end": 36.91
+    },
+    {
+     "w": "patch",
+     "start": 36.91,
+     "end": 37.17
+    },
+    {
+     "w": "quote",
+     "start": 37.17,
+     "end": 37.48
+    },
+    {
+     "w": "today.",
+     "start": 37.48,
+     "end": 37.82
+    }
+   ]
+  }
+ ]
+}

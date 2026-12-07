@@ -1,0 +1,356 @@
+{
+ "fps": 30,
+ "durationInFrames": 682,
+ "style": "aggressive",
+ "vo": "bear-short",
+ "voPath": "assets/source/qualitybadges/audio/bear-short.wav",
+ "voBlocks": [
+  [
+   0.0,
+   1.185,
+   0.3
+  ],
+  [
+   1.185,
+   2.78,
+   1.835
+  ],
+  [
+   2.78,
+   4.57,
+   3.78
+  ],
+  [
+   4.57,
+   5.98,
+   5.92
+  ],
+  [
+   5.98,
+   7.85,
+   7.68
+  ],
+  [
+   7.85,
+   8.77,
+   9.9
+  ],
+  [
+   8.77,
+   12.035,
+   11.17
+  ],
+  [
+   12.035,
+   15.279,
+   16.185
+  ],
+  [
+   15.779,
+   16.829,
+   15.31
+  ]
+ ],
+ "voFile": "qb-bear-short",
+ "shots": [
+  {
+   "id": "s01",
+   "source": "b-hand.mp4",
+   "from": 0,
+   "frames": 60,
+   "srcIn": 0.3,
+   "srcOut": 1.5,
+   "trans": "cut",
+   "interp": false,
+   "y": 110,
+   "scale": 1.13
+  },
+  {
+   "id": "s02",
+   "source": "b-hand.mp4",
+   "from": 60,
+   "frames": 56,
+   "srcIn": 5.2,
+   "srcOut": 6.6,
+   "trans": "impact",
+   "interp": false,
+   "y": 110,
+   "scale": 1.13
+  },
+  {
+   "id": "s03",
+   "source": "b-jacket.mp4",
+   "from": 116,
+   "frames": 34,
+   "srcIn": 0.0,
+   "srcOut": 1.6,
+   "trans": "punch",
+   "interp": false,
+   "scale": 1.3,
+   "origin": {
+    "x": 520,
+    "y": 560
+   }
+  },
+  {
+   "id": "s04",
+   "source": "b-cap.mp4",
+   "from": 150,
+   "frames": 33,
+   "srcIn": 0.5,
+   "srcOut": 1.6,
+   "trans": "punch",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s05",
+   "source": "b-hand.mp4",
+   "from": 183,
+   "frames": 59,
+   "srcIn": 6.4,
+   "srcOut": 7.9,
+   "trans": "zoom",
+   "interp": false,
+   "y": 110,
+   "scale": 1.13
+  },
+  {
+   "id": "s06",
+   "source": "b-jacket.mp4",
+   "from": 242,
+   "frames": 29,
+   "srcIn": 0.0,
+   "srcOut": 2.0,
+   "trans": "impact",
+   "interp": false,
+   "drift": [
+    1.0,
+    1.08
+   ],
+   "origin": {
+    "x": 520,
+    "y": 620
+   }
+  },
+  {
+   "id": "s07",
+   "source": "b-cap.mp4",
+   "from": 271,
+   "frames": 29,
+   "srcIn": 1.6,
+   "srcOut": 3.2,
+   "trans": "punch",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s08",
+   "source": "b-bag.mp4",
+   "from": 300,
+   "frames": 39,
+   "srcIn": 0.2,
+   "srcOut": 2.2,
+   "trans": "punch",
+   "interp": false
+  },
+  {
+   "id": "s09",
+   "source": "b-bag.mp4",
+   "from": 339,
+   "frames": 116,
+   "srcIn": 2.6,
+   "srcOut": 6.0,
+   "trans": "zoom",
+   "interp": true
+  }
+ ],
+ "desk": [],
+ "text": [
+  {
+   "type": "slam",
+   "from": 22,
+   "to": 59,
+   "text": "THE WILD.",
+   "size": 200,
+   "top": 250,
+   "sub": "BUILT FOR"
+  },
+  {
+   "type": "label",
+   "from": 60,
+   "to": 115,
+   "text": "CUSTOM BEAR PATCH"
+  },
+  {
+   "type": "label",
+   "from": 116,
+   "to": 129,
+   "text": "MOUNTAIN"
+  },
+  {
+   "type": "label",
+   "from": 130,
+   "to": 141,
+   "text": "MOON"
+  },
+  {
+   "type": "label",
+   "from": 142,
+   "to": 182,
+   "text": "PINES"
+  },
+  {
+   "type": "slam",
+   "from": 193,
+   "to": 241,
+   "text": "EVERY DETAIL.",
+   "size": 140,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 249,
+   "to": 269,
+   "text": "JACKET.",
+   "size": 210,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 270,
+   "to": 299,
+   "text": "CAP.",
+   "size": 240,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 304,
+   "to": 338,
+   "text": "BACKPACK.",
+   "size": 170,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "head",
+   "from": 339,
+   "to": 454,
+   "top": 260,
+   "size": 92,
+   "lines": [
+    [
+     {
+      "t": "OUTDOOR",
+      "at": 345,
+      "hi": false
+     },
+     {
+      "t": "BRANDS,",
+      "at": 353,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "CLUBS",
+      "at": 370,
+      "hi": false
+     },
+     {
+      "t": "&",
+      "at": 341,
+      "hi": false
+     },
+     {
+      "t": "CREWS.",
+      "at": 401,
+      "hi": true
+     }
+    ]
+   ]
+  }
+ ],
+ "card": {
+  "from": 455,
+  "size": 110,
+  "cta": "GET CUSTOM QUOTE",
+  "lines": [
+   [
+    [
+     "SEND",
+     47
+    ],
+    [
+     "US",
+     53
+    ]
+   ],
+   [
+    [
+     "YOUR",
+     57
+    ],
+    [
+     "DESIGN.",
+     59,
+     true
+    ]
+   ]
+  ],
+  "ctaAt": 103,
+  "urlAt": 113
+ },
+ "capsOff": [
+  [
+   455,
+   682
+  ]
+ ],
+ "flashes": [],
+ "shakes": [],
+ "music": [
+  [
+   0.0,
+   2.01,
+   "hook"
+  ],
+  [
+   2.01,
+   3.95,
+   "drop"
+  ],
+  [
+   3.95,
+   10.08,
+   "drop2"
+  ],
+  [
+   10.08,
+   15.16,
+   "groove"
+  ],
+  [
+   15.16,
+   22.75,
+   "outro"
+  ]
+ ],
+ "drops": [
+  2.01,
+  15.16
+ ],
+ "foley": {
+  "s01": "handle",
+  "s03": "fabric",
+  "s05": "handle",
+  "s07": "cap",
+  "s09": "fabric"
+ }
+}

@@ -1,0 +1,528 @@
+{
+ "source": "assets/source/sets3/audio/bear-long.mp3",
+ "phrases": [
+  {
+   "start": 0.4,
+   "end": 1.86,
+   "words": [
+    {
+     "w": "Some",
+     "start": 0.4,
+     "end": 0.63
+    },
+    {
+     "w": "designs",
+     "start": 0.63,
+     "end": 1.07
+    },
+    {
+     "w": "belong",
+     "start": 1.07,
+     "end": 1.34
+    },
+    {
+     "w": "in",
+     "start": 1.34,
+     "end": 1.4
+    },
+    {
+     "w": "the",
+     "start": 1.4,
+     "end": 1.47
+    },
+    {
+     "w": "wild.",
+     "start": 1.47,
+     "end": 1.86
+    }
+   ]
+  },
+  {
+   "start": 2.66,
+   "end": 5.98,
+   "words": [
+    {
+     "w": "This",
+     "start": 2.66,
+     "end": 2.79
+    },
+    {
+     "w": "custom",
+     "start": 2.79,
+     "end": 3.19
+    },
+    {
+     "w": "bear",
+     "start": 3.19,
+     "end": 3.36
+    },
+    {
+     "w": "patch,",
+     "start": 3.36,
+     "end": 3.85
+    },
+    {
+     "w": "the",
+     "start": 4.04,
+     "end": 4.11
+    },
+    {
+     "w": "mountain,",
+     "start": 4.11,
+     "end": 4.63
+    },
+    {
+     "w": "the",
+     "start": 4.63,
+     "end": 4.7
+    },
+    {
+     "w": "moon,",
+     "start": 4.7,
+     "end": 5.14
+    },
+    {
+     "w": "the",
+     "start": 5.14,
+     "end": 5.2
+    },
+    {
+     "w": "pine",
+     "start": 5.2,
+     "end": 5.52
+    },
+    {
+     "w": "trees,",
+     "start": 5.52,
+     "end": 5.98
+    }
+   ]
+  },
+  {
+   "start": 6.8,
+   "end": 8.81,
+   "words": [
+    {
+     "w": "Every",
+     "start": 7.04,
+     "end": 7.28
+    },
+    {
+     "w": "detail",
+     "start": 7.28,
+     "end": 7.6
+    },
+    {
+     "w": "made",
+     "start": 7.6,
+     "end": 7.79
+    },
+    {
+     "w": "to",
+     "start": 7.79,
+     "end": 7.86
+    },
+    {
+     "w": "stand",
+     "start": 7.86,
+     "end": 8.17
+    },
+    {
+     "w": "out.",
+     "start": 8.17,
+     "end": 8.81
+    }
+   ]
+  },
+  {
+   "start": 9.42,
+   "end": 9.81,
+   "words": [
+    {
+     "w": "Hold",
+     "start": 9.42,
+     "end": 9.65
+    },
+    {
+     "w": "it.",
+     "start": 9.65,
+     "end": 9.81
+    }
+   ]
+  },
+  {
+   "start": 10.39,
+   "end": 11.3,
+   "words": [
+    {
+     "w": "and",
+     "start": 10.39,
+     "end": 10.47
+    },
+    {
+     "w": "you'll",
+     "start": 10.47,
+     "end": 10.57
+    },
+    {
+     "w": "feel",
+     "start": 10.57,
+     "end": 10.93
+    },
+    {
+     "w": "the",
+     "start": 10.93,
+     "end": 11.03
+    },
+    {
+     "w": "depth",
+     "start": 11.03,
+     "end": 11.3
+    }
+   ]
+  },
+  {
+   "start": 12.29,
+   "end": 14.15,
+   "words": [
+    {
+     "w": "On",
+     "start": 12.29,
+     "end": 12.41
+    },
+    {
+     "w": "a",
+     "start": 12.41,
+     "end": 12.46
+    },
+    {
+     "w": "jacket,",
+     "start": 12.46,
+     "end": 12.99
+    },
+    {
+     "w": "it",
+     "start": 12.99,
+     "end": 13.14
+    },
+    {
+     "w": "looks",
+     "start": 13.14,
+     "end": 13.42
+    },
+    {
+     "w": "ready",
+     "start": 13.42,
+     "end": 13.62
+    },
+    {
+     "w": "for",
+     "start": 13.62,
+     "end": 13.79
+    },
+    {
+     "w": "anything.",
+     "start": 13.79,
+     "end": 14.15
+    }
+   ]
+  },
+  {
+   "start": 15.15,
+   "end": 17.2,
+   "words": [
+    {
+     "w": "On",
+     "start": 15.15,
+     "end": 15.25
+    },
+    {
+     "w": "a",
+     "start": 15.25,
+     "end": 15.28
+    },
+    {
+     "w": "cap,",
+     "start": 15.28,
+     "end": 15.81
+    },
+    {
+     "w": "it",
+     "start": 15.81,
+     "end": 15.97
+    },
+    {
+     "w": "carries",
+     "start": 15.97,
+     "end": 16.36
+    },
+    {
+     "w": "the",
+     "start": 16.36,
+     "end": 16.48
+    },
+    {
+     "w": "outdoors",
+     "start": 16.48,
+     "end": 16.91
+    },
+    {
+     "w": "with",
+     "start": 16.91,
+     "end": 17.03
+    },
+    {
+     "w": "you.",
+     "start": 17.03,
+     "end": 17.2
+    }
+   ]
+  },
+  {
+   "start": 18.23,
+   "end": 20.42,
+   "words": [
+    {
+     "w": "On",
+     "start": 18.23,
+     "end": 18.33
+    },
+    {
+     "w": "a",
+     "start": 18.33,
+     "end": 18.37
+    },
+    {
+     "w": "backpack,",
+     "start": 18.37,
+     "end": 18.94
+    },
+    {
+     "w": "it",
+     "start": 18.94,
+     "end": 19.07
+    },
+    {
+     "w": "goes",
+     "start": 19.07,
+     "end": 19.37
+    },
+    {
+     "w": "wherever",
+     "start": 19.37,
+     "end": 19.66
+    },
+    {
+     "w": "the",
+     "start": 19.66,
+     "end": 19.75
+    },
+    {
+     "w": "trail",
+     "start": 19.75,
+     "end": 20.05
+    },
+    {
+     "w": "does.",
+     "start": 20.05,
+     "end": 20.42
+    }
+   ]
+  },
+  {
+   "start": 21.25,
+   "end": 24.85,
+   "words": [
+    {
+     "w": "for",
+     "start": 21.25,
+     "end": 21.48
+    },
+    {
+     "w": "outdoor",
+     "start": 21.48,
+     "end": 21.8
+    },
+    {
+     "w": "brands,",
+     "start": 21.8,
+     "end": 22.36
+    },
+    {
+     "w": "camps,",
+     "start": 22.36,
+     "end": 22.89
+    },
+    {
+     "w": "hiking",
+     "start": 22.89,
+     "end": 23.23
+    },
+    {
+     "w": "clubs,",
+     "start": 23.23,
+     "end": 23.79
+    },
+    {
+     "w": "and",
+     "start": 23.79,
+     "end": 24.05
+    },
+    {
+     "w": "adventure",
+     "start": 24.05,
+     "end": 24.41
+    },
+    {
+     "w": "crews.",
+     "start": 24.41,
+     "end": 24.85
+    }
+   ]
+  },
+  {
+   "start": 25.86,
+   "end": 26.55,
+   "words": [
+    {
+     "w": "Your",
+     "start": 25.86,
+     "end": 26.03
+    },
+    {
+     "w": "design.",
+     "start": 26.03,
+     "end": 26.55
+    }
+   ]
+  },
+  {
+   "start": 27.2,
+   "end": 29.09,
+   "words": [
+    {
+     "w": "turned",
+     "start": 27.2,
+     "end": 27.43
+    },
+    {
+     "w": "into",
+     "start": 27.43,
+     "end": 27.65
+    },
+    {
+     "w": "a",
+     "start": 27.65,
+     "end": 27.69
+    },
+    {
+     "w": "patch",
+     "start": 27.69,
+     "end": 28.1
+    },
+    {
+     "w": "that's",
+     "start": 28.1,
+     "end": 28.28
+    },
+    {
+     "w": "made",
+     "start": 28.28,
+     "end": 28.58
+    },
+    {
+     "w": "to",
+     "start": 28.58,
+     "end": 28.65
+    },
+    {
+     "w": "be",
+     "start": 28.65,
+     "end": 28.75
+    },
+    {
+     "w": "worn.",
+     "start": 28.75,
+     "end": 29.09
+    }
+   ]
+  },
+  {
+   "start": 30.43,
+   "end": 31.33,
+   "words": [
+    {
+     "w": "Quality",
+     "start": 30.43,
+     "end": 30.77
+    },
+    {
+     "w": "Badges.",
+     "start": 30.79,
+     "end": 31.33
+    }
+   ]
+  },
+  {
+   "start": 31.73,
+   "end": 34.19,
+   "words": [
+    {
+     "w": "Send",
+     "start": 31.73,
+     "end": 31.94
+    },
+    {
+     "w": "us",
+     "start": 31.94,
+     "end": 32.08
+    },
+    {
+     "w": "your",
+     "start": 32.08,
+     "end": 32.19
+    },
+    {
+     "w": "design",
+     "start": 32.19,
+     "end": 32.59
+    },
+    {
+     "w": "and",
+     "start": 32.59,
+     "end": 32.75
+    },
+    {
+     "w": "get",
+     "start": 32.75,
+     "end": 32.94
+    },
+    {
+     "w": "your",
+     "start": 32.94,
+     "end": 33.05
+    },
+    {
+     "w": "custom",
+     "start": 33.05,
+     "end": 33.43
+    },
+    {
+     "w": "patch",
+     "start": 33.43,
+     "end": 33.69
+    },
+    {
+     "w": "quote",
+     "start": 33.69,
+     "end": 33.89
+    },
+    {
+     "w": "today.",
+     "start": 33.89,
+     "end": 34.19
+    }
+   ]
+  }
+ ]
+}

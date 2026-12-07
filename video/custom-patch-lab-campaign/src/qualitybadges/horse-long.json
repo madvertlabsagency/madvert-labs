@@ -1,0 +1,573 @@
+{
+ "fps": 30,
+ "durationInFrames": 1176,
+ "style": "premium",
+ "vo": "horse-long",
+ "voPath": "assets/source/qualitybadges/audio/horse-long.wav",
+ "voBlocks": [
+  [
+   0.0,
+   1.55,
+   0.4
+  ],
+  [
+   1.55,
+   3.43,
+   2.25
+  ],
+  [
+   3.43,
+   4.66,
+   4.43
+  ],
+  [
+   4.66,
+   5.665,
+   5.96
+  ],
+  [
+   5.665,
+   6.695,
+   7.265
+  ],
+  [
+   6.695,
+   8.89,
+   8.595
+  ],
+  [
+   8.89,
+   11.515,
+   11.09
+  ],
+  [
+   11.515,
+   12.765,
+   14.015
+  ],
+  [
+   12.765,
+   14.32,
+   15.565
+  ],
+  [
+   14.32,
+   16.585,
+   17.42
+  ],
+  [
+   16.585,
+   19.275,
+   19.985
+  ],
+  [
+   19.275,
+   23.895,
+   22.975
+  ],
+  [
+   23.895,
+   27.235,
+   27.895
+  ],
+  [
+   27.235,
+   30.604,
+   32.935
+  ],
+  [
+   31.104,
+   32.154,
+   31.86
+  ]
+ ],
+ "voFile": "qb-horse-long",
+ "shots": [
+  {
+   "id": "s01",
+   "source": "h-hand.mp4",
+   "from": 0,
+   "frames": 70,
+   "srcIn": 2.8,
+   "srcOut": 4.2,
+   "trans": "cut",
+   "interp": false,
+   "y": 110,
+   "scale": 1.13
+  },
+  {
+   "id": "s02",
+   "source": "h-cap.mp4",
+   "from": 70,
+   "frames": 66,
+   "srcIn": 2.6,
+   "srcOut": 4.2,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s03",
+   "source": "h-handbf.mp4",
+   "from": 136,
+   "frames": 45,
+   "srcIn": 0.2,
+   "srcOut": 1.4,
+   "trans": "punch",
+   "interp": false
+  },
+  {
+   "id": "s04",
+   "source": "h-handbf.mp4",
+   "from": 181,
+   "frames": 41,
+   "srcIn": 1.2,
+   "srcOut": 2.4,
+   "trans": "punch",
+   "interp": false
+  },
+  {
+   "id": "s05",
+   "source": "h-hand.mp4",
+   "from": 222,
+   "frames": 38,
+   "srcIn": 4.2,
+   "srcOut": 4.9,
+   "trans": "punch",
+   "interp": false,
+   "scale": 1.25,
+   "origin": {
+    "x": 520,
+    "y": 1350
+   }
+  },
+  {
+   "id": "s06",
+   "source": "h-jacket.mp4",
+   "from": 260,
+   "frames": 79,
+   "srcIn": 4.8,
+   "srcOut": 7.9,
+   "trans": "zoom",
+   "interp": true
+  },
+  {
+   "id": "s07",
+   "source": "h-hand.mp4",
+   "from": 339,
+   "frames": 87,
+   "srcIn": 2.8,
+   "srcOut": 5.3,
+   "trans": "impact",
+   "interp": false,
+   "y": 110,
+   "scale": 1.13
+  },
+  {
+   "id": "s08",
+   "source": "h-jacket.mp4",
+   "from": 426,
+   "frames": 43,
+   "srcIn": 3.0,
+   "srcOut": 4.6,
+   "trans": "impact",
+   "interp": false
+  },
+  {
+   "id": "s09",
+   "source": "h-jacket.mp4",
+   "from": 469,
+   "frames": 59,
+   "srcIn": 5.6,
+   "srcOut": 7.0,
+   "trans": "punch",
+   "interp": false,
+   "scale": 1.2
+  },
+  {
+   "id": "s10",
+   "source": "h-cap.mp4",
+   "from": 528,
+   "frames": 77,
+   "srcIn": 2.6,
+   "srcOut": 5.2,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s11",
+   "source": "h-bag.mp4",
+   "from": 605,
+   "frames": 45,
+   "srcIn": 0.8,
+   "srcOut": 3.4,
+   "trans": "impact",
+   "interp": false
+  },
+  {
+   "id": "s12",
+   "source": "h-bag.mp4",
+   "from": 650,
+   "frames": 45,
+   "srcIn": 3.4,
+   "srcOut": 7.0,
+   "trans": "zoom",
+   "interp": true
+  },
+  {
+   "id": "s13",
+   "source": "h-cap.mp4",
+   "from": 695,
+   "frames": 29,
+   "srcIn": 6.0,
+   "srcOut": 6.7,
+   "trans": "cut",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s14",
+   "source": "h-bag.mp4",
+   "from": 724,
+   "frames": 30,
+   "srcIn": 6.6,
+   "srcOut": 7.4,
+   "trans": "cut",
+   "interp": false
+  },
+  {
+   "id": "s15",
+   "source": "h-jacket.mp4",
+   "from": 754,
+   "frames": 29,
+   "srcIn": 7.0,
+   "srcOut": 7.7,
+   "trans": "cut",
+   "interp": false
+  },
+  {
+   "id": "s16",
+   "source": "h-hand.mp4",
+   "from": 783,
+   "frames": 29,
+   "srcIn": 3.4,
+   "srcOut": 4.1,
+   "trans": "cut",
+   "interp": false,
+   "y": 110,
+   "scale": 1.13
+  },
+  {
+   "id": "s17",
+   "source": "h-cap.mp4",
+   "from": 812,
+   "frames": 30,
+   "srcIn": 7.0,
+   "srcOut": 7.9,
+   "trans": "cut",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s18",
+   "source": "h-jacket.mp4",
+   "from": 842,
+   "frames": 109,
+   "srcIn": 6.4,
+   "srcOut": 7.9,
+   "trans": "impact",
+   "interp": true
+  }
+ ],
+ "desk": [],
+ "text": [
+  {
+   "type": "head",
+   "from": 0,
+   "to": 69,
+   "top": 260,
+   "size": 120,
+   "lines": [
+    [
+     {
+      "t": "BORN",
+      "at": 34,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "TO",
+      "at": 41,
+      "hi": false
+     },
+     {
+      "t": "RUN.",
+      "at": 44,
+      "hi": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "label",
+   "from": 70,
+   "to": 134,
+   "text": "CUSTOM HORSE PATCH"
+  },
+  {
+   "type": "label",
+   "from": 136,
+   "to": 179,
+   "text": "THE MANE"
+  },
+  {
+   "type": "label",
+   "from": 181,
+   "to": 221,
+   "text": "THE HORSESHOE"
+  },
+  {
+   "type": "label",
+   "from": 222,
+   "to": 259,
+   "text": "THE STARS"
+  },
+  {
+   "type": "head",
+   "from": 260,
+   "to": 338,
+   "top": 260,
+   "size": 96,
+   "lines": [
+    [
+     {
+      "t": "EVERY",
+      "at": 263,
+      "hi": false
+     },
+     {
+      "t": "THREAD",
+      "at": 274,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "IN",
+      "at": 286,
+      "hi": false
+     },
+     {
+      "t": "ITS",
+      "at": 291,
+      "hi": false
+     },
+     {
+      "t": "PLACE.",
+      "at": 295,
+      "hi": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "slam",
+   "from": 388,
+   "to": 425,
+   "text": "DETAIL.",
+   "size": 210,
+   "top": 250,
+   "sub": "FEEL THE"
+  },
+  {
+   "type": "slam",
+   "from": 440,
+   "to": 467,
+   "text": "JACKET.",
+   "size": 200,
+   "top": 250,
+   "sub": "ON A"
+  },
+  {
+   "type": "slam",
+   "from": 492,
+   "to": 527,
+   "text": "STATEMENT.",
+   "size": 170,
+   "top": 250,
+   "sub": "A"
+  },
+  {
+   "type": "slam",
+   "from": 534,
+   "to": 604,
+   "text": "CAP.",
+   "size": 240,
+   "top": 250,
+   "sub": "ON A"
+  },
+  {
+   "type": "slam",
+   "from": 610,
+   "to": 694,
+   "text": "BACKPACK.",
+   "size": 170,
+   "top": 250,
+   "sub": "ON A"
+  },
+  {
+   "type": "label",
+   "from": 695,
+   "to": 717,
+   "text": "RANCHES"
+  },
+  {
+   "type": "label",
+   "from": 718,
+   "to": 738,
+   "text": "RODEO TEAMS"
+  },
+  {
+   "type": "label",
+   "from": 739,
+   "to": 755,
+   "text": "STABLES"
+  },
+  {
+   "type": "label",
+   "from": 755,
+   "to": 776,
+   "text": "CLUBS"
+  },
+  {
+   "type": "label",
+   "from": 777,
+   "to": 840,
+   "text": "BRANDS"
+  },
+  {
+   "type": "head",
+   "from": 842,
+   "to": 950,
+   "top": 260,
+   "size": 100,
+   "lines": [
+    [
+     {
+      "t": "YOUR",
+      "at": 844,
+      "hi": false
+     },
+     {
+      "t": "DESIGN.",
+      "at": 849,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "PROUD",
+      "at": 905,
+      "hi": false
+     },
+     {
+      "t": "TO",
+      "at": 916,
+      "hi": false
+     },
+     {
+      "t": "WEAR.",
+      "at": 918,
+      "hi": true
+     }
+    ]
+   ]
+  }
+ ],
+ "card": {
+  "from": 951,
+  "size": 110,
+  "cta": "GET CUSTOM QUOTE",
+  "lines": [
+   [
+    [
+     "SEND",
+     46
+    ],
+    [
+     "US",
+     55
+    ]
+   ],
+   [
+    [
+     "YOUR",
+     59
+    ],
+    [
+     "DESIGN.",
+     62,
+     true
+    ]
+   ]
+  ],
+  "ctaAt": 110,
+  "urlAt": 120
+ },
+ "capsOff": [
+  [
+   951,
+   1176
+  ]
+ ],
+ "flashes": [],
+ "shakes": [],
+ "music": [
+  [
+   0.0,
+   2.35,
+   "intro"
+  ],
+  [
+   2.35,
+   7.48,
+   "groove"
+  ],
+  [
+   7.48,
+   17.68,
+   "drop"
+  ],
+  [
+   17.68,
+   31.71,
+   "drop2"
+  ],
+  [
+   31.71,
+   39.2,
+   "outro"
+  ]
+ ],
+ "drops": [
+  2.35,
+  31.71
+ ],
+ "foley": {
+  "s01": "handle",
+  "s03": "handle",
+  "s05": "handle",
+  "s07": "handle",
+  "s09": "fabric",
+  "s11": "fabric",
+  "s13": "cap",
+  "s15": "fabric",
+  "s17": "cap"
+ }
+}
