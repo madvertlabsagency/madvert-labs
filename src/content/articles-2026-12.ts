@@ -2,6 +2,346 @@ import type { Article } from "./articles";
 
 export const december2026Articles: Article[] = [
   {
+    "slug": "second-location-google-business-profile",
+    "title": "Should Your Local SEO Agency Create a Second Google Business Profile?",
+    "metaTitle": "When a Second Business Location Qualifies for Google Maps",
+    "description": "Check a proposed branch against real staffing, customer access and service operations before paying an SEO agency to create or manage another Maps listing.",
+    "category": "SEO & AI search",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "cover": {
+      "src": "/images/insights/second-location-google-business-profile.webp",
+      "alt": "Street-facing design studio with a brass sign and a model house inside"
+    },
+    "answer": [
+      "Ask the person who runs the proposed branch what happens when a customer turns up during the published hours. Then ask the agency to identify the applicable Google eligibility rule. A second city in a sales plan is insufficient evidence for a second listing."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Location facts",
+        "title": "Start with the door a customer would use",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A Karachi interiors firm has a staffed design studio, a rented mailing address in Lahore and a team that travels to installation sites. These facts describe three different ways the business operates. Ask for the actual public name, address, signage, staffing hours, customer entrance and local contact route for each proposed profile."
+          },
+          {
+            "type": "p",
+            "text": "For a storefront, confirm customers can visit the business there. Google rules out a virtual office used only as a mailing address. A coworking location has additional conditions, including clear signage, customers received there and the business’s own staff present during opening hours. A receptionist employed by the building does not establish those facts."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Dispatch",
+        "title": "Check eligibility separately for a service-area operation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "If the business goes to customers and does not serve them at its base, review Google’s address-display rules before exposing the address. A service-area business with genuinely separate operating locations, service areas and staff may qualify for multiple profiles. Ask who works from each base and which jobs they serve. Sales coverage on a map cannot answer that question."
+          },
+          {
+            "type": "p",
+            "text": "Look for an existing listing or former branch name before commissioning creation. Record who manages it and whether its details are correct. An existing eligible profile may need access recovery or a correction rather than a second listing for the same operation."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Example",
+        "title": "Separate the quoted work by location",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative proposal: three profile setups at PKR 15,000 each, followed by PKR 5,000 per profile per month. The existing Karachi studio already has a managed profile. The Lahore address receives mail only. A new staffed showroom in Hyderabad receives visitors and has no existing listing. Subject to confirming the facts and Google verification, the scope contains one proposed new setup, one existing-profile review and one excluded address."
+          },
+          {
+            "type": "p",
+            "text": "Ask the provider to reprice those three lines. At the quoted unit rate the single setup is PKR 15,000. The review still needs its own scope. Ongoing management should state which locations receive updates, who confirms holiday hours and who answers branch-specific enquiries."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "label": "Handover",
+        "title": "Give the branch manager a practical sign-off",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Have the manager check the directions from the street, published hours, phone route and customer-facing name. Keep business-controlled access and document how future changes are approved. If a branch moves or closes, the person responsible for the premises should know who updates its listing."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can we create one profile for each city we serve?",
+        "a": "Review the operating facts and eligibility for each location. Serving customers in a city can support a service-area description without establishing a separate branch."
+      },
+      {
+        "q": "What if the address qualifies but verification is pending?",
+        "a": "Track setup, submission and verification as separate milestones. A request for verification is evidence of a pending step."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/seo",
+        "anchor": "SEO services",
+        "note": "Scope local search work by operating location."
+      },
+      {
+        "href": "/insights/local-seo-agency-service-area-brief",
+        "anchor": "Service-area brief",
+        "note": "Document where dispatch can fulfil work."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Guidelines for representing your business",
+        "publisher": "Google Business Profile Help",
+        "url": "https://support.google.com/business/answer/3038177"
+      },
+      {
+        "title": "Manage your service areas",
+        "publisher": "Google Business Profile Help",
+        "url": "https://support.google.com/business/answer/9157481"
+      }
+    ],
+    "cta": {
+      "title": "Review a proposed branch listing",
+      "body": "Bring the proposed locations, operating hours and any existing Maps listings.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "after-hours-search-ads-call-schedule",
+    "title": "Should Your Google Ads Agency Turn Off Search Ads After Hours?",
+    "metaTitle": "After-Hours Search Ads: Check Calls, Callbacks and Bookings",
+    "description": "Compare after-hours bookings and callback costs before changing your Search ad schedule. Separate call-asset hours from the hours your campaign can run.",
+    "category": "Paid advertising",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "cover": {
+      "src": "/images/insights/after-hours-search-ads-call-schedule.webp",
+      "alt": "Dark blue office telephone and an analogue clock at dusk"
+    },
+    "answer": [
+      "Separate buyers who need an immediate answer from buyers willing to book tomorrow. Compare what both groups cost to serve. You can limit when a call asset appears while keeping a useful online enquiry route available after closing."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Evidence",
+        "title": "Trace a missed call to its eventual outcome",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "An HVAC installer might receive an urgent breakdown call at 10 pm and a quotation request for a planned replacement five minutes later. The first customer may already have hired someone by morning. The second may prefer to submit photos overnight. Ask the agency and dispatcher to distinguish missed, returned, qualified and booked contacts across the same period."
+          },
+          {
+            "type": "p",
+            "text": "Use one identifier per enquiry where available, allow time for callbacks and report unknown outcomes. Count the booking once if a caller also submits a form. Confirm whether the account’s time zone matches the schedule used by the local team, especially when a Pakistan-based operator serves buyers overseas."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Controls",
+        "title": "Show two settings and the actual landing page",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A campaign ad schedule sets the times when its ads are eligible to show. A call asset has its own scheduling controls. Ask the agency to demonstrate the resulting combination for a weekday evening and a weekend. Switching off a call asset does not remove the phone number printed on a landing page."
+          },
+          {
+            "type": "p",
+            "text": "Read the page as a buyer after closing. If nobody answers until morning, show the response window and a form that can actually accept the request. If the offer promises emergency dispatch, route those campaigns only to a team that can deliver that service."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Worked example",
+        "title": "Include the cost of returning calls",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative staffed-hours spend of PKR 60,000 produces 12 booked jobs, or PKR 5,000 each before handling costs. Overnight spend of PKR 24,000 produces three bookings immediately and two more after callbacks. After PKR 3,000 in extra callback labour, the overnight cost is PKR 27,000 divided by five, or PKR 5,400 per booking. Looking only at the three immediate bookings would miss the value of the callback work."
+          },
+          {
+            "type": "p",
+            "text": "If the ceiling is PKR 6,000 per booking including incremental handling, that overnight group clears it. If just one callback booking materialises, the same cost divided by four is PKR 6,750. Apply consistent cost definitions, check cancellations and compare job margins before shifting spend."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "label": "Test",
+        "title": "Change one route and set a review date",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Choose a campaign, local-time window and outcome threshold. For planned work, test a truthful callback offer during the same overnight hours. For urgent work, test limiting exposure to covered shifts. Compare similar weekdays and record changes in weather, demand and staffing. A heatwave can swamp the effect of a scheduling change."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does a phone click mean a call was answered?",
+        "a": "A click shows an attempt to use the phone route. Use available call records and dispatch outcomes to establish whether a conversation or booking took place."
+      },
+      {
+        "q": "Should we exclude weekends if there were no same-day bookings?",
+        "a": "Check later callbacks, web enquiries, spend and the volume of observations. Some weekend buyers book during the following workweek."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/google-ads",
+        "anchor": "Google Ads management",
+        "note": "Review campaign schedules and commercial outcomes."
+      },
+      {
+        "href": "/insights/google-ads-primary-conversion-goal",
+        "anchor": "Choosing a conversion goal",
+        "note": "Identify which action informs campaign bidding."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Set up an ad schedule",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/6372656"
+      },
+      {
+        "title": "About call assets",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/2453991"
+      }
+    ],
+    "cta": {
+      "title": "Review an after-hours campaign",
+      "body": "Bring the campaign time zone, roster and an anonymised sample of calls, callbacks and completed bookings.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "exhibition-qr-code-qualified-enquiries",
+    "title": "Did Your Exhibition Booth Generate Enough Qualified Enquiries?",
+    "metaTitle": "How to Measure Exhibition Enquiries Before Rebooking",
+    "description": "Give booth materials distinct campaign links, reconcile walk-ups with form enquiries and calculate the cost per qualified opportunity before renewing a stand.",
+    "category": "Lead generation",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "cover": {
+      "src": "/images/insights/exhibition-qr-code-qualified-enquiries.webp",
+      "alt": "Exhibition table tent beside architectural finish samples"
+    },
+    "answer": [
+      "Before rebooking a stand, reconcile visits from booth materials, conversations staff recorded and enquiries sales accepted. A scan can start a conversation, but one visitor may scan several times and a serious buyer may never scan at all."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Before print",
+        "title": "Make the placement identifiable after the event",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "An interior fit-out firm is demonstrating finishes at a property expo. Put one tagged destination on the counter card and a second on the takeaway sample. Use the same source, medium and campaign convention for the event, with a different content value for each placement. For example, source property_expo, medium offline, campaign fitout_dec and content sample_card. Keep personal details out of campaign labels."
+          },
+          {
+            "type": "p",
+            "text": "Print a proof at its final size and scan it under booth-like light on two phones. Follow any redirect, check that the destination retains the intended parameters and submit a test request. Verify the campaign values in available analytics and the actual enquiry received by sales. Keep the printed URL usable for buyers who take samples back to their office."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "At the booth",
+        "title": "Give walk-up conversations an equally reliable record",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Ask staff for the few facts needed for a meaningful follow-up: company, project type, timing and the next action the buyer requested. Give the conversation a reference. A scan for a brochure and a scheduled discussion about a named project warrant different treatment. Agree how sales will recognise a qualified opportunity before reviewing the totals."
+          },
+          {
+            "type": "p",
+            "text": "GA4 campaign parameters can identify tagged traffic where measurement is available. They cannot identify every attendee or every conversation. A colleague may open a forwarded sample link days later. Attribute that visit to the material and keep physical attendance unconfirmed."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Worked example",
+        "title": "Reconcile overlap before dividing cost",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative event cost is PKR 240,000 including the stand, printing, travel and incremental staffing. Staff log 30 distinct conversations and the site receives 18 distinct enquiry submissions. Eight submissions came from people already in the staff log. Reconciliation gives 40 distinct contacts across the two routes. Sales accepts 12 project opportunities, leaving a cost of PKR 20,000 per accepted opportunity."
+          },
+          {
+            "type": "p",
+            "text": "If the firm wins three of the twelve at PKR 100,000 contribution each before exhibition costs, those jobs contribute PKR 300,000. Against the event cost, that leaves PKR 60,000 before other overhead. Record any pre-existing opportunities separately. A sale influenced at the booth and one first discovered there can both matter, but they answer different renewal questions."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "label": "Renewal",
+        "title": "Set the next decision against mature outcomes",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Report early enquiries after the event, then revisit the same group after a typical sales cycle. List unresolved deals and do not count their quoted value as earned contribution. If the sample cards generate few visits but several valuable projects, repeating that placement may be more attractive than buying a larger stand."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can the scan counter replace form and sales records?",
+        "a": "It counts activity at the code or link, depending on the provider. Repeat use, forwarded links and visitors who abandon the page prevent it from measuring unique qualified opportunities."
+      },
+      {
+        "q": "What if a buyer was already in our pipeline?",
+        "a": "Mark that account as pre-existing and record the next step the booth helped secure. Report influenced opportunities separately from new ones."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/b2b-lead-generation",
+        "anchor": "B2B lead generation",
+        "note": "Define the accounts and opportunities worth pursuing."
+      },
+      {
+        "href": "/insights/lead-generation-vs-qualified-lead-generation",
+        "anchor": "Qualified lead criteria",
+        "note": "Agree how sales will accept an enquiry."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Collect campaign data with custom URLs",
+        "publisher": "Google Analytics Help",
+        "url": "https://support.google.com/analytics/answer/10917952"
+      }
+    ],
+    "cta": {
+      "title": "Review an exhibition measurement plan",
+      "body": "Bring the booth materials, event cost breakdown and the questions sales uses to qualify a project.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
     "slug": "seo-audit-deliverables",
     "title": "What to Ask an SEO Audit Agency to Deliver",
     "metaTitle": "SEO Audit Deliverables for Business Owners",
