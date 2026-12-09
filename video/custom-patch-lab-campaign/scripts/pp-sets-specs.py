@@ -70,10 +70,13 @@ def build(name, plan, desk, cta='GET MY FREE QUOTE', lead=0.4, air=0.3, tail=3.2
         t0 = 0.0 if i == 0 else starts[i] - 0.08
         t1 = starts[i + 1] - 0.08 if i + 1 < first_desk else desk_t
         n = len(shots)
+        # when a phrase has one shot per slam / label, cut on the spoken keywords so word and picture match
+        keyed = [d for d in (tx or []) if d[0] in ('S', 'L') and len(d[1]) == n]
+        at = [t0] + [word_time(i, e[0]) - 0.05 for e in keyed[0][1][1:]] if keyed and n > 1 else [t0 + (t1 - t0) * k / n for k in range(n)]
         for k, sh in enumerate(shots):
             clip, a, b, tr = sh[:4]
             extra = dict(FRAMING[sh[4]] if len(sh) > 4 and isinstance(sh[4], (str, type(None))) else (sh[4] if len(sh) > 4 else {}))
-            cuts.append((t0 + (t1 - t0) * k / n, clip, a, b, tr, extra))
+            cuts.append((at[k], clip, a, b, tr, extra))
         for d in tx or []:
             kind = d[0]
             if kind == 'H':      # ('H', 'WORD WORD|WORD*', size)
