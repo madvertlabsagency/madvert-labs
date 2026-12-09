@@ -2492,5 +2492,294 @@ export const december2026Articles: Article[] = [
       "body": "Bring the proposed deliverables, your printer’s requirements and the first edit your team expects to make.",
       "label": "Book a Business Strategy Call"
     }
+  },
+  {
+    "slug": "product-variant-url-seo-scope",
+    "title": "Should You Pay an SEO Agency for a Page per Product Variant?",
+    "metaTitle": "Product Variant URLs: How to Scope an Ecommerce SEO Quote",
+    "description": "Price a variant template, test a shared product link and check the selected SKU before commissioning dozens of colour and size pages.",
+    "category": "SEO",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "cover": {
+      "src": "/images/insights/product-variant-url-seo-scope.webp",
+      "alt": "Three individually tagged rolls of cloth in sage, terracotta and indigo."
+    },
+    "answer": [
+      "Before approving a per-page quote, send the agency one product family and ask for a working link to one exact combination. A shopper opening the link should see the promised colour, size, price and availability, and get that SKU in the basket."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Architecture",
+        "title": "Decide what deserves its own destination",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A Karachi bedding store might offer a cotton sheet in three colours and four sizes. Those twelve sellable SKUs need twelve correct inventory records. They do not automatically need twelve separately written search pages. Ask which differences change what a buyer wants to learn. A fitted sheet with different depth requirements may deserve instructions. A second dye colour may only need a photograph and a working selector."
+          },
+          {
+            "type": "p",
+            "text": "Google documents both a single product page with selectable variants and a multi-page design. Ask the agency to name the model it proposes, show the canonical URL for each sample, and explain how links open a preselected variant. A selector that works after a click can still lose the choice when someone shares the link."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Worked example",
+        "title": "Compare the actual units in the quote",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose a proposal prices twelve descriptions at PKR 2,500 each. That is PKR 30,000 for copy. An alternative quotes PKR 18,000 for the selector and markup template, plus PKR 700 to verify each of twelve SKUs: PKR 26,400. The second quote still needs a photography allowance if colour images are missing. Compare the same final deliverables before treating the PKR 3,600 difference as a saving."
+          },
+          {
+            "type": "p",
+            "text": "Choose two awkward cases for the pilot: a sold-out king size and a queen size with a different price. Open both links in fresh browser sessions on a phone. Match the rendered offer and basket contents to the merchant’s inventory sheet. Save the expected SKU and observed outcome beside each URL."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Acceptance",
+        "title": "Price the next colour before approving the first twelve",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Ask the merchandiser to add a fourth colour on staging. Check whether its image, stock state, working link and product group appear through the normal catalogue workflow. Request a separately priced change if each new colour requires developer work. Include one structured-data validation result and a list of remaining exceptions in the handover."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does every SKU need separate SEO copy?",
+        "a": "Use distinct copy where the buying decision changes. Specify shared information once and reserve variant-level fields for genuine differences."
+      },
+      {
+        "q": "What if the shared link opens the default colour?",
+        "a": "Return the link as a failed pilot item with the expected SKU and actual selection. Repeat the test after the fix on a new session."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/seo",
+        "anchor": "SEO services",
+        "note": "Scope a catalogue pilot."
+      },
+      {
+        "href": "/insights/ecommerce-seo-agency-category-page-pilot",
+        "anchor": "Category-page pilot",
+        "note": "Evaluate the collection that sends shoppers to these products."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Product variant structured data",
+        "publisher": "Google Search Central",
+        "url": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+      }
+    ],
+    "cta": {
+      "title": "Review one product family",
+      "body": "Bring a product export, two variant links and the agency’s itemised quote.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "shared-google-ads-budget-branches",
+    "title": "Should Two Branches Share One Google Ads Budget?",
+    "metaTitle": "Shared Google Ads Budgets for Two Branches",
+    "description": "Test whether two branches can share Search spend using appointment capacity, contribution and each manager’s minimum coverage requirement.",
+    "category": "Paid advertising",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "cover": {
+      "src": "/images/insights/shared-google-ads-budget-branches.webp",
+      "alt": "Brass balance with silver tokens on one pan and blue weights on the other."
+    },
+    "answer": [
+      "Pool spend only when the owner can accept either branch receiving the next customer and both branches can fulfil that work. A shared budget lets available spend move between eligible campaigns. It cannot reserve appointments or guarantee a branch a particular share."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Business rule",
+        "title": "Ask who owns the next available appointment",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Imagine two branches sell the same inspection. The Karachi team has two slots left this week. Hyderabad has ten. If Karachi generates cheaper forms, giving both campaigns one budget can still favour a branch that has little capacity. Before changing settings, have each manager state the minimum coverage they require, appointments available and the point at which intake closes."
+          },
+          {
+            "type": "p",
+            "text": "Check that both campaigns optimise for a comparable outcome. One may count a phone tap while the other imports attended appointments. Until the definitions match, a low cost per conversion tells you little about which branch can profitably use extra spend."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Worked example",
+        "title": "Compare contribution after media at each branch",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative weekly figures: Karachi spends PKR 24,000 for eight attended inspections worth PKR 5,000 contribution each before media. That leaves PKR 16,000. Hyderabad spends PKR 18,000 for six attended inspections worth PKR 3,500 each, leaving PKR 3,000. Both average PKR 3,000 per attendance, yet their margin and remaining capacity differ."
+          },
+          {
+            "type": "p",
+            "text": "If another PKR 9,000 would bring three appointments at the historical average, Karachi can currently accommodate only two. Count the third only if a later slot is acceptable and the customer actually attends. Ask the agency to show both branches in the weekly report even if finance pays a single invoice."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Approval",
+        "title": "Write the exception into the buying brief",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For an eligible pair of Search campaigns with similar goals, agree the shared average daily budget, review date and who may move a branch back to an individual budget. Record spending and attendance per branch before the change. Revisit when capacity, contribution or booking definitions shift. Keep a separately funded campaign where a contractual minimum or launch commitment makes allocation across branches unacceptable."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does pooling spend split it equally?",
+        "a": "No. Shared budgets can reallocate unused budget across participating campaigns as opportunities arise."
+      },
+      {
+        "q": "What evidence should finance request?",
+        "a": "Use branch-level spend, attended appointments, contribution before media and remaining capacity for the same dates. Include the usual delay between a click and attendance."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/google-ads",
+        "anchor": "Google Ads management",
+        "note": "Review branch-level buying constraints."
+      },
+      {
+        "href": "/insights/google-ads-primary-conversion-goal",
+        "anchor": "Selecting a conversion goal",
+        "note": "Check what each campaign counts."
+      }
+    ],
+    "sources": [
+      {
+        "title": "About shared budgets",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/10487241"
+      }
+    ],
+    "cta": {
+      "title": "Review a proposed shared budget",
+      "body": "Bring each branch’s capacity and two comparable campaign reports.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "video-agency-caption-handover",
+    "title": "Which Caption Files Should You Buy with a Video Retainer?",
+    "metaTitle": "Video Agency Caption Handover for Urdu and English Cuts",
+    "description": "Scope captions by language, final edit and placement. Test timing, speaker changes and playback before approving a video agency invoice.",
+    "category": "Creative production",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "cover": {
+      "src": "/images/insights/video-agency-caption-handover.webp",
+      "alt": "Turquoise editing headphones beside a camera and film slate."
+    },
+    "answer": [
+      "Ask for a timed, editable caption file matched to each approved edit and language, plus a burned-in version wherever the placement requires it. Name the reviewer who can check the spoken language and the person responsible for changes after the edit locks."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Deliverables",
+        "title": "Give the editor a placement list before requesting a price",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A manufacturer commissioning an Urdu factory tour may need Urdu captions for its site, an English translation for export buyers and a vertical cut for social. Captioning the Urdu speech and translating technical terms into English are different jobs. Supply a glossary with machine names, model codes and the approved spelling of the company name."
+          },
+          {
+            "type": "p",
+            "text": "Captions carry speech and meaningful sound. If an off-camera supervisor answers the presenter, identify the speaker when the image leaves that unclear. If a warning buzzer explains why a machine stops, convey it. A transcript is useful for reviewing terminology, but it does not show whether the viewer gets the information at the right moment."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Worked example",
+        "title": "Count timed tracks against locked cuts",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose the quote covers one 90-second master and two separately edited 20-second clips, each requiring Urdu and English. That is six timed tracks. A square export using the identical timeline may reuse its track after a placement check. A vertical recut that moves the demonstration ahead of the introduction needs new timing."
+          },
+          {
+            "type": "p",
+            "text": "At illustrative rates of PKR 2,000 per timed track plus PKR 3,000 for a technical translation review, the six-track package costs PKR 15,000. Ask whether this includes the editable files, one correction pass, and rendered copies. Agree a recut fee for changes after timing approval."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Acceptance",
+        "title": "Watch once with the sound off, then check the words",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Load the delivered file in the actual website player. Verify that the correct language can be selected, timing survives the upload and Urdu displays in the right reading order. On a phone, look for wrapping that hides a product label. Play each cut with and without sound and compare numbers and units against the signed script."
+          },
+          {
+            "type": "p",
+            "text": "Return corrections as timestamps with replacement text. Keep the clean master, caption track, approved translation and burned-in export under the same edit version. A later price change in the voice-over then has a clear list of affected files."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is an auto-caption export acceptable?",
+        "a": "It can serve as a first draft. Make approval depend on a language reviewer checking the actual export, including timing, names and meaningful sounds."
+      },
+      {
+        "q": "Do two aspect ratios always require separate caption timing?",
+        "a": "They can share timing if the edit is identical. Check line breaks and safe placement separately on each rendered layout."
+      }
+    ],
+    "related": [
+      {
+        "href": "/studios",
+        "anchor": "Madvert Studios",
+        "note": "Discuss editing and localisation."
+      },
+      {
+        "href": "/insights/social-media-retainer-originals-and-versions",
+        "anchor": "Retainer originals and versions",
+        "note": "Scope delivery of masters and cutdowns."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Captions/Subtitles",
+        "publisher": "W3C Web Accessibility Initiative",
+        "url": "https://www.w3.org/WAI/media/av/captions/"
+      }
+    ],
+    "cta": {
+      "title": "Scope caption delivery before filming",
+      "body": "Bring the placements, languages and final cut list so the deliverables can be quoted individually.",
+      "label": "Book a Business Strategy Call"
+    }
   }
 ];
