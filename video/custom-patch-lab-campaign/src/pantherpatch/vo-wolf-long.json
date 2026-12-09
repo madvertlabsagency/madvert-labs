@@ -1,0 +1,534 @@
+{
+ "source": "assets/source/pantherpatch/audio/wolf-long.mp3",
+ "duration": 29.722,
+ "phrases": [
+  {
+   "text": "Lead the pack.",
+   "start": 0.0,
+   "end": 0.82,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Lead",
+     "start": 0.0,
+     "end": 0.29
+    },
+    {
+     "w": "the",
+     "start": 0.29,
+     "end": 0.36
+    },
+    {
+     "w": "pack.",
+     "start": 0.36,
+     "end": 0.82
+    }
+   ]
+  },
+  {
+   "text": "This custom wolf patch, the icy eyes, the shield...",
+   "start": 1.61,
+   "end": 4.57,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "This",
+     "start": 1.61,
+     "end": 1.85
+    },
+    {
+     "w": "custom",
+     "start": 1.85,
+     "end": 2.27
+    },
+    {
+     "w": "wolf",
+     "start": 2.27,
+     "end": 2.43
+    },
+    {
+     "w": "patch,",
+     "start": 2.43,
+     "end": 3.14
+    },
+    {
+     "w": "the",
+     "start": 3.14,
+     "end": 3.26
+    },
+    {
+     "w": "icy",
+     "start": 3.26,
+     "end": 3.59
+    },
+    {
+     "w": "eyes,",
+     "start": 3.59,
+     "end": 3.98
+    },
+    {
+     "w": "the",
+     "start": 3.98,
+     "end": 4.05
+    },
+    {
+     "w": "shield...",
+     "start": 4.05,
+     "end": 4.57
+    }
+   ]
+  },
+  {
+   "text": "The stars.",
+   "start": 4.83,
+   "end": 5.49,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "The",
+     "start": 4.83,
+     "end": 4.87
+    },
+    {
+     "w": "stars.",
+     "start": 4.87,
+     "end": 5.49
+    }
+   ]
+  },
+  {
+   "text": "Every detail sharp.",
+   "start": 5.95,
+   "end": 6.89,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Every",
+     "start": 5.95,
+     "end": 6.19
+    },
+    {
+     "w": "detail",
+     "start": 6.19,
+     "end": 6.56
+    },
+    {
+     "w": "sharp.",
+     "start": 6.56,
+     "end": 6.89
+    }
+   ]
+  },
+  {
+   "text": "Hold it in your hand and feel the detail.",
+   "start": 7.61,
+   "end": 9.67,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Hold",
+     "start": 7.61,
+     "end": 7.78
+    },
+    {
+     "w": "it",
+     "start": 7.78,
+     "end": 7.87
+    },
+    {
+     "w": "in",
+     "start": 7.87,
+     "end": 7.95
+    },
+    {
+     "w": "your",
+     "start": 7.95,
+     "end": 8.07
+    },
+    {
+     "w": "hand",
+     "start": 8.07,
+     "end": 8.52
+    },
+    {
+     "w": "and",
+     "start": 8.74,
+     "end": 8.86
+    },
+    {
+     "w": "feel",
+     "start": 8.86,
+     "end": 9.11
+    },
+    {
+     "w": "the",
+     "start": 9.11,
+     "end": 9.19
+    },
+    {
+     "w": "detail.",
+     "start": 9.19,
+     "end": 9.67
+    }
+   ]
+  },
+  {
+   "text": "On a jacket, it means business.",
+   "start": 10.23,
+   "end": 12.01,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "On",
+     "start": 10.23,
+     "end": 10.37
+    },
+    {
+     "w": "a",
+     "start": 10.37,
+     "end": 10.43
+    },
+    {
+     "w": "jacket,",
+     "start": 10.43,
+     "end": 10.99
+    },
+    {
+     "w": "it",
+     "start": 10.99,
+     "end": 11.1
+    },
+    {
+     "w": "means",
+     "start": 11.1,
+     "end": 11.43
+    },
+    {
+     "w": "business.",
+     "start": 11.43,
+     "end": 12.01
+    }
+   ]
+  },
+  {
+   "text": "on a cap.",
+   "start": 12.39,
+   "end": 13.01,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "on",
+     "start": 12.39,
+     "end": 12.5
+    },
+    {
+     "w": "a",
+     "start": 12.5,
+     "end": 12.53
+    },
+    {
+     "w": "cap.",
+     "start": 12.53,
+     "end": 13.01
+    }
+   ]
+  },
+  {
+   "text": "It shows who you run with.",
+   "start": 13.53,
+   "end": 14.64,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "It",
+     "start": 13.53,
+     "end": 13.59
+    },
+    {
+     "w": "shows",
+     "start": 13.59,
+     "end": 13.95
+    },
+    {
+     "w": "who",
+     "start": 13.95,
+     "end": 14.05
+    },
+    {
+     "w": "you",
+     "start": 14.05,
+     "end": 14.18
+    },
+    {
+     "w": "run",
+     "start": 14.18,
+     "end": 14.36
+    },
+    {
+     "w": "with.",
+     "start": 14.36,
+     "end": 14.64
+    }
+   ]
+  },
+  {
+   "text": "on a backpack.",
+   "start": 15.24,
+   "end": 15.99,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "on",
+     "start": 15.24,
+     "end": 15.34
+    },
+    {
+     "w": "a",
+     "start": 15.34,
+     "end": 15.37
+    },
+    {
+     "w": "backpack.",
+     "start": 15.37,
+     "end": 15.99
+    }
+   ]
+  },
+  {
+   "text": "It goes wherever you go.",
+   "start": 16.32,
+   "end": 17.5,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "It",
+     "start": 16.32,
+     "end": 16.43
+    },
+    {
+     "w": "goes",
+     "start": 16.43,
+     "end": 16.74
+    },
+    {
+     "w": "wherever",
+     "start": 16.74,
+     "end": 17.07
+    },
+    {
+     "w": "you",
+     "start": 17.07,
+     "end": 17.23
+    },
+    {
+     "w": "go.",
+     "start": 17.23,
+     "end": 17.5
+    }
+   ]
+  },
+  {
+   "text": "Here's how it works.",
+   "start": 18.11,
+   "end": 19.07,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Here's",
+     "start": 18.11,
+     "end": 18.33
+    },
+    {
+     "w": "how",
+     "start": 18.33,
+     "end": 18.52
+    },
+    {
+     "w": "it",
+     "start": 18.52,
+     "end": 18.59
+    },
+    {
+     "w": "works.",
+     "start": 18.59,
+     "end": 19.07
+    }
+   ]
+  },
+  {
+   "text": "Pick your patch type, choose your quantity.",
+   "start": 19.41,
+   "end": 21.35,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Pick",
+     "start": 19.41,
+     "end": 19.54
+    },
+    {
+     "w": "your",
+     "start": 19.54,
+     "end": 19.65
+    },
+    {
+     "w": "patch",
+     "start": 19.65,
+     "end": 19.96
+    },
+    {
+     "w": "type,",
+     "start": 19.96,
+     "end": 20.44
+    },
+    {
+     "w": "choose",
+     "start": 20.44,
+     "end": 20.71
+    },
+    {
+     "w": "your",
+     "start": 20.71,
+     "end": 20.81
+    },
+    {
+     "w": "quantity.",
+     "start": 20.81,
+     "end": 21.35
+    }
+   ]
+  },
+  {
+   "text": "Upload your artwork.",
+   "start": 21.63,
+   "end": 22.62,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Upload",
+     "start": 21.63,
+     "end": 21.99
+    },
+    {
+     "w": "your",
+     "start": 21.99,
+     "end": 22.17
+    },
+    {
+     "w": "artwork.",
+     "start": 22.17,
+     "end": 22.62
+    }
+   ]
+  },
+  {
+   "text": "and see your real patch before we make the rest.",
+   "start": 23.05,
+   "end": 25.61,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "and",
+     "start": 23.05,
+     "end": 23.28
+    },
+    {
+     "w": "see",
+     "start": 23.28,
+     "end": 23.5
+    },
+    {
+     "w": "your",
+     "start": 23.5,
+     "end": 23.65
+    },
+    {
+     "w": "real",
+     "start": 23.65,
+     "end": 23.97
+    },
+    {
+     "w": "patch",
+     "start": 23.97,
+     "end": 24.48
+    },
+    {
+     "w": "before",
+     "start": 24.48,
+     "end": 24.74
+    },
+    {
+     "w": "we",
+     "start": 24.74,
+     "end": 24.84
+    },
+    {
+     "w": "make",
+     "start": 24.84,
+     "end": 25.09
+    },
+    {
+     "w": "the",
+     "start": 25.09,
+     "end": 25.15
+    },
+    {
+     "w": "rest.",
+     "start": 25.15,
+     "end": 25.61
+    }
+   ]
+  },
+  {
+   "text": "Panther Patch",
+   "start": 26.52,
+   "end": 27.41,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Panther",
+     "start": 26.52,
+     "end": 26.86
+    },
+    {
+     "w": "Patch",
+     "start": 26.86,
+     "end": 27.41
+    }
+   ]
+  },
+  {
+   "text": "Get your free quote today!",
+   "start": 28.25,
+   "end": 29.45,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Get",
+     "start": 28.25,
+     "end": 28.44
+    },
+    {
+     "w": "your",
+     "start": 28.44,
+     "end": 28.55
+    },
+    {
+     "w": "free",
+     "start": 28.55,
+     "end": 28.8
+    },
+    {
+     "w": "quote",
+     "start": 28.8,
+     "end": 29.11
+    },
+    {
+     "w": "today!",
+     "start": 29.11,
+     "end": 29.45
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "source": "assets/source/pantherpatch/audio/bull-short.mp3",
+ "phrases": [
+  {
+   "start": 0.3,
+   "end": 1.01,
+   "words": [
+    {
+     "w": "Raw",
+     "start": 0.3,
+     "end": 0.53
+    },
+    {
+     "w": "Power.",
+     "start": 0.53,
+     "end": 1.01
+    }
+   ]
+  },
+  {
+   "start": 2.12,
+   "end": 4.62,
+   "words": [
+    {
+     "w": "A",
+     "start": 2.12,
+     "end": 2.19
+    },
+    {
+     "w": "custom",
+     "start": 2.19,
+     "end": 2.67
+    },
+    {
+     "w": "bull",
+     "start": 2.67,
+     "end": 2.85
+    },
+    {
+     "w": "patch,",
+     "start": 2.85,
+     "end": 3.27
+    },
+    {
+     "w": "every",
+     "start": 3.27,
+     "end": 3.6
+    },
+    {
+     "w": "detail",
+     "start": 3.6,
+     "end": 4.06
+    },
+    {
+     "w": "in",
+     "start": 4.06,
+     "end": 4.15
+    },
+    {
+     "w": "place.",
+     "start": 4.15,
+     "end": 4.62
+    }
+   ]
+  },
+  {
+   "start": 5.81,
+   "end": 7.71,
+   "words": [
+    {
+     "w": "on",
+     "start": 5.81,
+     "end": 5.9
+    },
+    {
+     "w": "your",
+     "start": 5.9,
+     "end": 5.99
+    },
+    {
+     "w": "backpack,",
+     "start": 5.99,
+     "end": 6.52
+    },
+    {
+     "w": "your",
+     "start": 6.52,
+     "end": 6.61
+    },
+    {
+     "w": "cap,",
+     "start": 6.61,
+     "end": 7.0
+    },
+    {
+     "w": "your",
+     "start": 7.0,
+     "end": 7.3
+    },
+    {
+     "w": "sleeve.",
+     "start": 7.3,
+     "end": 7.71
+    }
+   ]
+  },
+  {
+   "start": 8.9,
+   "end": 11.81,
+   "words": [
+    {
+     "w": "Upload",
+     "start": 8.9,
+     "end": 9.26
+    },
+    {
+     "w": "your",
+     "start": 9.26,
+     "end": 9.36
+    },
+    {
+     "w": "design",
+     "start": 9.36,
+     "end": 9.76
+    },
+    {
+     "w": "and",
+     "start": 9.76,
+     "end": 9.87
+    },
+    {
+     "w": "see",
+     "start": 9.87,
+     "end": 10.04
+    },
+    {
+     "w": "your",
+     "start": 10.04,
+     "end": 10.23
+    },
+    {
+     "w": "real",
+     "start": 10.23,
+     "end": 10.52
+    },
+    {
+     "w": "patch",
+     "start": 10.52,
+     "end": 10.84
+    },
+    {
+     "w": "before",
+     "start": 10.84,
+     "end": 11.07
+    },
+    {
+     "w": "we",
+     "start": 11.07,
+     "end": 11.15
+    },
+    {
+     "w": "make",
+     "start": 11.15,
+     "end": 11.36
+    },
+    {
+     "w": "the",
+     "start": 11.36,
+     "end": 11.43
+    },
+    {
+     "w": "rest.",
+     "start": 11.43,
+     "end": 11.81
+    }
+   ]
+  },
+  {
+   "start": 13.14,
+   "end": 13.8,
+   "words": [
+    {
+     "w": "Panther",
+     "start": 13.14,
+     "end": 13.41
+    },
+    {
+     "w": "Patch.",
+     "start": 13.41,
+     "end": 13.8
+    }
+   ]
+  },
+  {
+   "start": 14.97,
+   "end": 15.68,
+   "words": [
+    {
+     "w": "Get",
+     "start": 14.97,
+     "end": 15.1
+    },
+    {
+     "w": "your",
+     "start": 15.1,
+     "end": 15.19
+    },
+    {
+     "w": "free",
+     "start": 15.19,
+     "end": 15.4
+    },
+    {
+     "w": "quote.",
+     "start": 15.4,
+     "end": 15.68
+    }
+   ]
+  }
+ ]
+}

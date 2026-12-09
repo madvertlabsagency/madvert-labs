@@ -1,0 +1,242 @@
+{
+ "source": "assets/source/pantherpatch/audio/wolf-short.mp3",
+ "duration": 13.328,
+ "phrases": [
+  {
+   "text": "Lead the pack.",
+   "start": 0.0,
+   "end": 0.74,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Lead",
+     "start": 0.0,
+     "end": 0.25
+    },
+    {
+     "w": "the",
+     "start": 0.25,
+     "end": 0.31
+    },
+    {
+     "w": "pack.",
+     "start": 0.31,
+     "end": 0.74
+    }
+   ]
+  },
+  {
+   "text": "A custom wolf patch, every detail sharp.",
+   "start": 1.07,
+   "end": 3.32,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "A",
+     "start": 1.07,
+     "end": 1.12
+    },
+    {
+     "w": "custom",
+     "start": 1.12,
+     "end": 1.59
+    },
+    {
+     "w": "wolf",
+     "start": 1.59,
+     "end": 1.75
+    },
+    {
+     "w": "patch,",
+     "start": 1.75,
+     "end": 2.32
+    },
+    {
+     "w": "every",
+     "start": 2.32,
+     "end": 2.51
+    },
+    {
+     "w": "detail",
+     "start": 2.51,
+     "end": 2.94
+    },
+    {
+     "w": "sharp.",
+     "start": 2.94,
+     "end": 3.32
+    }
+   ]
+  },
+  {
+   "text": "on your",
+   "start": 3.75,
+   "end": 4.09,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "on",
+     "start": 3.75,
+     "end": 3.82
+    },
+    {
+     "w": "your",
+     "start": 3.82,
+     "end": 4.09
+    }
+   ]
+  },
+  {
+   "text": "jacket, your cap, your backpack.",
+   "start": 4.59,
+   "end": 6.64,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "jacket,",
+     "start": 4.59,
+     "end": 5.13
+    },
+    {
+     "w": "your",
+     "start": 5.13,
+     "end": 5.29
+    },
+    {
+     "w": "cap,",
+     "start": 5.29,
+     "end": 5.79
+    },
+    {
+     "w": "your",
+     "start": 5.79,
+     "end": 5.95
+    },
+    {
+     "w": "backpack.",
+     "start": 5.95,
+     "end": 6.64
+    }
+   ]
+  },
+  {
+   "text": "Upload your design and see your real patch before we make the rest.",
+   "start": 7.28,
+   "end": 10.51,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Upload",
+     "start": 7.28,
+     "end": 7.61
+    },
+    {
+     "w": "your",
+     "start": 7.61,
+     "end": 7.71
+    },
+    {
+     "w": "design",
+     "start": 7.71,
+     "end": 8.25
+    },
+    {
+     "w": "and",
+     "start": 8.25,
+     "end": 8.41
+    },
+    {
+     "w": "see",
+     "start": 8.41,
+     "end": 8.67
+    },
+    {
+     "w": "your",
+     "start": 8.67,
+     "end": 8.83
+    },
+    {
+     "w": "real",
+     "start": 8.83,
+     "end": 9.11
+    },
+    {
+     "w": "patch",
+     "start": 9.11,
+     "end": 9.47
+    },
+    {
+     "w": "before",
+     "start": 9.47,
+     "end": 9.72
+    },
+    {
+     "w": "we",
+     "start": 9.72,
+     "end": 9.83
+    },
+    {
+     "w": "make",
+     "start": 9.83,
+     "end": 10.05
+    },
+    {
+     "w": "the",
+     "start": 10.05,
+     "end": 10.11
+    },
+    {
+     "w": "rest.",
+     "start": 10.11,
+     "end": 10.51
+    }
+   ]
+  },
+  {
+   "text": "Panther Patch.",
+   "start": 11.05,
+   "end": 11.74,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Panther",
+     "start": 11.05,
+     "end": 11.33
+    },
+    {
+     "w": "Patch.",
+     "start": 11.33,
+     "end": 11.74
+    }
+   ]
+  },
+  {
+   "text": "Get your free quote.",
+   "start": 12.04,
+   "end": 13.02,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Get",
+     "start": 12.04,
+     "end": 12.14
+    },
+    {
+     "w": "your",
+     "start": 12.14,
+     "end": 12.23
+    },
+    {
+     "w": "free",
+     "start": 12.23,
+     "end": 12.59
+    },
+    {
+     "w": "quote.",
+     "start": 12.59,
+     "end": 13.02
+    }
+   ]
+  }
+ ]
+}

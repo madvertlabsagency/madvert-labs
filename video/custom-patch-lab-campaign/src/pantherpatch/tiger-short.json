@@ -1,0 +1,297 @@
+{
+ "fps": 30,
+ "durationInFrames": 587,
+ "style": "aggressive",
+ "vo": "tiger-short",
+ "voPath": "assets/source/pantherpatch/audio/tiger-short.mp3",
+ "voBlocks": [
+  [
+   0.0,
+   1.415,
+   0.3
+  ],
+  [
+   1.415,
+   5.12,
+   2.115
+  ],
+  [
+   5.12,
+   7.625,
+   6.22
+  ],
+  [
+   7.625,
+   11.41,
+   9.125
+  ],
+  [
+   11.41,
+   12.865,
+   13.31
+  ],
+  [
+   12.865,
+   14.257,
+   15.165
+  ]
+ ],
+ "voFile": "pp-tiger-short",
+ "deskCrop": "600:780:660:0",
+ "shots": [
+  {
+   "id": "s01",
+   "source": "t-hand.mp4",
+   "from": 0,
+   "frames": 70,
+   "srcIn": 1.6,
+   "srcOut": 2.8,
+   "trans": "cut",
+   "interp": false
+  },
+  {
+   "id": "s02",
+   "source": "t-hand.mp4",
+   "from": 70,
+   "frames": 42,
+   "srcIn": 2.8,
+   "srcOut": 4.2,
+   "trans": "impact",
+   "interp": false
+  },
+  {
+   "id": "s03",
+   "source": "t-handbf.mp4",
+   "from": 112,
+   "frames": 43,
+   "srcIn": 5.6,
+   "srcOut": 7.2,
+   "trans": "punch",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s04",
+   "source": "t-jacket.mp4",
+   "from": 155,
+   "frames": 42,
+   "srcIn": 5.0,
+   "srcOut": 6.5,
+   "trans": "zoom",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s05",
+   "source": "t-bag.mp4",
+   "from": 197,
+   "frames": 27,
+   "srcIn": 1.0,
+   "srcOut": 2.4,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s06",
+   "source": "t-cap.mp4",
+   "from": 224,
+   "frames": 27,
+   "srcIn": 0.6,
+   "srcOut": 2.0,
+   "trans": "punch",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s07",
+   "source": "t-jacket.mp4",
+   "from": 251,
+   "frames": 26,
+   "srcIn": 2.0,
+   "srcOut": 3.6,
+   "trans": "punch",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  }
+ ],
+ "desk": [
+  {
+   "id": "d1",
+   "source": "walk.mp4",
+   "from": 277,
+   "frames": 35,
+   "srcIn": 22.0,
+   "srcOut": 25.0,
+   "step": 1,
+   "title": "UPLOAD YOUR DESIGN",
+   "taps": [],
+   "kind": "w3"
+  },
+  {
+   "id": "d2",
+   "source": "walk.mp4",
+   "from": 312,
+   "frames": 94,
+   "srcIn": 4.0,
+   "srcOut": 5.9,
+   "step": 2,
+   "title": "SEE YOUR REAL PATCH FIRST",
+   "taps": [],
+   "kind": "w1"
+  }
+ ],
+ "text": [
+  {
+   "type": "slam",
+   "from": 0,
+   "to": 69,
+   "text": "THE TIGER.",
+   "size": 200,
+   "top": 250,
+   "sub": "UNLEASH"
+  },
+  {
+   "type": "label",
+   "from": 70,
+   "to": 111,
+   "text": "CUSTOM TIGER PATCH"
+  },
+  {
+   "type": "label",
+   "from": 112,
+   "to": 196,
+   "text": "MADE TO STAND OUT"
+  },
+  {
+   "type": "slam",
+   "from": 207,
+   "to": 226,
+   "text": "BACKPACK.",
+   "size": 170,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 227,
+   "to": 241,
+   "text": "CAP.",
+   "size": 240,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 242,
+   "to": 276,
+   "text": "SLEEVE.",
+   "size": 210,
+   "top": 250,
+   "sub": null
+  }
+ ],
+ "card": {
+  "from": 406,
+  "size": 84,
+  "cta": "GET MY FREE QUOTE",
+  "lines": [
+   [
+    [
+     "SEE",
+     18
+    ],
+    [
+     "YOUR",
+     21
+    ],
+    [
+     "REAL",
+     24
+    ],
+    [
+     "PATCH",
+     27,
+     true
+    ]
+   ],
+   [
+    [
+     "BEFORE",
+     33
+    ],
+    [
+     "WE",
+     36
+    ],
+    [
+     "MAKE",
+     39
+    ]
+   ],
+   [
+    [
+     "THE",
+     42
+    ],
+    [
+     "REST.",
+     45
+    ]
+   ]
+  ],
+  "ctaAt": 57,
+  "urlAt": 71
+ },
+ "capsOff": [
+  [
+   406,
+   587
+  ]
+ ],
+ "flashes": [],
+ "shakes": [],
+ "music": [
+  [
+   0.0,
+   2.33,
+   "hook"
+  ],
+  [
+   2.33,
+   2.41,
+   "drop"
+  ],
+  [
+   2.41,
+   9.24,
+   "drop2"
+  ],
+  [
+   9.24,
+   13.54,
+   "groove"
+  ],
+  [
+   13.54,
+   19.57,
+   "outro"
+  ]
+ ],
+ "drops": [
+  2.33,
+  9.24,
+  13.54
+ ],
+ "foley": {
+  "s01": "handle",
+  "s03": "handle",
+  "s05": "fabric",
+  "s07": "fabric"
+ }
+}

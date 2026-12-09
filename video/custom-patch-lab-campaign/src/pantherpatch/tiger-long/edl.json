@@ -1,0 +1,171 @@
+{
+ "fps": 30,
+ "shots": [
+  {
+   "id": "s01",
+   "source": "t-hand.mp4",
+   "from": 0,
+   "frames": 71,
+   "srcIn": 1.6,
+   "srcOut": 2.8,
+   "trans": "cut",
+   "interp": false
+  },
+  {
+   "id": "s02",
+   "source": "t-hand.mp4",
+   "from": 71,
+   "frames": 40,
+   "srcIn": 2.8,
+   "srcOut": 4.0,
+   "trans": "impact",
+   "interp": false
+  },
+  {
+   "id": "s03",
+   "source": "t-handbf.mp4",
+   "from": 111,
+   "frames": 40,
+   "srcIn": 5.6,
+   "srcOut": 6.6,
+   "trans": "punch",
+   "interp": false,
+   "scale": 1.3,
+   "origin": {
+    "x": 540,
+    "y": 900
+   }
+  },
+  {
+   "id": "s04",
+   "source": "t-handbf.mp4",
+   "from": 151,
+   "frames": 39,
+   "srcIn": 6.6,
+   "srcOut": 7.6,
+   "trans": "punch",
+   "interp": false,
+   "scale": 1.3,
+   "origin": {
+    "x": 540,
+    "y": 1100
+   }
+  },
+  {
+   "id": "s05",
+   "source": "t-hand.mp4",
+   "from": 190,
+   "frames": 40,
+   "srcIn": 4.0,
+   "srcOut": 5.4,
+   "trans": "zoom",
+   "interp": false
+  },
+  {
+   "id": "s06",
+   "source": "t-jacket.mp4",
+   "from": 230,
+   "frames": 82,
+   "srcIn": 4.0,
+   "srcOut": 7.0,
+   "trans": "zoom",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s07",
+   "source": "t-hand.mp4",
+   "from": 312,
+   "frames": 51,
+   "srcIn": 1.6,
+   "srcOut": 3.6,
+   "trans": "impact",
+   "interp": false
+  },
+  {
+   "id": "s08",
+   "source": "t-handbf.mp4",
+   "from": 363,
+   "frames": 51,
+   "srcIn": 5.6,
+   "srcOut": 7.6,
+   "trans": "zoom",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s09",
+   "source": "t-bag.mp4",
+   "from": 414,
+   "frames": 42,
+   "srcIn": 1.0,
+   "srcOut": 3.4,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s10",
+   "source": "t-bag.mp4",
+   "from": 456,
+   "frames": 42,
+   "srcIn": 3.4,
+   "srcOut": 6.0,
+   "trans": "zoom",
+   "interp": true,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s11",
+   "source": "t-cap.mp4",
+   "from": 498,
+   "frames": 49,
+   "srcIn": 0.6,
+   "srcOut": 3.0,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s12",
+   "source": "t-cap.mp4",
+   "from": 547,
+   "frames": 48,
+   "srcIn": 3.0,
+   "srcOut": 6.0,
+   "trans": "zoom",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s13",
+   "source": "t-jacket.mp4",
+   "from": 595,
+   "frames": 49,
+   "srcIn": 1.0,
+   "srcOut": 3.5,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s14",
+   "source": "t-jacket.mp4",
+   "from": 644,
+   "frames": 49,
+   "srcIn": 3.5,
+   "srcOut": 6.5,
+   "trans": "zoom",
+   "interp": true,
+   "y": 90,
+   "scale": 1.1
+  }
+ ]
+}

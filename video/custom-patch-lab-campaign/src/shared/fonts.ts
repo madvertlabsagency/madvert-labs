@@ -9,6 +9,7 @@ const faces = [
   new FontFace('Manrope', `url(${staticFile('fonts/Manrope.ttf')}) format('truetype')`, {weight: '200 800'}),
   new FontFace('Cinzel', `url(${staticFile('fonts/Cinzel.ttf')}) format('truetype')`, {weight: '400 900'}),
   new FontFace('Montserrat', `url(${staticFile('fonts/Montserrat.ttf')}) format('truetype')`, {weight: '100 900'}),
+  new FontFace('Outfit', `url(${staticFile('fonts/Outfit.woff2')}) format('woff2')`, {weight: '100 900'}), // Panther Patch (from their site)
 ];
 Promise.all(faces.map((f) => f.load()))
   .then((loaded) => {

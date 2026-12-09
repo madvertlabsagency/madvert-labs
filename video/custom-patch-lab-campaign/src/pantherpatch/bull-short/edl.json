@@ -1,0 +1,77 @@
+{
+ "fps": 30,
+ "shots": [
+  {
+   "id": "s01",
+   "source": "b-hand.mp4",
+   "from": 0,
+   "frames": 61,
+   "srcIn": 0.3,
+   "srcOut": 1.4,
+   "trans": "cut",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s02",
+   "source": "b-hand.mp4",
+   "from": 61,
+   "frames": 56,
+   "srcIn": 1.6,
+   "srcOut": 3.2,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s03",
+   "source": "b-cap.mp4",
+   "from": 117,
+   "frames": 55,
+   "srcIn": 5.2,
+   "srcOut": 6.8,
+   "trans": "punch",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s04",
+   "source": "b-bag.mp4",
+   "from": 172,
+   "frames": 30,
+   "srcIn": 1.0,
+   "srcOut": 2.4,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s05",
+   "source": "b-cap.mp4",
+   "from": 202,
+   "frames": 31,
+   "srcIn": 6.6,
+   "srcOut": 7.9,
+   "trans": "punch",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s06",
+   "source": "b-jacket.mp4",
+   "from": 233,
+   "frames": 30,
+   "srcIn": 3.0,
+   "srcOut": 4.6,
+   "trans": "punch",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  }
+ ]
+}

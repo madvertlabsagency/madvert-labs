@@ -1,0 +1,288 @@
+{
+ "fps": 30,
+ "durationInFrames": 578,
+ "style": "aggressive",
+ "vo": "bull-short",
+ "voPath": "assets/source/pantherpatch/audio/bull-short.mp3",
+ "voBlocks": [
+  [
+   0.0,
+   0.865,
+   0.3
+  ],
+  [
+   0.865,
+   3.715,
+   1.965
+  ],
+  [
+   3.715,
+   6.005,
+   5.615
+  ],
+  [
+   6.005,
+   9.375,
+   8.705
+  ],
+  [
+   9.375,
+   10.485,
+   12.875
+  ],
+  [
+   10.485,
+   11.703,
+   14.785
+  ]
+ ],
+ "voFile": "pp-bull-short",
+ "deskCrop": "600:780:660:0",
+ "shots": [
+  {
+   "id": "s01",
+   "source": "b-hand.mp4",
+   "from": 0,
+   "frames": 61,
+   "srcIn": 0.3,
+   "srcOut": 1.4,
+   "trans": "cut",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s02",
+   "source": "b-hand.mp4",
+   "from": 61,
+   "frames": 56,
+   "srcIn": 1.6,
+   "srcOut": 3.2,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s03",
+   "source": "b-cap.mp4",
+   "from": 117,
+   "frames": 55,
+   "srcIn": 5.2,
+   "srcOut": 6.8,
+   "trans": "punch",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s04",
+   "source": "b-bag.mp4",
+   "from": 172,
+   "frames": 30,
+   "srcIn": 1.0,
+   "srcOut": 2.4,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s05",
+   "source": "b-cap.mp4",
+   "from": 202,
+   "frames": 31,
+   "srcIn": 6.6,
+   "srcOut": 7.9,
+   "trans": "punch",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s06",
+   "source": "b-jacket.mp4",
+   "from": 233,
+   "frames": 30,
+   "srcIn": 3.0,
+   "srcOut": 4.6,
+   "trans": "punch",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  }
+ ],
+ "desk": [
+  {
+   "id": "d1",
+   "source": "walk.mp4",
+   "from": 263,
+   "frames": 32,
+   "srcIn": 22.0,
+   "srcOut": 25.0,
+   "step": 1,
+   "title": "UPLOAD YOUR DESIGN",
+   "taps": [],
+   "kind": "w3"
+  },
+  {
+   "id": "d2",
+   "source": "walk.mp4",
+   "from": 295,
+   "frames": 95,
+   "srcIn": 4.0,
+   "srcOut": 5.9,
+   "step": 2,
+   "title": "SEE YOUR REAL PATCH FIRST",
+   "taps": [],
+   "kind": "w1"
+  }
+ ],
+ "text": [
+  {
+   "type": "slam",
+   "from": 0,
+   "to": 60,
+   "text": "RAW POWER.",
+   "size": 170,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "label",
+   "from": 61,
+   "to": 96,
+   "text": "CUSTOM BULL PATCH"
+  },
+  {
+   "type": "label",
+   "from": 97,
+   "to": 171,
+   "text": "EVERY DETAIL IN PLACE"
+  },
+  {
+   "type": "slam",
+   "from": 179,
+   "to": 197,
+   "text": "BACKPACK.",
+   "size": 170,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 197,
+   "to": 217,
+   "text": "CAP.",
+   "size": 240,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 218,
+   "to": 262,
+   "text": "SLEEVE.",
+   "size": 210,
+   "top": 250,
+   "sub": null
+  }
+ ],
+ "card": {
+  "from": 390,
+  "size": 84,
+  "cta": "GET MY FREE QUOTE",
+  "lines": [
+   [
+    [
+     "SEE",
+     18
+    ],
+    [
+     "YOUR",
+     21
+    ],
+    [
+     "REAL",
+     24
+    ],
+    [
+     "PATCH",
+     27,
+     true
+    ]
+   ],
+   [
+    [
+     "BEFORE",
+     33
+    ],
+    [
+     "WE",
+     36
+    ],
+    [
+     "MAKE",
+     39
+    ]
+   ],
+   [
+    [
+     "THE",
+     42
+    ],
+    [
+     "REST.",
+     45
+    ]
+   ]
+  ],
+  "ctaAt": 59,
+  "urlAt": 72
+ },
+ "capsOff": [
+  [
+   390,
+   578
+  ]
+ ],
+ "flashes": [],
+ "shakes": [],
+ "music": [
+  [
+   0.0,
+   2.04,
+   "hook"
+  ],
+  [
+   2.04,
+   2.12,
+   "drop"
+  ],
+  [
+   2.12,
+   8.78,
+   "drop2"
+  ],
+  [
+   8.78,
+   12.99,
+   "groove"
+  ],
+  [
+   12.99,
+   19.28,
+   "outro"
+  ]
+ ],
+ "drops": [
+  2.04,
+  8.78,
+  12.99
+ ],
+ "foley": {
+  "s01": "handle",
+  "s03": "cap",
+  "s05": "cap"
+ }
+}

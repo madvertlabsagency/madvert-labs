@@ -1,0 +1,155 @@
+{
+ "fps": 30,
+ "shots": [
+  {
+   "id": "s01",
+   "source": "w-jacket.mp4",
+   "from": 0,
+   "frames": 71,
+   "srcIn": 1.4,
+   "srcOut": 3.0,
+   "trans": "cut",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s02",
+   "source": "w-hand.mp4",
+   "from": 71,
+   "frames": 37,
+   "srcIn": 0.3,
+   "srcOut": 1.8,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s03",
+   "source": "w-hand.mp4",
+   "from": 108,
+   "frames": 37,
+   "srcIn": 1.8,
+   "srcOut": 3.2,
+   "trans": "punch",
+   "interp": false,
+   "scale": 1.35,
+   "origin": {
+    "x": 540,
+    "y": 860
+   }
+  },
+  {
+   "id": "s04",
+   "source": "w-hand.mp4",
+   "from": 145,
+   "frames": 37,
+   "srcIn": 3.2,
+   "srcOut": 4.6,
+   "trans": "zoom",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s05",
+   "source": "w-hand.mp4",
+   "from": 182,
+   "frames": 47,
+   "srcIn": 4.6,
+   "srcOut": 5.6,
+   "trans": "punch",
+   "interp": false,
+   "scale": 1.35,
+   "origin": {
+    "x": 540,
+    "y": 1450
+   }
+  },
+  {
+   "id": "s06",
+   "source": "w-hand.mp4",
+   "from": 229,
+   "frames": 63,
+   "srcIn": 5.6,
+   "srcOut": 7.6,
+   "trans": "zoom",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s07",
+   "source": "w-hand.mp4",
+   "from": 292,
+   "frames": 92,
+   "srcIn": 1.0,
+   "srcOut": 3.0,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s08",
+   "source": "w-jacket.mp4",
+   "from": 384,
+   "frames": 78,
+   "srcIn": 3.0,
+   "srcOut": 6.0,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s09",
+   "source": "w-cap.mp4",
+   "from": 462,
+   "frames": 48,
+   "srcIn": 0.3,
+   "srcOut": 1.8,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s10",
+   "source": "w-cap.mp4",
+   "from": 510,
+   "frames": 65,
+   "srcIn": 2.0,
+   "srcOut": 5.0,
+   "trans": "zoom",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s11",
+   "source": "w-bag.mp4",
+   "from": 575,
+   "frames": 46,
+   "srcIn": 1.0,
+   "srcOut": 3.0,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s12",
+   "source": "w-bag.mp4",
+   "from": 621,
+   "frames": 66,
+   "srcIn": 3.0,
+   "srcOut": 7.0,
+   "trans": "zoom",
+   "interp": true,
+   "y": 60,
+   "scale": 1.07
+  }
+ ]
+}

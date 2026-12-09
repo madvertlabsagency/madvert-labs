@@ -1,0 +1,577 @@
+{
+ "fps": 30,
+ "durationInFrames": 1194,
+ "style": "premium",
+ "vo": "wolf-long",
+ "voPath": "assets/source/pantherpatch/audio/wolf-long.mp3",
+ "voBlocks": [
+  [
+   0.0,
+   1.215,
+   0.4
+  ],
+  [
+   1.215,
+   4.7,
+   2.065
+  ],
+  [
+   4.7,
+   5.72,
+   6.0
+  ],
+  [
+   5.72,
+   7.25,
+   7.47
+  ],
+  [
+   7.25,
+   9.95,
+   9.45
+  ],
+  [
+   9.95,
+   12.2,
+   12.6
+  ],
+  [
+   12.2,
+   13.27,
+   15.3
+  ],
+  [
+   13.27,
+   14.94,
+   16.82
+  ],
+  [
+   14.94,
+   16.155,
+   18.94
+  ],
+  [
+   16.155,
+   17.805,
+   20.605
+  ],
+  [
+   17.805,
+   19.24,
+   22.705
+  ],
+  [
+   19.24,
+   21.49,
+   24.59
+  ],
+  [
+   21.49,
+   22.835,
+   27.29
+  ],
+  [
+   22.835,
+   26.065,
+   29.085
+  ],
+  [
+   26.065,
+   27.83,
+   32.765
+  ],
+  [
+   27.83,
+   29.722,
+   34.98
+  ]
+ ],
+ "voFile": "pp-wolf-long",
+ "deskCrop": "600:780:660:0",
+ "shots": [
+  {
+   "id": "s01",
+   "source": "w-jacket.mp4",
+   "from": 0,
+   "frames": 71,
+   "srcIn": 1.4,
+   "srcOut": 3.0,
+   "trans": "cut",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s02",
+   "source": "w-hand.mp4",
+   "from": 71,
+   "frames": 37,
+   "srcIn": 0.3,
+   "srcOut": 1.8,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s03",
+   "source": "w-hand.mp4",
+   "from": 108,
+   "frames": 37,
+   "srcIn": 1.8,
+   "srcOut": 3.2,
+   "trans": "punch",
+   "interp": false,
+   "scale": 1.35,
+   "origin": {
+    "x": 540,
+    "y": 860
+   }
+  },
+  {
+   "id": "s04",
+   "source": "w-hand.mp4",
+   "from": 145,
+   "frames": 37,
+   "srcIn": 3.2,
+   "srcOut": 4.6,
+   "trans": "zoom",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s05",
+   "source": "w-hand.mp4",
+   "from": 182,
+   "frames": 47,
+   "srcIn": 4.6,
+   "srcOut": 5.6,
+   "trans": "punch",
+   "interp": false,
+   "scale": 1.35,
+   "origin": {
+    "x": 540,
+    "y": 1450
+   }
+  },
+  {
+   "id": "s06",
+   "source": "w-hand.mp4",
+   "from": 229,
+   "frames": 63,
+   "srcIn": 5.6,
+   "srcOut": 7.6,
+   "trans": "zoom",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s07",
+   "source": "w-hand.mp4",
+   "from": 292,
+   "frames": 92,
+   "srcIn": 1.0,
+   "srcOut": 3.0,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s08",
+   "source": "w-jacket.mp4",
+   "from": 384,
+   "frames": 78,
+   "srcIn": 3.0,
+   "srcOut": 6.0,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s09",
+   "source": "w-cap.mp4",
+   "from": 462,
+   "frames": 48,
+   "srcIn": 0.3,
+   "srcOut": 1.8,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s10",
+   "source": "w-cap.mp4",
+   "from": 510,
+   "frames": 65,
+   "srcIn": 2.0,
+   "srcOut": 5.0,
+   "trans": "zoom",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s11",
+   "source": "w-bag.mp4",
+   "from": 575,
+   "frames": 46,
+   "srcIn": 1.0,
+   "srcOut": 3.0,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s12",
+   "source": "w-bag.mp4",
+   "from": 621,
+   "frames": 66,
+   "srcIn": 3.0,
+   "srcOut": 7.0,
+   "trans": "zoom",
+   "interp": true,
+   "y": 60,
+   "scale": 1.07
+  }
+ ],
+ "desk": [
+  {
+   "id": "d1",
+   "source": "walk.mp4",
+   "from": 687,
+   "frames": 85,
+   "srcIn": 4.0,
+   "srcOut": 5.9,
+   "step": 1,
+   "title": "PICK YOUR PATCH TYPE",
+   "taps": [],
+   "kind": "w1"
+  },
+  {
+   "id": "d2",
+   "source": "walk.mp4",
+   "from": 772,
+   "frames": 49,
+   "srcIn": 12.0,
+   "srcOut": 14.9,
+   "step": 2,
+   "title": "CHOOSE YOUR QUANTITY",
+   "taps": [],
+   "kind": "w2"
+  },
+  {
+   "id": "d3",
+   "source": "walk.mp4",
+   "from": 821,
+   "frames": 63,
+   "srcIn": 22.0,
+   "srcOut": 25.0,
+   "step": 3,
+   "title": "UPLOAD YOUR ARTWORK",
+   "taps": [],
+   "kind": "w3"
+  },
+  {
+   "id": "d4",
+   "source": "walk.mp4",
+   "from": 884,
+   "frames": 108,
+   "srcIn": 34.0,
+   "srcOut": 36.5,
+   "step": 4,
+   "title": "SEE YOUR REAL PATCH FIRST",
+   "taps": [],
+   "kind": "w4"
+  }
+ ],
+ "text": [
+  {
+   "type": "head",
+   "from": 0,
+   "to": 70,
+   "top": 260,
+   "size": 130,
+   "lines": [
+    [
+     {
+      "t": "LEAD",
+      "at": 12,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "THE",
+      "at": 21,
+      "hi": false
+     },
+     {
+      "t": "PACK.",
+      "at": 23,
+      "hi": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "label",
+   "from": 71,
+   "to": 121,
+   "text": "CUSTOM WOLF PATCH"
+  },
+  {
+   "type": "label",
+   "from": 122,
+   "to": 145,
+   "text": "THE ICY EYES"
+  },
+  {
+   "type": "label",
+   "from": 146,
+   "to": 180,
+   "text": "THE SHIELD"
+  },
+  {
+   "type": "label",
+   "from": 182,
+   "to": 227,
+   "text": "THE STARS"
+  },
+  {
+   "type": "slam",
+   "from": 248,
+   "to": 291,
+   "text": "SHARP.",
+   "size": 220,
+   "top": 250,
+   "sub": "EVERY DETAIL"
+  },
+  {
+   "type": "head",
+   "from": 292,
+   "to": 383,
+   "top": 260,
+   "size": 120,
+   "lines": [
+    [
+     {
+      "t": "HOLD",
+      "at": 294,
+      "hi": false
+     },
+     {
+      "t": "IT.",
+      "at": 299,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "FEEL",
+      "at": 332,
+      "hi": false
+     },
+     {
+      "t": "IT.",
+      "at": 294,
+      "hi": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "slam",
+   "from": 392,
+   "to": 461,
+   "text": "JACKET.",
+   "size": 200,
+   "top": 250,
+   "sub": "ON A"
+  },
+  {
+   "type": "slam",
+   "from": 468,
+   "to": 509,
+   "text": "CAP.",
+   "size": 240,
+   "top": 250,
+   "sub": "ON A"
+  },
+  {
+   "type": "head",
+   "from": 510,
+   "to": 574,
+   "top": 260,
+   "size": 116,
+   "lines": [
+    [
+     {
+      "t": "WHO",
+      "at": 525,
+      "hi": false
+     },
+     {
+      "t": "YOU",
+      "at": 528,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "RUN",
+      "at": 532,
+      "hi": false
+     },
+     {
+      "t": "WITH.",
+      "at": 537,
+      "hi": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "slam",
+   "from": 580,
+   "to": 620,
+   "text": "BACKPACK.",
+   "size": 170,
+   "top": 250,
+   "sub": "ON A"
+  },
+  {
+   "type": "head",
+   "from": 621,
+   "to": 685,
+   "top": 260,
+   "size": 116,
+   "lines": [
+    [
+     {
+      "t": "WHEREVER",
+      "at": 636,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "YOU",
+      "at": 646,
+      "hi": false
+     },
+     {
+      "t": "GO.",
+      "at": 650,
+      "hi": true
+     }
+    ]
+   ]
+  }
+ ],
+ "card": {
+  "from": 992,
+  "size": 84,
+  "cta": "GET MY FREE QUOTE",
+  "lines": [
+   [
+    [
+     "SEE",
+     18
+    ],
+    [
+     "YOUR",
+     21
+    ],
+    [
+     "REAL",
+     24
+    ],
+    [
+     "PATCH",
+     27,
+     true
+    ]
+   ],
+   [
+    [
+     "BEFORE",
+     33
+    ],
+    [
+     "WE",
+     36
+    ],
+    [
+     "MAKE",
+     39
+    ]
+   ],
+   [
+    [
+     "THE",
+     42
+    ],
+    [
+     "REST.",
+     45
+    ]
+   ]
+  ],
+  "ctaAt": 70,
+  "urlAt": 86
+ },
+ "capsOff": [
+  [
+   992,
+   1194
+  ]
+ ],
+ "flashes": [],
+ "shakes": [],
+ "music": [
+  [
+   0.0,
+   2.38,
+   "intro"
+  ],
+  [
+   2.38,
+   12.88,
+   "groove"
+  ],
+  [
+   12.88,
+   22.89,
+   "drop"
+  ],
+  [
+   22.89,
+   33.07,
+   "drop2"
+  ],
+  [
+   33.07,
+   39.8,
+   "outro"
+  ]
+ ],
+ "drops": [
+  2.38,
+  22.89,
+  33.07
+ ],
+ "foley": {
+  "s01": "fabric",
+  "s03": "handle",
+  "s05": "handle",
+  "s07": "handle",
+  "s09": "cap",
+  "s11": "fabric"
+ }
+}
