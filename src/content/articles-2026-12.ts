@@ -2154,6 +2154,308 @@ export const december2026Articles: Article[] = [
     }
   },
   {
+    "slug": "guest-checkout-redesign-pilot",
+    "title": "Should You Pay for a Guest Checkout Redesign?",
+    "metaTitle": "Guest Checkout Redesign: A Buyer’s Pilot and Break-Even Test",
+    "description": "Compare a guest checkout pilot with a full redesign using completed orders, contribution and support workload. Set a threshold before approving the quote.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Ecommerce",
+    "author": "organization",
+    "datePublished": "2026-12-10",
+    "dateModified": "2026-12-10",
+    "cover": {
+      "src": "/images/insights/guest-checkout-redesign-pilot.webp",
+      "alt": "A paper shopping bag, receipt and smartphone on a shop counter."
+    },
+    "answer": [
+      "Ask the agency to show a first-time shopper completing a purchase on your current mobile checkout. If account creation interrupts an ordinary retail purchase, price a limited guest-checkout test before funding a rebuild. Keep the payment methods, delivery terms and product offer comparable."
+    ],
+    "sections": [
+      {
+        "id": "journey",
+        "label": "Diagnosis",
+        "title": "Find the first point where a new shopper needs help",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Open a private browser on a phone, add an in-stock item and use an email address that has never bought from the store. Ask a colleague to finish unaided. Record where they look for a password, what they think the sign-in button does and whether they can find delivery costs. Repeat with a returning buyer. A saved login can hide the very problem a first-time visitor faces."
+          },
+          {
+            "type": "p",
+            "text": "Baymard’s checkout research describes offering account creation after order confirmation. Ask the agency to demonstrate that route using your store’s actual configuration. Confirm that a guest still receives an order number, delivery updates and a working route to support. Wholesale buyers who require negotiated prices or credit approval need a separate test."
+          }
+        ]
+      },
+      {
+        "id": "economics",
+        "label": "Worked example",
+        "title": "Calculate how many additional orders would pay for the change",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose the pilot and implementation cost PKR 60,000. A delivered order contributes PKR 1,200 after product, payment and fulfilment costs. The change must generate 50 additional delivered orders to recover the fee. At 2,000 eligible first-time checkout starts per month, a one-month payback would require a 2.5 percentage-point lift in delivered orders per start."
+          },
+          {
+            "type": "p",
+            "text": "If the current rate is 20%, the one-month target is 22.5%. That calculation sets a commercial threshold. It does not predict the result or tell you how much traffic is enough for a reliable test. Ask for the test design, traffic requirement and decision date before spending the fee."
+          }
+        ]
+      },
+      {
+        "id": "acceptance",
+        "label": "Sign-off",
+        "title": "Give customer support a vote on the release",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Split eligible traffic consistently if your platform supports it. Count each shopper once under the agreed assignment, allow the return and delivery window to mature and show the denominators. Track duplicate orders, failed payments and support contacts about order status alongside the primary measure."
+          },
+          {
+            "type": "p",
+            "text": "Before paying the balance, ask a support agent to locate a guest order and handle an address correction using the normal identity checks. Keep a rollback path for checkout failures. Document any concurrent discount, stockout or delivery change that affects interpretation."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What if the store already offers guest checkout?",
+        "a": "Test whether first-time shoppers recognise it. A label or placement change may be enough to justify a smaller quote."
+      },
+      {
+        "q": "Can we count placed cash-on-delivery orders immediately?",
+        "a": "Use placements for an early operational read and reconcile deliveries and cancellations before calculating payback."
+      }
+    ],
+    "related": [
+      {
+        "href": "/industries/ecommerce",
+        "anchor": "Ecommerce growth systems",
+        "note": "Review the purchase journey."
+      },
+      {
+        "href": "/insights/cod-performance-marketing-delivered-order-roas",
+        "anchor": "Delivered-order economics",
+        "note": "Reconcile orders through fulfilment."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Save Account Creation for the Confirmation Step",
+        "publisher": "Baymard Institute",
+        "url": "https://baymard.com/research-articles/delayed-account-creation"
+      }
+    ],
+    "cta": {
+      "title": "Review the checkout pilot",
+      "body": "Bring a mobile checkout recording, contribution per delivered order and the proposed implementation fee.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "creator-promo-code-commission-rules",
+    "title": "Which Promo-Code Orders Should Earn a Creator Commission?",
+    "metaTitle": "Creator Promo Codes: Decide Which Orders Earn Commission",
+    "description": "Settle link and code conflicts, cancellations and coupon-site leakage before launch. Use an order-level example to calculate a defensible creator payout.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Performance marketing",
+    "author": "organization",
+    "datePublished": "2026-12-10",
+    "dateModified": "2026-12-10",
+    "cover": {
+      "src": "/images/insights/creator-promo-code-commission-rules.webp",
+      "alt": "Two coloured coupon tickets beside a parcel tied with twine."
+    },
+    "answer": [
+      "Agree a commission rule before issuing the code. Specify what happens when one creator supplies the link, another supplies the code, or the code appears on a public coupon page. A code redemption is evidence of use. It cannot establish who originally introduced the buyer."
+    ],
+    "sections": [
+      {
+        "id": "terms",
+        "label": "Contract",
+        "title": "Choose a rule finance can apply to a single order",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose a shopper clicks Sana’s link on Monday and enters Ali’s code at checkout on Tuesday. Link priority and code priority can both be implemented in some programmes, but they pay different people. Write one worked conflict into the brief. Check the actual tracking platform’s attribution settings against the agreement before launch."
+          },
+          {
+            "type": "p",
+            "text": "Define the commission base explicitly. A merchant might choose fulfilled merchandise revenue after discounts and returns, excluding delivery charges and tax. Specify the settlement date, eligible products, treatment of partial returns and whether existing customers qualify. Give the creator the same written rules that finance uses."
+          }
+        ]
+      },
+      {
+        "id": "ledger",
+        "label": "Worked example",
+        "title": "Reconcile the code report to the payout statement",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Consider four orders using one creator’s code, each with PKR 5,000 of merchandise after discount. Two are delivered without disputes. One is cancelled. The fourth is delivered after a different partner’s eligible click. Suppose the written rule gives that click priority, pays 8% on eligible merchandise and excludes cancellations."
+          },
+          {
+            "type": "p",
+            "text": "The creator’s code appears on PKR 20,000 of placed merchandise. The two eligible orders yield PKR 10,000 × 8% = PKR 800 payable to this creator. Record the other delivered order against the winning partner and the cancelled order against no payout. If one eligible order later receives a PKR 1,000 partial refund, the next statement needs a PKR 80 adjustment under that rule."
+          }
+        ]
+      },
+      {
+        "id": "dispute",
+        "label": "Exceptions",
+        "title": "Handle a leaked code without erasing legitimate work",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A sudden rise in redemptions without tracked clicks could come from a spoken mention, a forwarded message or a coupon listing. Review the public listing, publication times and aggregate order patterns before changing anyone’s payout. Freeze disputed rows separately and pay undisputed rows on schedule."
+          },
+          {
+            "type": "p",
+            "text": "Test the rule with the agency using example orders before activation. Require a statement with a non-personal order reference, merchandise basis, partner credited, reason, adjustments and amount payable. Keep incremental lift as a separate research question; a correct payout proves that the contract was applied."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should code-only orders count?",
+        "a": "They can, if the written rule allows them. Agree how offline mentions, cross-device purchases and conflicting partner clicks are handled."
+      },
+      {
+        "q": "What if a creator asks for buyer contact details?",
+        "a": "A payout can usually be reviewed with order references, dates, values and reasons. Provide only what is necessary to resolve the dispute."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/performance-marketing",
+        "anchor": "Performance marketing",
+        "note": "Define attribution and reconciliation."
+      },
+      {
+        "href": "/insights/performance-agency-new-customer-commission",
+        "anchor": "New-customer commission terms",
+        "note": "Compare eligibility rules for performance fees."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Promo Codes FAQ",
+        "publisher": "impact.com Help Center",
+        "url": "https://help.impact.com/brand/what-would-you-like-to-learn-about/platform-features/promo-codes/promo-codes-faq"
+      }
+    ],
+    "cta": {
+      "title": "Check a proposed creator agreement",
+      "body": "Bring the commission clause, example orders and the partner platform’s configured attribution rule.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "industrial-catalogue-pdf-acceptance",
+    "title": "How Should You Accept a Digital Product Catalogue from an Agency?",
+    "metaTitle": "Industrial PDF Catalogue: A Procurement Acceptance Test",
+    "description": "Test part-number search, specification reading order and quote links on a sample spread before approving a full industrial catalogue redesign.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Creative production",
+    "author": "organization",
+    "datePublished": "2026-12-10",
+    "dateModified": "2026-12-10",
+    "cover": {
+      "src": "/images/insights/industrial-catalogue-pdf-acceptance.webp",
+      "alt": "An open illustrated parts catalogue with a machined metal flange on the workbench."
+    },
+    "answer": [
+      "Send the designer a difficult product spread and ask a buyer to find one exact part, read its dimensions and request a quote. Make those three tasks the pilot deliverable. A print proof alone cannot show what happens when procurement opens the downloaded file on a phone."
+    ],
+    "sections": [
+      {
+        "id": "pilot",
+        "label": "Brief",
+        "title": "Start with the page a salesperson has to explain",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Choose two visually similar parts whose specifications differ in one important way. Supply approved part numbers, units, drawings and the destination for enquiries. Mark the authoritative data source and who signs off engineering changes. If the job includes both print and download editions, specify a press-ready file and a separate screen-tested file."
+          },
+          {
+            "type": "p",
+            "text": "A scan can look sharp and still contain no searchable text. W3C describes using optical character recognition to create text from scans, then checking the result. In a parts catalogue, a zero substituted for the letter O can direct a buyer to the wrong item. Compare copied codes character by character with your product register."
+          }
+        ]
+      },
+      {
+        "id": "sample",
+        "label": "Worked example",
+        "title": "Use a two-part test with a known correct answer",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For an illustrative pump catalogue, PX-108-A fits a 40 mm inlet and PX-108-B fits a 50 mm inlet. Ask a colleague unfamiliar with the range to find PX-108-B in the downloaded file, copy the code into an email draft and report its inlet size. Then have a second reviewer read the table with a screen reader. A code found on the page can still be paired with the wrong dimension if the reading order skips across columns."
+          },
+          {
+            "type": "p",
+            "text": "Suppose a supplier quotes PKR 2,000 per spread for 24 spreads. The full design fee is PKR 48,000. Agree whether the PKR 2,000 pilot counts toward that total and whether corrections to a faulty export are included. Once the supplier fixes the pilot, require the same checks on all safety-critical dimensions and changed part codes, with technical sign-off by the product owner."
+          }
+        ]
+      },
+      {
+        "id": "handover",
+        "label": "Release",
+        "title": "Test the distributed copy and retain an editable master",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Open the file served from the actual download link. Try search, text selection, keyboard navigation and the quote link. Verify that the request identifies the correct part when a URL is shared outside the catalogue. On a phone, confirm the drawing and key specification can be read at a useful zoom."
+          },
+          {
+            "type": "p",
+            "text": "Record the edition date, approved product register, source artwork and person who can replace the download. Keep one permanent catalogue landing page so sales can share a stable destination. When one part changes, update its row, repeat the copy and reading-order tests, and archive the superseded edition internally."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is a searchable PDF automatically accessible?",
+        "a": "Search tests whether a string can be found. Check reading order, table associations, navigation and meaningful descriptions separately."
+      },
+      {
+        "q": "Should every product drawing be redone?",
+        "a": "Pilot an existing drawing at the final output size. Rework drawings where the buyer cannot identify the required detail or the product owner finds an error."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/branding-marketing",
+        "anchor": "Branding and marketing",
+        "note": "Scope a digital catalogue."
+      },
+      {
+        "href": "/insights/branding-agency-editable-file-handover",
+        "anchor": "Editable file handover",
+        "note": "Agree who can maintain the next edition."
+      }
+    ],
+    "sources": [
+      {
+        "title": "PDF7: Performing OCR on a scanned PDF document",
+        "publisher": "W3C Web Accessibility Initiative",
+        "url": "https://www.w3.org/WAI/WCAG22/Techniques/pdf/PDF7"
+      },
+      {
+        "title": "PDF3: Ensuring correct tab and reading order",
+        "publisher": "W3C Web Accessibility Initiative",
+        "url": "https://www.w3.org/WAI/WCAG22/Techniques/pdf/PDF3.html"
+      }
+    ],
+    "cta": {
+      "title": "Review a sample catalogue spread",
+      "body": "Bring a difficult product table, the approved specifications and the designer’s delivery list.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
     "slug": "sold-out-product-page-seo",
     "title": "Should Your SEO Agency Remove a Sold-Out Product Page?",
     "metaTitle": "Sold-Out Product Pages: Keep, Redirect or Retire?",
