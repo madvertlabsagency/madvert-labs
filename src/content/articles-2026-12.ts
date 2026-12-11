@@ -1809,6 +1809,313 @@ export const december2026Articles: Article[] = [
     }
   },
   {
+    "slug": "merchant-feed-price-mismatch-repair",
+    "title": "What Should a Shopping Feed Agency Fix When Google Flags the Wrong Price?",
+    "metaTitle": "Buying a Merchant Center Price Mismatch Repair",
+    "description": "Trace a disapproved offer from its feed to its selected variant and checkout. Scope a repair and agree how to prove the next price change stays in sync.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Ecommerce",
+    "author": "organization",
+    "datePublished": "2026-12-11",
+    "dateModified": "2026-12-11",
+    "cover": {
+      "src": "/images/insights/merchant-feed-price-mismatch-repair.webp",
+      "alt": "A glazed ceramic vessel beside two ivory price tags."
+    },
+    "answer": [
+      "Ask for one affected item ID, its submitted price and the exact page Google evaluated. Have the agency show where the two prices diverge before approving a catalogue-wide rebuild. The right purchase may be a schedule change, a template fix or a repair to one market feed."
+    ],
+    "sections": [
+      {
+        "id": "trace",
+        "label": "Diagnosis",
+        "title": "Follow one offer through a price change",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Take a product the merchandising team changed recently. Record its item ID, currency, country, variant link, effective sale period and last feed update. Open that exact link in a fresh session for the intended market. Note the selected option and compare the visible price with the structured offer and basket price for the same quantity. Save the timestamps so tomorrow’s corrected page does not erase the evidence."
+          },
+          {
+            "type": "p",
+            "text": "Ask who owns each step. If a merchandising system publishes a discount immediately but the feed refreshes overnight, ownership sits across two schedules. If the link defaults to a cheaper size, a faster feed would keep submitting the wrong destination."
+          }
+        ]
+      },
+      {
+        "id": "quote",
+        "label": "Worked example",
+        "title": "Price the repair against the fault pattern",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Imagine a ceramics exporter changes 60 mug prices from PKR 2,400 to PKR 2,100 at noon. The store and structured offers update together. Forty-eight feed items retain the old price until midnight. Another twelve feed items already show PKR 2,100 but open a family page with a PKR 1,600 cup selected. Ask for separate estimates for the refresh timing and the variant links."
+          },
+          {
+            "type": "p",
+            "text": "At an illustrative PKR 800 per manual edit, updating 60 rows would cost PKR 48,000 this time. A PKR 36,000 integration fix is only comparable if it covers both failure modes and survives the next promotion. Ask the supplier to demonstrate a sale ending as well as starting. A one-off correction may be reasonable for discontinued stock."
+          }
+        ]
+      },
+      {
+        "id": "acceptance",
+        "label": "Handover",
+        "title": "Keep the repair and Google’s review as separate milestones",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Choose affected offers from both groups and one control that already matches. After the next scheduled update, capture the submitted value, selected variant, displayed currency and checkout price side by side. Repeat after the sale ends and document which team investigates future alerts."
+          },
+          {
+            "type": "p",
+            "text": "Record the subsequent item status in Merchant Center with a date. A corrected feed file demonstrates delivery of a change. Restoration of eligibility is a separate observation, and the agency should report pending review honestly."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Will automatic item updates settle the scope?",
+        "a": "Check the underlying source and publishing schedule even when Google corrects an item automatically. The next promotion should be reproducible."
+      },
+      {
+        "q": "Should every discrepancy trigger a feed rebuild?",
+        "a": "Use a sample across markets and templates. A fault confined to one family of variant links can justify a much smaller repair."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/google-ads",
+        "anchor": "Google Ads management",
+        "note": "Review Shopping campaign dependencies."
+      },
+      {
+        "href": "/insights/sold-out-product-page-seo",
+        "anchor": "Sold-out product decisions",
+        "note": "Distinguish price errors from unavailable inventory."
+      }
+    ],
+    "sources": [
+      {
+        "title": "How to fix inaccurate prices",
+        "publisher": "Google Merchant Center Help",
+        "url": "https://support.google.com/merchants/answer/10330822"
+      },
+      {
+        "title": "Automatic updates for mismatched prices",
+        "publisher": "Google Merchant Center Help",
+        "url": "https://support.google.com/merchants/answer/14916353"
+      }
+    ],
+    "cta": {
+      "title": "Scope a feed repair",
+      "body": "Bring affected item IDs, one promotion schedule and the exact customer-facing URLs.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "payment-gateway-ga4-referral-audit",
+    "title": "Why Is Your Payment Gateway Getting Credit for Sales in GA4?",
+    "metaTitle": "GA4 Payment Gateway Referrals: What to Ask an Agency to Fix",
+    "description": "Trace a hosted checkout return, reconcile a test purchase and agree what evidence an analytics agency must deliver before reallocating marketing spend.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Measurement",
+    "author": "organization",
+    "datePublished": "2026-12-11",
+    "dateModified": "2026-12-11",
+    "cover": {
+      "src": "/images/insights/payment-gateway-ga4-referral-audit.webp",
+      "alt": "A plain payment card beside a curled till receipt."
+    },
+    "answer": [
+      "Ask the agency to follow a known visitor from a tagged landing page through the hosted payment screen and back to confirmation. If the payment provider appears as a referral source, inspect the return journey before awarding it acquisition credit or changing a campaign budget."
+    ],
+    "sections": [
+      {
+        "id": "journey",
+        "label": "Audit brief",
+        "title": "Separate the handoff from the purchase event",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Use the provider’s sandbox or an approved test mode. Start with a unique test campaign and a clean browser session. Record the landing URL, payment hostname, return URL and order reference. Capture the consent state consistently. List which domains the merchant operates and which belong to a third-party processor."
+          },
+          {
+            "type": "p",
+            "text": "Look for two independent failures. The payment return may appear to introduce a visitor, and a confirmation-page refresh may emit another purchase. Adding a processor to GA4’s unwanted referral settings addresses the referrer treatment in the applicable configuration. It cannot create a missing purchase event or repair a duplicate implementation."
+          }
+        ]
+      },
+      {
+        "id": "example",
+        "label": "Worked example",
+        "title": "Show finance how much revenue is uncertain",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose the order ledger contains 20 paid orders at PKR 5,000 each and GA4 also reports PKR 100,000 of purchase revenue. Six transactions worth PKR 30,000 appear under the processor in a session acquisition report. The matching totals do not prove the channel split. Match the six transaction IDs against the order ledger first."
+          },
+          {
+            "type": "p",
+            "text": "If four testable journeys preserve evidence of an original campaign and two lack evidence, the second pair represents PKR 10,000 with unresolved origin. Document the four individually. Allocating all PKR 30,000 to paid search on the strength of a single test would distort the budget decision."
+          }
+        ]
+      },
+      {
+        "id": "accept",
+        "label": "Sign-off",
+        "title": "Require a fresh test and a dated reporting note",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "After the proposed change, run a fresh tagged session through the same provider and check its processed session source, transaction ID, currency and value. Repeat with a cancelled payment and a confirmation refresh. Expect one paid order for the successful journey. Preserve the report dimension used so another analyst can reproduce the comparison."
+          },
+          {
+            "type": "p",
+            "text": "Ask the agency for a short register of affected providers, the effective date and any unresolved gaps caused by consent or cross-device returns. Keep pre-change reporting labelled. A later successful test supplies no evidence about the origin of an anonymous historical order."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should the agency exclude every referral domain?",
+        "a": "Only add a domain after tracing its role. A comparison site that sends genuine buyers can be a real acquisition source."
+      },
+      {
+        "q": "Does a clean purchase total prove attribution is right?",
+        "a": "No. Reconcile transactions and inspect acquisition fields separately. Equal totals can conceal offsetting errors or incorrect source labels."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/performance-marketing",
+        "anchor": "Performance marketing",
+        "note": "Review budget decisions against reliable acquisition data."
+      },
+      {
+        "href": "/insights/google-ads-primary-conversion-goal",
+        "anchor": "Choosing a conversion goal",
+        "note": "Check which outcome informs bidding."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Identify unwanted referrals",
+        "publisher": "Google Analytics Help",
+        "url": "https://support.google.com/analytics/answer/10327750"
+      }
+    ],
+    "cta": {
+      "title": "Review a checkout attribution discrepancy",
+      "body": "Bring the gateway hostname, a redacted order ledger and the report showing processor referrals.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "product-photography-shot-list-quote",
+    "title": "How Many Product Photos Should You Buy per SKU?",
+    "metaTitle": "Product Photography Quotes: Count Views, Variants and Sets",
+    "description": "Build a shot list from buyer questions, compare per-image and per-day quotes, and approve one difficult product before committing the full catalogue.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Creative production",
+    "author": "organization",
+    "datePublished": "2026-12-11",
+    "dateModified": "2026-12-11",
+    "cover": {
+      "src": "/images/insights/product-photography-shot-list-quote.webp",
+      "alt": "Front and side views of mustard satchels on a studio photography sweep."
+    },
+    "answer": [
+      "Count the buyer questions a photograph must answer. Then turn those questions into a list of distinct products, views and files. Ask each studio to price the same list, including retouching and exports, so the owner can see exactly what the quote buys."
+    ],
+    "sections": [
+      {
+        "id": "matrix",
+        "label": "Shot list",
+        "title": "Decide which views can serve several SKUs",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A bag buyer may need to see the front colour, the depth when filled and whether a laptop fits inside. Photograph each colour sold. Use one interior image for several colours only after sampling confirms the lining, compartments and dimensions match. Put a staff member’s name beside every proposed reuse decision."
+          },
+          {
+            "type": "p",
+            "text": "Keep the main listing image and contextual views as separate deliverables. Check the destination’s current image rules before a shoot. Google Merchant Center provides guidance on showing the product clearly. A composition that explains scale on your site may need a different crop or a separate shot for a feed."
+          }
+        ]
+      },
+      {
+        "id": "pricing",
+        "label": "Worked example",
+        "title": "Compare the cost per approved view",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose a Karachi seller has four bag styles in three colours each. Front and rear shots for each colour require 24 photographs. One interior view per style adds four when construction is identical across its colours. Two shared lifestyle setups with one final image each bring the total to 30 approved photographs."
+          },
+          {
+            "type": "p",
+            "text": "At an illustrative PKR 1,200 per approved photograph, the first quote totals PKR 36,000. A second studio quotes PKR 25,000 for the shoot plus PKR 450 per retouched final, or PKR 38,500. Ask whether both include the props, colour matching, usage and required crops. Thirty mobile exports of the same thirty photographs do not require another thirty camera setups."
+          }
+        ]
+      },
+      {
+        "id": "proof",
+        "label": "Pilot",
+        "title": "Approve the most difficult colour before the full run",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Choose a dark textured bag or reflective buckle. On the pilot proof, check whether stitching disappears, the hardware changes colour, or a crop cuts off the handle. Compare the product on a consistent display against the physical sample. Check the website thumbnail and the largest intended placement."
+          },
+          {
+            "type": "p",
+            "text": "Request filenames mapped to SKU and view, a list of shared images, agreed dimensions and a route for corrections. If a prototype differs from the saleable stock, mark the affected files and price the reshoot before those pictures enter the catalogue."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should every colour have its own lifestyle scene?",
+        "a": "Only where the scene answers a different buying question or a channel requires a colour-specific asset. Budget the essential SKU views first."
+      },
+      {
+        "q": "What does one revision mean in a studio quote?",
+        "a": "Ask whether it covers retouching an existing exposure, a new crop or another shoot. Those require different amounts of production time."
+      }
+    ],
+    "related": [
+      {
+        "href": "/studios",
+        "anchor": "Madvert Studios",
+        "note": "Scope production and post-production."
+      },
+      {
+        "href": "/insights/social-media-retainer-originals-and-versions",
+        "anchor": "Originals and versions",
+        "note": "Agree how different exports are counted."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Image best practices",
+        "publisher": "Google Merchant Center Help",
+        "url": "https://support.google.com/merchants/answer/18353357"
+      },
+      {
+        "title": "Product photography prices in Pakistan",
+        "publisher": "Kamra Studio",
+        "url": "https://kamrastudio.online/blog/product-photography-cost-pakistan/"
+      }
+    ],
+    "cta": {
+      "title": "Build a product photography brief",
+      "body": "Bring the SKU list, sales channels and one product buyers regularly ask to see in more detail.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
     "slug": "urdu-seo-translation-pilot",
     "title": "Should You Pay an SEO Agency to Translate Your Site into Urdu?",
     "metaTitle": "How to Scope an Urdu SEO Pilot in Pakistan",
