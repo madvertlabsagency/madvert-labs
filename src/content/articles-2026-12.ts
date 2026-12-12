@@ -1112,6 +1112,308 @@ export const december2026Articles: Article[] = [
     }
   },
   {
+    "slug": "landing-page-ab-test-traffic-budget",
+    "title": "Do You Have Enough Traffic to Buy a Landing-Page A/B Test?",
+    "metaTitle": "How to Check the Traffic Budget for a Landing-Page A/B Test",
+    "description": "Estimate how long a proposed split test can run using eligible visitors, baseline conversion and the smallest lift worth buying. Compare it with your deadline.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Conversion optimisation",
+    "author": "organization",
+    "datePublished": "2026-12-12",
+    "dateModified": "2026-12-12",
+    "cover": {
+      "src": "/images/insights/landing-page-ab-test-traffic-budget.webp",
+      "alt": "Two stacks of test cards and a mechanical counter on a blue desk."
+    },
+    "answer": [
+      "Ask the agency how many eligible visitors each version needs, what improvement the test can detect and when a decision is due. A two-week retainer buys two weeks of work. Whether it buys a credible answer depends on traffic and the size of the change you need to distinguish."
+    ],
+    "sections": [
+      {
+        "id": "baseline",
+        "label": "Scope",
+        "title": "Count the people who could actually enter the test",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Start with the last four comparable weeks. Count unique eligible visitors to the specific landing page and completed outcomes under one definition. Exclude staff tests and traffic that cannot receive both experiences. If paid search is the only channel included, total website sessions are the wrong denominator."
+          },
+          {
+            "type": "p",
+            "text": "Suppose 120 of 3,000 eligible visitors submit valid quote requests. The observed baseline is 4%. Ask the agency to define the smallest improvement worth implementing. A change from 4% to 5% is one percentage point, or a 25% relative increase. Putting 1% into a calculator that expects relative change produces a very different brief."
+          }
+        ]
+      },
+      {
+        "id": "window",
+        "label": "Worked example",
+        "title": "Convert the proposed sample into a calendar",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For illustration, a conventional two-sided fixed-horizon comparison of 4% versus 5%, with 5% significance, 80% power and equal allocation, requires roughly 6,750 independent visitors per arm under a normal approximation. Different designs can give different figures. Require the supplier’s inputs and method alongside its estimate."
+          },
+          {
+            "type": "p",
+            "text": "At 750 eligible visitors a week across both versions, 13,500 visitors take about 18 weeks. A four-week seasonal offer provides about 3,000. Buying additional traffic only helps if it represents the same intended audience. A shift from high-intent search visitors to cold display traffic changes the question the experiment answers."
+          }
+        ]
+      },
+      {
+        "id": "decision",
+        "label": "Purchase decision",
+        "title": "Choose what the quote can deliver before the deadline",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "If the window is too short, commission a usability study of the known obstacle, test a larger change with a defensible effect threshold, or postpone the experiment. Price those deliverables separately. A before-and-after comparison across a holiday sale needs an explicit caveat about the change in demand."
+          },
+          {
+            "type": "p",
+            "text": "For a feasible test, sign off the assignment unit, primary outcome, guardrails, stopping rule and reporting window before launch. Ask for the observed difference, uncertainty interval and counts by version. A result compatible with both modest harm and modest benefit should leave the decision open."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can we stop once one version is ahead?",
+        "a": "Use the stopping rule appropriate to the agreed statistical method. Repeatedly checking an ordinary fixed-horizon test and stopping on a favourable day changes its error properties."
+      },
+      {
+        "q": "What if several leads come from the same visitor?",
+        "a": "Define the outcome per assigned visitor or use a method designed for repeated outcomes. Record the choice before traffic enters the test."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/performance-marketing",
+        "anchor": "Performance marketing",
+        "note": "Scope a measurable acquisition test."
+      },
+      {
+        "href": "/insights/google-ads-primary-conversion-goal",
+        "anchor": "Conversion goal selection",
+        "note": "Choose a decision-relevant outcome."
+      }
+    ],
+    "sources": [
+      {
+        "title": "How to calculate sample size for A/B tests",
+        "publisher": "Optimizely",
+        "url": "https://www.optimizely.com/field-notes/articles/how-to-calculate-sample-size-of-ab-tests"
+      }
+    ],
+    "cta": {
+      "title": "Check a test proposal against your traffic",
+      "body": "Bring four weeks of eligible visitors, valid enquiries and the date the offer expires.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "folding-carton-proof-agency-handover",
+    "title": "Which Packaging Proof Should You Approve Before Printing Cartons?",
+    "metaTitle": "Folding Carton Proofs: What to Buy Before a Print Run",
+    "description": "Separate artwork approval, physical fit and print appearance. Use a real packing trial and a worked cost example to compare proofing quotes before production.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Branding",
+    "author": "organization",
+    "datePublished": "2026-12-12",
+    "dateModified": "2026-12-12",
+    "cover": {
+      "src": "/images/insights/folding-carton-proof-agency-handover.webp",
+      "alt": "A flat kraft carton blank beside an assembled carton and steel ruler."
+    },
+    "answer": [
+      "Ask the designer and printer what each proof lets you approve. A flat artwork PDF can settle copy and panel placement. An assembled sample in the intended material can reveal whether the product fits and packs cleanly. Specify a colour proof separately when appearance is part of the buying decision."
+    ],
+    "sections": [
+      {
+        "id": "brief",
+        "label": "Fit trial",
+        "title": "Give the printer the same pack your team will fulfil",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Send a filled retail unit with the insert, leaflet and protective wrap that go into the saleable pack. State the filling direction and have the printer identify the board and thickness used in the sample. A mock-up cut from convenient stock can close differently from the production board."
+          },
+          {
+            "type": "p",
+            "text": "Ask a packer to assemble five samples in normal sequence. Watch the closure, the position of the barcode and whether the product catches on the insert. Have the designer mark the exact dieline revision behind the proof. Record any departure from final production conditions, including handmade cutting or a substitute finish."
+          }
+        ]
+      },
+      {
+        "id": "economics",
+        "label": "Worked example",
+        "title": "Price what the prototype can prevent",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Imagine a 2,000-carton run quoted at PKR 62 each, or PKR 124,000. A structural sample costs PKR 7,500. If a fit error can be salvaged for PKR 18 per carton in packing labour and replacement inserts, reworking the full run would cost PKR 36,000. At that unit cost, rework on 417 cartons already exceeds the sample fee."
+          },
+          {
+            "type": "p",
+            "text": "This comparison uses a possible consequence, not a predicted saving. A white structural sample can expose a flap that will not close. It tells you little about the final ink on textured board. If colour is critical, ask whether the proposed proof uses the specified stock, printing process and finish, and what differences the printer expects."
+          }
+        ]
+      },
+      {
+        "id": "signoff",
+        "label": "Handover",
+        "title": "Name the person approving each remaining uncertainty",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Record three decisions against the same revision: the brand owner signs off copy and artwork, the packing lead signs off the fit trial, and the printer confirms manufacturability and agreed print tolerances. For a recurring line, retain an identified physical sample and the released artwork file."
+          },
+          {
+            "type": "p",
+            "text": "If a change moves a fold or increases an insert thickness after sign-off, return to the affected test. A marketer can approve a spelling correction without silently accepting a different physical structure. Ask the printer to quote any new tooling and repeat-proof work separately."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is a 3D render enough for a small run?",
+        "a": "It can confirm a design direction. If fit matters, test the actual product in an assembled sample or agree explicitly who accepts the remaining fit risk."
+      },
+      {
+        "q": "Can we use the same proof after changing suppliers?",
+        "a": "Confirm material, tooling and manufacturing assumptions with the new printer. Ask which features they can reproduce and which require another trial."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/branding-marketing",
+        "anchor": "Branding and marketing",
+        "note": "Scope the designer’s packaging handover."
+      },
+      {
+        "href": "/insights/branding-agency-editable-file-handover",
+        "anchor": "Editable file handover",
+        "note": "Keep the approved dieline and artwork maintainable."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Packaging design, proofing and production services",
+        "publisher": "Fine Packages",
+        "url": "https://www.finepackages.com/services"
+      },
+      {
+        "title": "Sample and prototyping services",
+        "publisher": "Origami Printing",
+        "url": "https://origamiprinting.com/services/sample-prototyping"
+      }
+    ],
+    "cta": {
+      "title": "Review the packaging proof brief",
+      "body": "Bring the filled product, packaging quote and the printer’s proposed sample specification.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "google-review-request-agency-scope",
+    "title": "What Should a Local SEO Agency Deliver for Google Review Requests?",
+    "metaTitle": "Buying a Google Review Request Programme for a Local Business",
+    "description": "Agree who receives an invitation, test the branch link and measure delivery. Evaluate an agency proposal without relying on a promised number of five-star reviews.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Local SEO",
+    "author": "organization",
+    "datePublished": "2026-12-12",
+    "dateModified": "2026-12-12",
+    "cover": {
+      "src": "/images/insights/google-review-request-agency-scope.webp",
+      "alt": "A brass service bell and blank feedback card on a showroom counter."
+    },
+    "answer": [
+      "Buy a documented invitation process that gives genuine customers the same opportunity to review their experience. Ask to see the invitation, recipient rule, branch destination and reporting example before signing. A supplier controls its delivery work. Each customer controls whether and how to review."
+    ],
+    "sections": [
+      {
+        "id": "routing",
+        "label": "Proposal review",
+        "title": "Follow a happy and an unhappy customer through the same flow",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Give the agency two fictional completed jobs with different satisfaction scores. Ask it to show which customers receive the Google review link. If a low score diverts someone exclusively to private feedback while a high score opens Google, the proposed flow selectively solicits positive reviews. Google’s Maps policy prohibits that practice and incentives for posting reviews."
+          },
+          {
+            "type": "p",
+            "text": "Offer a service-recovery route to every customer who needs help. Keep it available independently of public review access. Test the link for each branch on a phone: a customer visiting the Clifton showroom should land on the correct showroom profile, even if another location shares its trading name."
+          }
+        ]
+      },
+      {
+        "id": "report",
+        "label": "Worked example",
+        "title": "Audit the invitation denominator",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A two-branch operator records 240 completed jobs in a month. Under its agreed contact rules 30 customers cannot be contacted and 10 records are duplicates, leaving 200 eligible recipients. Suppose the agency sends 180 invitations and 171 are delivered. Coverage is 180 ÷ 200 = 90%. Delivery among sent invitations is 171 ÷ 180 = 95%. Ask what happened to the remaining 20 eligible records."
+          },
+          {
+            "type": "p",
+            "text": "If the profiles also gained 14 public reviews, record that separately. Customers can reach Google through other routes, and an invitation recipient may review later. Dividing 14 by 171 would imply attribution the business has not demonstrated. Check branch-level delivery and broken links before blaming reception staff for a slow month."
+          }
+        ]
+      },
+      {
+        "id": "acceptance",
+        "label": "Acceptance test",
+        "title": "Pay for a process your branch manager can repeat",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Approve neutral wording, a consistent eligibility rule, frequency limits and the owner of failed deliveries. Use test recipients to verify timing and each destination without posting test reviews. Exclude any offer of discounts, gifts or payment in exchange for posting or changing a review."
+          },
+          {
+            "type": "p",
+            "text": "Ask for a handover containing branch links, templates, configuration ownership and a redacted exception report. Define a separate process for responding to real reviews. If a proposal guarantees a particular star rating, have the agency replace that promise with measurable delivery obligations."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can the business ask customers for honest feedback?",
+        "a": "Yes. Invite genuine customers without incentives and avoid selecting recipients based on expected sentiment. Check the current platform policy when approving the workflow."
+      },
+      {
+        "q": "Can we reward staff for sending invitations?",
+        "a": "Measure adherence to an agreed neutral process. A target tied to positive reviews can push staff to approach only customers they expect to be favourable."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/seo",
+        "anchor": "SEO services",
+        "note": "Scope local visibility and branch reporting."
+      },
+      {
+        "href": "/insights/local-seo-agency-service-area-brief",
+        "anchor": "Local SEO briefing guide",
+        "note": "Document locations and service coverage."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Prohibited and restricted content",
+        "publisher": "Google Maps User Contributed Content Policy",
+        "url": "https://support.google.com/contributionpolicy/answer/7400114"
+      }
+    ],
+    "cta": {
+      "title": "Audit a proposed review request flow",
+      "body": "Bring the branch list, sample message and the agency’s rule for choosing recipients.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
     "slug": "google-ads-agency-account-handover",
     "title": "Changing Google Ads Agencies? What to Check Before You Unlink",
     "metaTitle": "Google Ads Agency Handover Checklist",
