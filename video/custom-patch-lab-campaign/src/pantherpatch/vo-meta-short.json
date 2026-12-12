@@ -1,0 +1,322 @@
+{
+ "source": "assets/source/pantherpatch/audio/meta-short.mp3",
+ "duration": 19.801,
+ "phrases": [
+  {
+   "text": "Embroidered.",
+   "start": 0.05,
+   "end": 0.75,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Embroidered.",
+     "start": 0.05,
+     "end": 0.75
+    }
+   ]
+  },
+  {
+   "text": "Chenille.",
+   "start": 1.13,
+   "end": 1.69,
+   "method": "syllable-estimate",
+   "words": [
+    {
+     "w": "Chenille.",
+     "start": 1.13,
+     "end": 1.69
+    }
+   ]
+  },
+  {
+   "text": "PVC.",
+   "start": 2.19,
+   "end": 3.09,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "PVC.",
+     "start": 2.19,
+     "end": 3.09
+    }
+   ]
+  },
+  {
+   "text": "Woven.",
+   "start": 3.64,
+   "end": 4.06,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Woven.",
+     "start": 3.64,
+     "end": 4.03
+    }
+   ]
+  },
+  {
+   "text": "Leather.",
+   "start": 4.62,
+   "end": 5.07,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Leather.",
+     "start": 4.62,
+     "end": 5.07
+    }
+   ]
+  },
+  {
+   "text": "Any patch, any style.",
+   "start": 5.55,
+   "end": 7.12,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Any",
+     "start": 5.55,
+     "end": 5.76
+    },
+    {
+     "w": "patch,",
+     "start": 5.76,
+     "end": 6.27
+    },
+    {
+     "w": "any",
+     "start": 6.39,
+     "end": 6.63
+    },
+    {
+     "w": "style.",
+     "start": 6.63,
+     "end": 7.12
+    }
+   ]
+  },
+  {
+   "text": "Made from your logo.",
+   "start": 7.41,
+   "end": 8.68,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Made",
+     "start": 7.41,
+     "end": 7.7
+    },
+    {
+     "w": "from",
+     "start": 7.7,
+     "end": 7.93
+    },
+    {
+     "w": "your",
+     "start": 7.93,
+     "end": 8.24
+    },
+    {
+     "w": "logo.",
+     "start": 8.24,
+     "end": 8.68
+    }
+   ]
+  },
+  {
+   "text": "Upload your artwork.",
+   "start": 9.05,
+   "end": 10.03,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Upload",
+     "start": 9.05,
+     "end": 9.37
+    },
+    {
+     "w": "your",
+     "start": 9.37,
+     "end": 9.53
+    },
+    {
+     "w": "artwork.",
+     "start": 9.53,
+     "end": 10.03
+    }
+   ]
+  },
+  {
+   "text": "Get a free mockup in 24 hours and see your real patch before we make the rest.",
+   "start": 10.22,
+   "end": 14.97,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Get",
+     "start": 10.22,
+     "end": 10.32
+    },
+    {
+     "w": "a",
+     "start": 10.32,
+     "end": 10.37
+    },
+    {
+     "w": "free",
+     "start": 10.37,
+     "end": 10.69
+    },
+    {
+     "w": "mockup",
+     "start": 10.69,
+     "end": 11.12
+    },
+    {
+     "w": "in",
+     "start": 11.12,
+     "end": 11.24
+    },
+    {
+     "w": "24",
+     "start": 11.24,
+     "end": 11.79
+    },
+    {
+     "w": "hours",
+     "start": 11.79,
+     "end": 12.23
+    },
+    {
+     "w": "and",
+     "start": 12.23,
+     "end": 12.39
+    },
+    {
+     "w": "see",
+     "start": 12.39,
+     "end": 12.63
+    },
+    {
+     "w": "your",
+     "start": 12.63,
+     "end": 12.88
+    },
+    {
+     "w": "real",
+     "start": 12.88,
+     "end": 13.2
+    },
+    {
+     "w": "patch",
+     "start": 13.2,
+     "end": 13.65
+    },
+    {
+     "w": "before",
+     "start": 13.65,
+     "end": 14.16
+    },
+    {
+     "w": "we",
+     "start": 14.16,
+     "end": 14.27
+    },
+    {
+     "w": "make",
+     "start": 14.27,
+     "end": 14.48
+    },
+    {
+     "w": "the",
+     "start": 14.48,
+     "end": 14.55
+    },
+    {
+     "w": "rest.",
+     "start": 14.55,
+     "end": 14.97
+    }
+   ]
+  },
+  {
+   "text": "From just 25 pieces.",
+   "start": 15.3,
+   "end": 16.81,
+   "method": "syllable-estimate",
+   "words": [
+    {
+     "w": "From",
+     "start": 15.3,
+     "end": 15.44
+    },
+    {
+     "w": "just",
+     "start": 15.44,
+     "end": 15.66
+    },
+    {
+     "w": "25",
+     "start": 15.66,
+     "end": 16.34
+    },
+    {
+     "w": "pieces.",
+     "start": 16.34,
+     "end": 16.81
+    }
+   ]
+  },
+  {
+   "text": "Panther Patch.",
+   "start": 17.22,
+   "end": 17.99,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Panther",
+     "start": 17.22,
+     "end": 17.55
+    },
+    {
+     "w": "Patch.",
+     "start": 17.55,
+     "end": 17.99
+    }
+   ]
+  },
+  {
+   "text": "Get your free quote today!",
+   "start": 18.28,
+   "end": 19.6,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Get",
+     "start": 18.28,
+     "end": 18.39
+    },
+    {
+     "w": "your",
+     "start": 18.39,
+     "end": 18.54
+    },
+    {
+     "w": "free",
+     "start": 18.54,
+     "end": 18.86
+    },
+    {
+     "w": "quote",
+     "start": 18.86,
+     "end": 19.16
+    },
+    {
+     "w": "today!",
+     "start": 19.16,
+     "end": 19.6
+    }
+   ]
+  }
+ ]
+}

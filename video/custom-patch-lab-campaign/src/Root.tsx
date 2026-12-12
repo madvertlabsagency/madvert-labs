@@ -47,7 +47,7 @@ import {AC_ADS} from './americancustom/compositions';
 import {MK_ADS} from './markhor/drops/compositions';
 import {SETS3} from './sets3/compositions';
 import {QB_ADS} from './qualitybadges/compositions';
-import {PP_ADS} from './pantherpatch/compositions';
+import {PP_ADS, PP_META} from './pantherpatch/compositions';
 import {BillysReel15} from './billys/reel15/BillysReel15';
 import edlBR15 from './billys/reel15/edl.json';
 import {BillysReelLaser} from './billys/reel15laser/BillysReelLaser';
@@ -100,7 +100,7 @@ export const RemotionRoot: React.FC = () => (
     ))}
   </Folder>
   <Folder name="Panther-Patch">
-    {PP_ADS.map((c) => (
+    {[...PP_ADS, ...PP_META].map((c) => (
       <Composition key={c.id} id={c.id} component={c.Comp} durationInFrames={c.durationInFrames} fps={30} width={1080} height={1920} />
     ))}
   </Folder>

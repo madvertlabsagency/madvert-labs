@@ -1,0 +1,149 @@
+{
+ "fps": 30,
+ "shots": [
+  {
+   "id": "s01",
+   "source": "b-hand.mp4",
+   "from": 0,
+   "frames": 73,
+   "srcIn": 0.3,
+   "srcOut": 2.2,
+   "trans": "cut",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s02",
+   "source": "b-jacket.mp4",
+   "from": 73,
+   "frames": 53,
+   "srcIn": 1.6,
+   "srcOut": 3.8,
+   "trans": "punch",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s03",
+   "source": "b-cap.mp4",
+   "from": 589,
+   "frames": 16,
+   "srcIn": 5.0,
+   "srcOut": 6.6,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s04",
+   "source": "b-jacket.mp4",
+   "from": 605,
+   "frames": 19,
+   "srcIn": 4.0,
+   "srcOut": 7.0,
+   "trans": "zoom",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s05",
+   "source": "b-bag.mp4",
+   "from": 624,
+   "frames": 21,
+   "srcIn": 0.3,
+   "srcOut": 2.6,
+   "trans": "cut",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s06",
+   "source": "b-jacket.mp4",
+   "from": 645,
+   "frames": 26,
+   "srcIn": 1.6,
+   "srcOut": 3.8,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s07",
+   "source": "b-hand.mp4",
+   "from": 671,
+   "frames": 27,
+   "srcIn": 4.4,
+   "srcOut": 7.4,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s08",
+   "source": "b-cap.mp4",
+   "from": 698,
+   "frames": 29,
+   "srcIn": 6.2,
+   "srcOut": 7.9,
+   "trans": "whip",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s09",
+   "source": "b-bag.mp4",
+   "from": 727,
+   "frames": 16,
+   "srcIn": 2.6,
+   "srcOut": 5.6,
+   "trans": "zoom",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s10",
+   "source": "b-hand.mp4",
+   "from": 1033,
+   "frames": 54,
+   "srcIn": 0.3,
+   "srcOut": 2.2,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s11",
+   "source": "b-cap.mp4",
+   "from": 1087,
+   "frames": 33,
+   "srcIn": 5.0,
+   "srcOut": 6.6,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s12",
+   "source": "b-jacket.mp4",
+   "from": 1120,
+   "frames": 58,
+   "srcIn": 4.0,
+   "srcOut": 7.0,
+   "trans": "punch",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  }
+ ]
+}

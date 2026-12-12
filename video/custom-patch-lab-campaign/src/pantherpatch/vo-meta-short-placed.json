@@ -1,0 +1,297 @@
+{
+ "source": "assets/source/pantherpatch/audio/meta-short.mp3",
+ "phrases": [
+  {
+   "start": 0.25,
+   "end": 0.95,
+   "words": [
+    {
+     "w": "Embroidered.",
+     "start": 0.25,
+     "end": 0.95
+    }
+   ]
+  },
+  {
+   "start": 1.05,
+   "end": 1.61,
+   "words": [
+    {
+     "w": "Chenille.",
+     "start": 1.05,
+     "end": 1.61
+    }
+   ]
+  },
+  {
+   "start": 1.71,
+   "end": 2.61,
+   "words": [
+    {
+     "w": "PVC.",
+     "start": 1.71,
+     "end": 2.61
+    }
+   ]
+  },
+  {
+   "start": 2.71,
+   "end": 3.13,
+   "words": [
+    {
+     "w": "Woven.",
+     "start": 2.71,
+     "end": 3.1
+    }
+   ]
+  },
+  {
+   "start": 3.23,
+   "end": 3.68,
+   "words": [
+    {
+     "w": "Leather.",
+     "start": 3.23,
+     "end": 3.68
+    }
+   ]
+  },
+  {
+   "start": 3.78,
+   "end": 5.35,
+   "words": [
+    {
+     "w": "Any",
+     "start": 3.78,
+     "end": 3.99
+    },
+    {
+     "w": "patch,",
+     "start": 3.99,
+     "end": 4.5
+    },
+    {
+     "w": "any",
+     "start": 4.62,
+     "end": 4.86
+    },
+    {
+     "w": "style.",
+     "start": 4.86,
+     "end": 5.35
+    }
+   ]
+  },
+  {
+   "start": 5.45,
+   "end": 6.72,
+   "words": [
+    {
+     "w": "Made",
+     "start": 5.45,
+     "end": 5.74
+    },
+    {
+     "w": "from",
+     "start": 5.74,
+     "end": 5.97
+    },
+    {
+     "w": "your",
+     "start": 5.97,
+     "end": 6.28
+    },
+    {
+     "w": "logo.",
+     "start": 6.28,
+     "end": 6.72
+    }
+   ]
+  },
+  {
+   "start": 6.82,
+   "end": 7.8,
+   "words": [
+    {
+     "w": "Upload",
+     "start": 6.82,
+     "end": 7.14
+    },
+    {
+     "w": "your",
+     "start": 7.14,
+     "end": 7.3
+    },
+    {
+     "w": "artwork.",
+     "start": 7.3,
+     "end": 7.8
+    }
+   ]
+  },
+  {
+   "start": 7.9,
+   "end": 12.65,
+   "words": [
+    {
+     "w": "Get",
+     "start": 7.9,
+     "end": 8.0
+    },
+    {
+     "w": "a",
+     "start": 8.0,
+     "end": 8.05
+    },
+    {
+     "w": "free",
+     "start": 8.05,
+     "end": 8.37
+    },
+    {
+     "w": "mockup",
+     "start": 8.37,
+     "end": 8.8
+    },
+    {
+     "w": "in",
+     "start": 8.8,
+     "end": 8.92
+    },
+    {
+     "w": "24",
+     "start": 8.92,
+     "end": 9.47
+    },
+    {
+     "w": "hours",
+     "start": 9.47,
+     "end": 9.91
+    },
+    {
+     "w": "and",
+     "start": 9.91,
+     "end": 10.07
+    },
+    {
+     "w": "see",
+     "start": 10.07,
+     "end": 10.31
+    },
+    {
+     "w": "your",
+     "start": 10.31,
+     "end": 10.56
+    },
+    {
+     "w": "real",
+     "start": 10.56,
+     "end": 10.88
+    },
+    {
+     "w": "patch",
+     "start": 10.88,
+     "end": 11.33
+    },
+    {
+     "w": "before",
+     "start": 11.33,
+     "end": 11.84
+    },
+    {
+     "w": "we",
+     "start": 11.84,
+     "end": 11.95
+    },
+    {
+     "w": "make",
+     "start": 11.95,
+     "end": 12.16
+    },
+    {
+     "w": "the",
+     "start": 12.16,
+     "end": 12.23
+    },
+    {
+     "w": "rest.",
+     "start": 12.23,
+     "end": 12.65
+    }
+   ]
+  },
+  {
+   "start": 12.75,
+   "end": 14.26,
+   "words": [
+    {
+     "w": "From",
+     "start": 12.75,
+     "end": 12.89
+    },
+    {
+     "w": "just",
+     "start": 12.89,
+     "end": 13.11
+    },
+    {
+     "w": "25",
+     "start": 13.11,
+     "end": 13.79
+    },
+    {
+     "w": "pieces.",
+     "start": 13.79,
+     "end": 14.26
+    }
+   ]
+  },
+  {
+   "start": 14.36,
+   "end": 15.13,
+   "words": [
+    {
+     "w": "Panther",
+     "start": 14.36,
+     "end": 14.69
+    },
+    {
+     "w": "Patch.",
+     "start": 14.69,
+     "end": 15.13
+    }
+   ]
+  },
+  {
+   "start": 15.23,
+   "end": 16.55,
+   "words": [
+    {
+     "w": "Get",
+     "start": 15.23,
+     "end": 15.34
+    },
+    {
+     "w": "your",
+     "start": 15.34,
+     "end": 15.49
+    },
+    {
+     "w": "free",
+     "start": 15.49,
+     "end": 15.81
+    },
+    {
+     "w": "quote",
+     "start": 15.81,
+     "end": 16.11
+    },
+    {
+     "w": "today!",
+     "start": 16.11,
+     "end": 16.55
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,860 @@
+{
+ "fps": 30,
+ "durationInFrames": 1314,
+ "style": "aggressive",
+ "bpm": 128,
+ "vo": "meta-tiger-long",
+ "voPath": "assets/source/pantherpatch/audio/meta-long.mp3",
+ "voBlocks": [
+  [
+   0.01,
+   2.25,
+   0.21
+  ],
+  [
+   2.51,
+   4.31,
+   2.43
+  ],
+  [
+   4.55,
+   5.33,
+   4.21
+  ],
+  [
+   5.45,
+   6.34,
+   4.97
+  ],
+  [
+   6.44,
+   7.41,
+   5.79
+  ],
+  [
+   7.65,
+   8.26,
+   6.74
+  ],
+  [
+   8.67,
+   10.81,
+   7.33
+  ],
+  [
+   11.04,
+   11.84,
+   9.45
+  ],
+  [
+   12.12,
+   14.4,
+   10.23
+  ],
+  [
+   14.61,
+   15.14,
+   12.49
+  ],
+  [
+   15.51,
+   16.46,
+   13.0
+  ],
+  [
+   16.52,
+   17.89,
+   13.88
+  ],
+  [
+   18.1,
+   18.69,
+   15.23
+  ],
+  [
+   18.93,
+   19.6,
+   15.8
+  ],
+  [
+   19.67,
+   20.76,
+   16.4
+  ],
+  [
+   20.96,
+   21.52,
+   17.47
+  ],
+  [
+   21.77,
+   22.58,
+   18.01
+  ],
+  [
+   22.68,
+   23.58,
+   18.75
+  ],
+  [
+   23.81,
+   26.58,
+   19.63
+  ],
+  [
+   26.8,
+   27.54,
+   22.38
+  ],
+  [
+   27.62,
+   29.38,
+   23.05
+  ],
+  [
+   29.66,
+   30.61,
+   24.79
+  ],
+  [
+   30.9,
+   31.9,
+   25.72
+  ],
+  [
+   32.04,
+   33.01,
+   26.7
+  ],
+  [
+   33.13,
+   34.27,
+   27.65
+  ],
+  [
+   34.48,
+   37.24,
+   28.77
+  ],
+  [
+   37.4,
+   40.35,
+   31.51
+  ],
+  [
+   40.57,
+   42.39,
+   34.44
+  ],
+  [
+   42.58,
+   43.77,
+   36.24
+  ],
+  [
+   43.95,
+   45.88,
+   37.36
+  ],
+  [
+   46.14,
+   47.04,
+   39.27
+  ],
+  [
+   47.2,
+   48.62,
+   40.15
+  ]
+ ],
+ "voFile": "pp-meta-tiger-long",
+ "bedLevel": 0.8,
+ "duck": 0.5,
+ "shots": [
+  {
+   "id": "s01",
+   "source": "t-hand.mp4",
+   "from": 0,
+   "frames": 73,
+   "srcIn": 1.6,
+   "srcOut": 3.4,
+   "trans": "cut",
+   "interp": false
+  },
+  {
+   "id": "s02",
+   "source": "t-jacket.mp4",
+   "from": 73,
+   "frames": 53,
+   "srcIn": 1.0,
+   "srcOut": 3.5,
+   "trans": "punch",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s03",
+   "source": "t-cap.mp4",
+   "from": 589,
+   "frames": 16,
+   "srcIn": 0.6,
+   "srcOut": 2.8,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s04",
+   "source": "t-jacket.mp4",
+   "from": 605,
+   "frames": 19,
+   "srcIn": 4.0,
+   "srcOut": 7.0,
+   "trans": "zoom",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s05",
+   "source": "t-bag.mp4",
+   "from": 624,
+   "frames": 21,
+   "srcIn": 1.0,
+   "srcOut": 3.4,
+   "trans": "cut",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s06",
+   "source": "t-jacket.mp4",
+   "from": 645,
+   "frames": 26,
+   "srcIn": 1.0,
+   "srcOut": 3.5,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s07",
+   "source": "t-handbf.mp4",
+   "from": 671,
+   "frames": 27,
+   "srcIn": 5.6,
+   "srcOut": 7.6,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s08",
+   "source": "t-cap.mp4",
+   "from": 698,
+   "frames": 29,
+   "srcIn": 3.0,
+   "srcOut": 6.0,
+   "trans": "whip",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s09",
+   "source": "t-bag.mp4",
+   "from": 727,
+   "frames": 16,
+   "srcIn": 3.4,
+   "srcOut": 6.4,
+   "trans": "zoom",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s10",
+   "source": "t-hand.mp4",
+   "from": 1033,
+   "frames": 54,
+   "srcIn": 1.6,
+   "srcOut": 3.4,
+   "trans": "impact",
+   "interp": false
+  },
+  {
+   "id": "s11",
+   "source": "t-cap.mp4",
+   "from": 1087,
+   "frames": 33,
+   "srcIn": 0.6,
+   "srcOut": 2.8,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s12",
+   "source": "t-jacket.mp4",
+   "from": 1120,
+   "frames": 58,
+   "srcIn": 4.0,
+   "srcOut": 7.0,
+   "trans": "punch",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  }
+ ],
+ "text": [
+  {
+   "type": "head",
+   "from": 0,
+   "to": 71,
+   "top": 250,
+   "size": 116,
+   "lines": [
+    [
+     {
+      "t": "YOUR",
+      "at": 8,
+      "hi": false
+     },
+     {
+      "t": "LOGO",
+      "at": 12,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "DESERVES",
+      "at": 26,
+      "hi": false
+     },
+     {
+      "t": "MORE.",
+      "at": 39,
+      "hi": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "head",
+   "from": 73,
+   "to": 125,
+   "top": 250,
+   "size": 140,
+   "lines": [
+    [
+     {
+      "t": "MAKES",
+      "at": 97,
+      "hi": false
+     },
+     {
+      "t": "IT",
+      "at": 108,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "REAL.",
+      "at": 111,
+      "hi": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "slam",
+   "from": 589,
+   "to": 605,
+   "text": "HATS.",
+   "size": 240,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 605,
+   "to": 624,
+   "text": "JACKETS.",
+   "size": 200,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 625,
+   "to": 645,
+   "text": "BAGS.",
+   "size": 240,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 645,
+   "to": 670,
+   "text": "UNIFORMS.",
+   "size": 170,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 671,
+   "to": 698,
+   "text": "YOUR TEAM.",
+   "size": 170,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 698,
+   "to": 726,
+   "text": "YOUR BRAND.",
+   "size": 160,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 727,
+   "to": 742,
+   "text": "YOUR CREW.",
+   "size": 170,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 1033,
+   "to": 1094,
+   "text": "25 PIECES.",
+   "size": 170,
+   "top": 250,
+   "sub": "FROM JUST"
+  },
+  {
+   "type": "slam",
+   "from": 1095,
+   "to": 1122,
+   "text": "ARTWORK SETUP.",
+   "size": 120,
+   "top": 250,
+   "sub": "FREE"
+  },
+  {
+   "type": "slam",
+   "from": 1123,
+   "to": 1177,
+   "text": "SHIPPING.",
+   "size": 150,
+   "top": 250,
+   "sub": "FREE \u00b7 LOWER 48"
+  }
+ ],
+ "types": [
+  {
+   "from": 126,
+   "to": 202,
+   "img": "brand/pp-types/embroidered.webp",
+   "title": "EMBROIDERED",
+   "idx": 1,
+   "of": 6,
+   "chips": [
+    [
+     "BOLD THREAD",
+     24
+    ],
+    [
+     "CLASSIC LOOK",
+     49
+    ]
+   ],
+   "fast": false
+  },
+  {
+   "from": 202,
+   "to": 283,
+   "img": "brand/pp-types/chenille.webp",
+   "title": "CHENILLE",
+   "idx": 2,
+   "of": 6,
+   "chips": [
+    [
+     "THICK & SOFT",
+     19
+    ],
+    [
+     "VARSITY STYLE",
+     51
+    ]
+   ],
+   "fast": false
+  },
+  {
+   "from": 283,
+   "to": 374,
+   "img": "brand/pp-types/pvc.webp",
+   "title": "PVC",
+   "idx": 3,
+   "of": 6,
+   "chips": [
+    [
+     "RUBBER TOUGH",
+     25
+    ],
+    [
+     "BUILT FOR OUTDOORS",
+     47
+    ]
+   ],
+   "fast": false
+  },
+  {
+   "from": 374,
+   "to": 457,
+   "img": "brand/pp-types/woven.webp",
+   "title": "WOVEN",
+   "idx": 4,
+   "of": 6,
+   "chips": [
+    [
+     "FINE DETAIL",
+     17
+    ],
+    [
+     "CRISP SMALL TEXT",
+     43
+    ]
+   ],
+   "fast": false
+  },
+  {
+   "from": 457,
+   "to": 524,
+   "img": "brand/pp-types/leather.webp",
+   "title": "LEATHER",
+   "idx": 5,
+   "of": 6,
+   "chips": [
+    [
+     "PREMIUM",
+     19
+    ],
+    [
+     "MADE TO LAST",
+     37
+    ]
+   ],
+   "fast": false
+  },
+  {
+   "from": 524,
+   "to": 589,
+   "img": "brand/pp-types/printed.webp",
+   "title": "PRINTED",
+   "idx": 6,
+   "of": 6,
+   "chips": [
+    [
+     "FULL COLOR",
+     18
+    ],
+    [
+     "EVERY SHADE",
+     40
+    ]
+   ],
+   "fast": false
+  }
+ ],
+ "desk": [
+  {
+   "id": "d1",
+   "source": "form.mp4",
+   "from": 743,
+   "frames": 58,
+   "srcIn": 0.0,
+   "srcOut": 1.05,
+   "crop": "634:578:1016:178",
+   "w": 634,
+   "h": 578,
+   "step": 1,
+   "title": "PICK YOUR PATCH TYPE",
+   "kind": "type",
+   "taps": [
+    [
+     41,
+     97,
+     252
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "source": "form.mp4",
+   "from": 801,
+   "frames": 28,
+   "srcIn": 4.6,
+   "srcOut": 6.2,
+   "crop": "1150:680:100:210",
+   "w": 1150,
+   "h": 680,
+   "step": 2,
+   "title": "CHOOSE YOUR QUANTITY",
+   "kind": "qty",
+   "taps": [
+    [
+     6,
+     214,
+     326
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "source": "form.mp4",
+   "from": 829,
+   "frames": 34,
+   "srcIn": 16.2,
+   "srcOut": 17.0,
+   "crop": "1150:600:100:86",
+   "w": 1150,
+   "h": 600,
+   "step": 3,
+   "title": "UPLOAD YOUR ARTWORK",
+   "kind": "uploaded",
+   "taps": []
+  },
+  {
+   "id": "d4",
+   "source": "form.mp4",
+   "from": 863,
+   "frames": 93,
+   "srcIn": 7.0,
+   "srcOut": 8.4,
+   "crop": "380:332:1272:88",
+   "w": 380,
+   "h": 332,
+   "step": 4,
+   "title": "FREE MOCKUP IN 24 HOURS",
+   "kind": "mock",
+   "taps": []
+  },
+  {
+   "id": "d5",
+   "source": "form.mp4",
+   "from": 956,
+   "frames": 77,
+   "srcIn": 0.0,
+   "srcOut": 1.0,
+   "crop": "810:330:90:190",
+   "w": 810,
+   "h": 330,
+   "step": 5,
+   "title": "SEE YOUR REAL PATCH FIRST",
+   "kind": "hero",
+   "taps": []
+  }
+ ],
+ "card": {
+  "from": 1178,
+  "size": 84,
+  "cta": "GET MY FREE QUOTE",
+  "lines": [
+   [
+    [
+     "SEE",
+     10
+    ],
+    [
+     "YOUR",
+     13
+    ],
+    [
+     "REAL",
+     15
+    ],
+    [
+     "PATCH",
+     18,
+     true
+    ]
+   ],
+   [
+    [
+     "BEFORE",
+     22
+    ],
+    [
+     "WE",
+     25
+    ],
+    [
+     "MAKE",
+     27
+    ]
+   ],
+   [
+    [
+     "THE",
+     30
+    ],
+    [
+     "REST.",
+     32
+    ]
+   ]
+  ],
+  "ctaAt": 28,
+  "urlAt": 46
+ },
+ "capsOff": [
+  [
+   126,
+   202
+  ],
+  [
+   202,
+   283
+  ],
+  [
+   283,
+   374
+  ],
+  [
+   374,
+   457
+  ],
+  [
+   457,
+   524
+  ],
+  [
+   524,
+   589
+  ],
+  [
+   1178,
+   1314
+  ]
+ ],
+ "flashes": [
+  126,
+  202,
+  283,
+  374,
+  457,
+  524
+ ],
+ "shakes": [
+  589,
+  605,
+  625
+ ],
+ "music": [
+  [
+   0.0,
+   4.2,
+   "hook"
+  ],
+  [
+   4.2,
+   6.73,
+   "drop"
+  ],
+  [
+   6.73,
+   9.44,
+   "drop"
+  ],
+  [
+   9.44,
+   12.48,
+   "drop"
+  ],
+  [
+   12.48,
+   15.22,
+   "drop2"
+  ],
+  [
+   15.22,
+   17.46,
+   "drop2"
+  ],
+  [
+   17.46,
+   19.62,
+   "drop2"
+  ],
+  [
+   19.62,
+   22.37,
+   "drop"
+  ],
+  [
+   22.37,
+   24.78,
+   "drop2"
+  ],
+  [
+   24.78,
+   34.43,
+   "groove"
+  ],
+  [
+   34.43,
+   39.26,
+   "drop2"
+  ],
+  [
+   39.26,
+   43.79,
+   "outro"
+  ]
+ ],
+ "doofs": [
+  4.22,
+  6.75,
+  9.46,
+  12.5,
+  15.24,
+  17.48
+ ],
+ "chops": [
+  2.42
+ ],
+ "drops": [
+  4.2,
+  24.77,
+  39.26
+ ],
+ "foley": {
+  "s01": "handle",
+  "s02": "fabric",
+  "s03": "cap",
+  "s04": "fabric",
+  "s05": "fabric",
+  "s06": "fabric",
+  "s07": "handle",
+  "s08": "cap",
+  "s09": "fabric",
+  "s10": "handle",
+  "s11": "cap",
+  "s12": "fabric"
+ }
+}

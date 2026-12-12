@@ -1,0 +1,437 @@
+{
+ "fps": 30,
+ "durationInFrames": 562,
+ "style": "aggressive",
+ "bpm": 128,
+ "vo": "meta-bull-short",
+ "voPath": "assets/source/pantherpatch/audio/meta-short.mp3",
+ "voBlocks": [
+  [
+   0.01,
+   0.83,
+   0.21
+  ],
+  [
+   1.09,
+   1.77,
+   1.01
+  ],
+  [
+   2.15,
+   3.17,
+   1.67
+  ],
+  [
+   3.6,
+   4.14,
+   2.67
+  ],
+  [
+   4.58,
+   5.15,
+   3.19
+  ],
+  [
+   5.51,
+   7.2,
+   3.74
+  ],
+  [
+   7.37,
+   8.76,
+   5.41
+  ],
+  [
+   9.01,
+   10.11,
+   6.78
+  ],
+  [
+   10.18,
+   15.05,
+   7.86
+  ],
+  [
+   15.26,
+   16.89,
+   12.71
+  ],
+  [
+   17.18,
+   18.07,
+   14.32
+  ],
+  [
+   18.24,
+   19.68,
+   15.19
+  ]
+ ],
+ "voFile": "pp-meta-bull-short",
+ "bedLevel": 0.8,
+ "duck": 0.5,
+ "shots": [
+  {
+   "id": "s01",
+   "source": "b-hand.mp4",
+   "from": 112,
+   "frames": 32,
+   "srcIn": 0.3,
+   "srcOut": 2.2,
+   "trans": "cut",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s02",
+   "source": "b-cap.mp4",
+   "from": 144,
+   "frames": 18,
+   "srcIn": 5.0,
+   "srcOut": 6.6,
+   "trans": "punch",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s03",
+   "source": "b-jacket.mp4",
+   "from": 162,
+   "frames": 41,
+   "srcIn": 1.6,
+   "srcOut": 3.8,
+   "trans": "whip",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s04",
+   "source": "b-bag.mp4",
+   "from": 381,
+   "frames": 48,
+   "srcIn": 2.6,
+   "srcOut": 5.6,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  }
+ ],
+ "text": [
+  {
+   "type": "slam",
+   "from": 112,
+   "to": 144,
+   "text": "ANY PATCH.",
+   "size": 170,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "slam",
+   "from": 145,
+   "to": 161,
+   "text": "ANY STYLE.",
+   "size": 170,
+   "top": 250,
+   "sub": null
+  },
+  {
+   "type": "head",
+   "from": 162,
+   "to": 202,
+   "top": 250,
+   "size": 120,
+   "lines": [
+    [
+     {
+      "t": "MADE",
+      "at": 164,
+      "hi": false
+     },
+     {
+      "t": "FROM",
+      "at": 172,
+      "hi": false
+     }
+    ],
+    [
+     {
+      "t": "YOUR",
+      "at": 179,
+      "hi": false
+     },
+     {
+      "t": "LOGO.",
+      "at": 188,
+      "hi": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "slam",
+   "from": 381,
+   "to": 428,
+   "text": "25 PIECES.",
+   "size": 170,
+   "top": 250,
+   "sub": "FROM JUST"
+  }
+ ],
+ "types": [
+  {
+   "from": 0,
+   "to": 30,
+   "img": "brand/pp-types/embroidered.webp",
+   "title": "EMBROIDERED",
+   "idx": 1,
+   "of": 5,
+   "chips": [],
+   "fast": true
+  },
+  {
+   "from": 30,
+   "to": 50,
+   "img": "brand/pp-types/chenille.webp",
+   "title": "CHENILLE",
+   "idx": 2,
+   "of": 5,
+   "chips": [],
+   "fast": true
+  },
+  {
+   "from": 50,
+   "to": 80,
+   "img": "brand/pp-types/pvc.webp",
+   "title": "PVC",
+   "idx": 3,
+   "of": 5,
+   "chips": [],
+   "fast": true
+  },
+  {
+   "from": 80,
+   "to": 95,
+   "img": "brand/pp-types/woven.webp",
+   "title": "WOVEN",
+   "idx": 4,
+   "of": 5,
+   "chips": [],
+   "fast": true
+  },
+  {
+   "from": 95,
+   "to": 112,
+   "img": "brand/pp-types/leather.webp",
+   "title": "LEATHER",
+   "idx": 5,
+   "of": 5,
+   "chips": [],
+   "fast": true
+  }
+ ],
+ "desk": [
+  {
+   "id": "d1",
+   "source": "form.mp4",
+   "from": 203,
+   "frames": 33,
+   "srcIn": 16.2,
+   "srcOut": 17.0,
+   "crop": "1150:600:100:86",
+   "w": 1150,
+   "h": 600,
+   "step": 1,
+   "title": "UPLOAD YOUR ARTWORK",
+   "kind": "uploaded",
+   "taps": []
+  },
+  {
+   "id": "d2",
+   "source": "form.mp4",
+   "from": 236,
+   "frames": 65,
+   "srcIn": 7.0,
+   "srcOut": 8.4,
+   "crop": "380:332:1272:88",
+   "w": 380,
+   "h": 332,
+   "step": 2,
+   "title": "FREE MOCKUP IN 24 HOURS",
+   "kind": "mock",
+   "taps": []
+  },
+  {
+   "id": "d3",
+   "source": "form.mp4",
+   "from": 301,
+   "frames": 80,
+   "srcIn": 0.0,
+   "srcOut": 1.0,
+   "crop": "810:330:90:190",
+   "w": 810,
+   "h": 330,
+   "step": 3,
+   "title": "SEE YOUR REAL PATCH FIRST",
+   "kind": "hero",
+   "taps": []
+  }
+ ],
+ "card": {
+  "from": 429,
+  "size": 84,
+  "cta": "GET MY FREE QUOTE",
+  "lines": [
+   [
+    [
+     "SEE",
+     11
+    ],
+    [
+     "YOUR",
+     13
+    ],
+    [
+     "REAL",
+     15
+    ],
+    [
+     "PATCH",
+     18,
+     true
+    ]
+   ],
+   [
+    [
+     "BEFORE",
+     23
+    ],
+    [
+     "WE",
+     25
+    ],
+    [
+     "MAKE",
+     27
+    ]
+   ],
+   [
+    [
+     "THE",
+     30
+    ],
+    [
+     "REST.",
+     32
+    ]
+   ]
+  ],
+  "ctaAt": 28,
+  "urlAt": 45
+ },
+ "capsOff": [
+  [
+   0,
+   30
+  ],
+  [
+   30,
+   50
+  ],
+  [
+   50,
+   80
+  ],
+  [
+   80,
+   95
+  ],
+  [
+   95,
+   112
+  ],
+  [
+   429,
+   562
+  ]
+ ],
+ "flashes": [
+  0,
+  30,
+  50,
+  80,
+  95
+ ],
+ "shakes": [],
+ "music": [
+  [
+   0.0,
+   1.0,
+   "hook"
+  ],
+  [
+   1.0,
+   1.66,
+   "hook"
+  ],
+  [
+   1.66,
+   2.66,
+   "hook"
+  ],
+  [
+   2.66,
+   3.18,
+   "hook"
+  ],
+  [
+   3.18,
+   3.73,
+   "hook"
+  ],
+  [
+   3.73,
+   6.77,
+   "drop"
+  ],
+  [
+   6.77,
+   12.7,
+   "groove"
+  ],
+  [
+   12.7,
+   14.31,
+   "drop2"
+  ],
+  [
+   14.31,
+   18.75,
+   "outro"
+  ]
+ ],
+ "doofs": [
+  0.02,
+  1.02,
+  1.68,
+  2.68,
+  3.2
+ ],
+ "chops": [
+  1.0
+ ],
+ "drops": [
+  6.77,
+  14.31
+ ],
+ "foley": {
+  "s01": "handle",
+  "s02": "cap",
+  "s03": "fabric",
+  "s04": "fabric"
+ }
+}

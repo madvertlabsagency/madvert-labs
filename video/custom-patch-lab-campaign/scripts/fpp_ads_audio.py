@@ -343,8 +343,8 @@ def build(cut, out, spec_path=None):
         k = np.clip(venv / (np.max(venv) * 0.2 + 1e-9), 0, 1)
         speech = np.abs(V).max(1) > 0.02
         vo_rms = float(np.sqrt(np.mean(V[speech] ** 2)))
-        music *= 0.5 * vo_rms / (np.sqrt(np.mean(music ** 2)) + 1e-9)   # ~ -6 dB vs voice, ~ -15 dB once ducked
-        mix = music * (1 - 0.65 * k)[:, None] + (fx * 0.45 + foley * 0.5) * (1 - 0.45 * k)[:, None] + amb * 0.4 + V
+        music *= spec.get('bedLevel', 0.5) * vo_rms / (np.sqrt(np.mean(music ** 2)) + 1e-9)   # ~ -6 dB vs voice, ~ -15 dB once ducked
+        mix = music * (1 - spec.get('duck', 0.65) * k)[:, None] + (fx * 0.45 + foley * 0.5) * (1 - 0.45 * k)[:, None] + amb * 0.4 + V
     else:
         music *= 0.12 / (np.sqrt(np.mean(music ** 2)) + 1e-9)
         mix = music + fx * 0.55 + foley * 0.7 + amb * 0.5

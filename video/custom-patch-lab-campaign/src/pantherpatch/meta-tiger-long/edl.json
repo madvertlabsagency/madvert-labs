@@ -1,0 +1,145 @@
+{
+ "fps": 30,
+ "shots": [
+  {
+   "id": "s01",
+   "source": "t-hand.mp4",
+   "from": 0,
+   "frames": 73,
+   "srcIn": 1.6,
+   "srcOut": 3.4,
+   "trans": "cut",
+   "interp": false
+  },
+  {
+   "id": "s02",
+   "source": "t-jacket.mp4",
+   "from": 73,
+   "frames": 53,
+   "srcIn": 1.0,
+   "srcOut": 3.5,
+   "trans": "punch",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s03",
+   "source": "t-cap.mp4",
+   "from": 589,
+   "frames": 16,
+   "srcIn": 0.6,
+   "srcOut": 2.8,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s04",
+   "source": "t-jacket.mp4",
+   "from": 605,
+   "frames": 19,
+   "srcIn": 4.0,
+   "srcOut": 7.0,
+   "trans": "zoom",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s05",
+   "source": "t-bag.mp4",
+   "from": 624,
+   "frames": 21,
+   "srcIn": 1.0,
+   "srcOut": 3.4,
+   "trans": "cut",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s06",
+   "source": "t-jacket.mp4",
+   "from": 645,
+   "frames": 26,
+   "srcIn": 1.0,
+   "srcOut": 3.5,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s07",
+   "source": "t-handbf.mp4",
+   "from": 671,
+   "frames": 27,
+   "srcIn": 5.6,
+   "srcOut": 7.6,
+   "trans": "impact",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s08",
+   "source": "t-cap.mp4",
+   "from": 698,
+   "frames": 29,
+   "srcIn": 3.0,
+   "srcOut": 6.0,
+   "trans": "whip",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s09",
+   "source": "t-bag.mp4",
+   "from": 727,
+   "frames": 16,
+   "srcIn": 3.4,
+   "srcOut": 6.4,
+   "trans": "zoom",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s10",
+   "source": "t-hand.mp4",
+   "from": 1033,
+   "frames": 54,
+   "srcIn": 1.6,
+   "srcOut": 3.4,
+   "trans": "impact",
+   "interp": false
+  },
+  {
+   "id": "s11",
+   "source": "t-cap.mp4",
+   "from": 1087,
+   "frames": 33,
+   "srcIn": 0.6,
+   "srcOut": 2.8,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  },
+  {
+   "id": "s12",
+   "source": "t-jacket.mp4",
+   "from": 1120,
+   "frames": 58,
+   "srcIn": 4.0,
+   "srcOut": 7.0,
+   "trans": "punch",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  }
+ ]
+}

@@ -1,0 +1,797 @@
+{
+ "source": "assets/source/pantherpatch/audio/meta-long.mp3",
+ "duration": 48.771,
+ "phrases": [
+  {
+   "text": "Your logo deserves more than a sticker.",
+   "start": 0.05,
+   "end": 2.17,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Your",
+     "start": 0.05,
+     "end": 0.21
+    },
+    {
+     "w": "logo",
+     "start": 0.21,
+     "end": 0.65
+    },
+    {
+     "w": "deserves",
+     "start": 0.65,
+     "end": 1.1
+    },
+    {
+     "w": "more",
+     "start": 1.1,
+     "end": 1.44
+    },
+    {
+     "w": "than",
+     "start": 1.44,
+     "end": 1.6
+    },
+    {
+     "w": "a",
+     "start": 1.6,
+     "end": 1.64
+    },
+    {
+     "w": "sticker.",
+     "start": 1.64,
+     "end": 2.17
+    }
+   ]
+  },
+  {
+   "text": "Panther Patch makes it real.",
+   "start": 2.55,
+   "end": 4.23,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Panther",
+     "start": 2.55,
+     "end": 2.87
+    },
+    {
+     "w": "Patch",
+     "start": 2.87,
+     "end": 3.31
+    },
+    {
+     "w": "makes",
+     "start": 3.31,
+     "end": 3.67
+    },
+    {
+     "w": "it",
+     "start": 3.67,
+     "end": 3.79
+    },
+    {
+     "w": "real.",
+     "start": 3.79,
+     "end": 4.23
+    }
+   ]
+  },
+  {
+   "text": "Embroidered.",
+   "start": 4.59,
+   "end": 5.25,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Embroidered.",
+     "start": 4.59,
+     "end": 5.25
+    }
+   ]
+  },
+  {
+   "text": "Bold thread,",
+   "start": 5.49,
+   "end": 6.26,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Bold",
+     "start": 5.49,
+     "end": 5.85
+    },
+    {
+     "w": "thread,",
+     "start": 5.85,
+     "end": 6.26
+    }
+   ]
+  },
+  {
+   "text": "classic look.",
+   "start": 6.48,
+   "end": 7.33,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "classic",
+     "start": 6.48,
+     "end": 6.98
+    },
+    {
+     "w": "look.",
+     "start": 6.98,
+     "end": 7.33
+    }
+   ]
+  },
+  {
+   "text": "Chenille.",
+   "start": 7.69,
+   "end": 8.18,
+   "method": "syllable-estimate",
+   "words": [
+    {
+     "w": "Chenille.",
+     "start": 7.69,
+     "end": 8.18
+    }
+   ]
+  },
+  {
+   "text": "Thick, soft, varsity style.",
+   "start": 8.71,
+   "end": 10.73,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Thick,",
+     "start": 8.71,
+     "end": 9.1
+    },
+    {
+     "w": "soft,",
+     "start": 9.1,
+     "end": 9.77
+    },
+    {
+     "w": "varsity",
+     "start": 9.77,
+     "end": 10.29
+    },
+    {
+     "w": "style.",
+     "start": 10.29,
+     "end": 10.73
+    }
+   ]
+  },
+  {
+   "text": "PVC.",
+   "start": 11.08,
+   "end": 11.76,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "PVC.",
+     "start": 11.08,
+     "end": 11.76
+    }
+   ]
+  },
+  {
+   "text": "Rubber tough, built for the outdoors.",
+   "start": 12.16,
+   "end": 14.32,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Rubber",
+     "start": 12.16,
+     "end": 12.51
+    },
+    {
+     "w": "tough,",
+     "start": 12.51,
+     "end": 12.9
+    },
+    {
+     "w": "built",
+     "start": 12.9,
+     "end": 13.39
+    },
+    {
+     "w": "for",
+     "start": 13.39,
+     "end": 13.53
+    },
+    {
+     "w": "the",
+     "start": 13.53,
+     "end": 13.7
+    },
+    {
+     "w": "outdoors.",
+     "start": 13.7,
+     "end": 14.32
+    }
+   ]
+  },
+  {
+   "text": "Woven.",
+   "start": 14.65,
+   "end": 15.06,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Woven.",
+     "start": 14.65,
+     "end": 15.06
+    }
+   ]
+  },
+  {
+   "text": "Fine detail,",
+   "start": 15.55,
+   "end": 16.38,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Fine",
+     "start": 15.55,
+     "end": 15.85
+    },
+    {
+     "w": "detail,",
+     "start": 15.85,
+     "end": 16.38
+    }
+   ]
+  },
+  {
+   "text": "crisp small text.",
+   "start": 16.56,
+   "end": 17.81,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "crisp",
+     "start": 16.56,
+     "end": 16.98
+    },
+    {
+     "w": "small",
+     "start": 16.98,
+     "end": 17.34
+    },
+    {
+     "w": "text.",
+     "start": 17.34,
+     "end": 17.81
+    }
+   ]
+  },
+  {
+   "text": "Leather.",
+   "start": 18.14,
+   "end": 18.61,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Leather.",
+     "start": 18.14,
+     "end": 18.59
+    }
+   ]
+  },
+  {
+   "text": "Premium,",
+   "start": 18.97,
+   "end": 19.52,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Premium,",
+     "start": 18.97,
+     "end": 19.52
+    }
+   ]
+  },
+  {
+   "text": "made to last.",
+   "start": 19.71,
+   "end": 20.68,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "made",
+     "start": 19.71,
+     "end": 20.02
+    },
+    {
+     "w": "to",
+     "start": 20.02,
+     "end": 20.13
+    },
+    {
+     "w": "last.",
+     "start": 20.13,
+     "end": 20.68
+    }
+   ]
+  },
+  {
+   "text": "Printed.",
+   "start": 21.0,
+   "end": 21.44,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Printed.",
+     "start": 21.0,
+     "end": 21.44
+    }
+   ]
+  },
+  {
+   "text": "Full color,",
+   "start": 21.81,
+   "end": 22.5,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Full",
+     "start": 21.81,
+     "end": 22.05
+    },
+    {
+     "w": "color,",
+     "start": 22.05,
+     "end": 22.5
+    }
+   ]
+  },
+  {
+   "text": "every shade.",
+   "start": 22.72,
+   "end": 23.5,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "every",
+     "start": 22.72,
+     "end": 23.05
+    },
+    {
+     "w": "shade.",
+     "start": 23.05,
+     "end": 23.5
+    }
+   ]
+  },
+  {
+   "text": "Hats, jackets, bags, uniforms.",
+   "start": 23.85,
+   "end": 26.5,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Hats,",
+     "start": 23.85,
+     "end": 24.4
+    },
+    {
+     "w": "jackets,",
+     "start": 24.4,
+     "end": 25.04
+    },
+    {
+     "w": "bags,",
+     "start": 25.04,
+     "end": 25.73
+    },
+    {
+     "w": "uniforms.",
+     "start": 25.73,
+     "end": 26.5
+    }
+   ]
+  },
+  {
+   "text": "Your team,",
+   "start": 26.84,
+   "end": 27.46,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Your",
+     "start": 26.84,
+     "end": 27.06
+    },
+    {
+     "w": "team,",
+     "start": 27.06,
+     "end": 27.46
+    }
+   ]
+  },
+  {
+   "text": "your brand, your crew.",
+   "start": 27.66,
+   "end": 29.3,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "your",
+     "start": 27.66,
+     "end": 27.89
+    },
+    {
+     "w": "brand,",
+     "start": 27.89,
+     "end": 28.52
+    },
+    {
+     "w": "your",
+     "start": 28.52,
+     "end": 28.84
+    },
+    {
+     "w": "crew.",
+     "start": 28.84,
+     "end": 29.3
+    }
+   ]
+  },
+  {
+   "text": "Here's how it works.",
+   "start": 29.7,
+   "end": 30.53,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Here's",
+     "start": 29.7,
+     "end": 29.9
+    },
+    {
+     "w": "how",
+     "start": 29.9,
+     "end": 30.06
+    },
+    {
+     "w": "it",
+     "start": 30.06,
+     "end": 30.12
+    },
+    {
+     "w": "works.",
+     "start": 30.12,
+     "end": 30.53
+    }
+   ]
+  },
+  {
+   "text": "Pick your patch type.",
+   "start": 30.94,
+   "end": 31.82,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Pick",
+     "start": 30.94,
+     "end": 31.1
+    },
+    {
+     "w": "your",
+     "start": 31.1,
+     "end": 31.21
+    },
+    {
+     "w": "patch",
+     "start": 31.21,
+     "end": 31.54
+    },
+    {
+     "w": "type.",
+     "start": 31.54,
+     "end": 31.82
+    }
+   ]
+  },
+  {
+   "text": "Choose your quantity.",
+   "start": 32.08,
+   "end": 32.93,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Choose",
+     "start": 32.08,
+     "end": 32.3
+    },
+    {
+     "w": "your",
+     "start": 32.3,
+     "end": 32.4
+    },
+    {
+     "w": "quantity.",
+     "start": 32.4,
+     "end": 32.93
+    }
+   ]
+  },
+  {
+   "text": "Upload your artwork.",
+   "start": 33.17,
+   "end": 34.19,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Upload",
+     "start": 33.17,
+     "end": 33.54
+    },
+    {
+     "w": "your",
+     "start": 33.54,
+     "end": 33.69
+    },
+    {
+     "w": "artwork.",
+     "start": 33.69,
+     "end": 34.19
+    }
+   ]
+  },
+  {
+   "text": "Get a free digital mockup in 24 hours.",
+   "start": 34.52,
+   "end": 37.16,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Get",
+     "start": 34.52,
+     "end": 34.61
+    },
+    {
+     "w": "a",
+     "start": 34.61,
+     "end": 34.67
+    },
+    {
+     "w": "free",
+     "start": 34.67,
+     "end": 35.06
+    },
+    {
+     "w": "digital",
+     "start": 35.06,
+     "end": 35.43
+    },
+    {
+     "w": "mockup",
+     "start": 35.43,
+     "end": 35.92
+    },
+    {
+     "w": "in",
+     "start": 35.92,
+     "end": 36.06
+    },
+    {
+     "w": "24",
+     "start": 36.06,
+     "end": 36.73
+    },
+    {
+     "w": "hours.",
+     "start": 36.73,
+     "end": 37.16
+    }
+   ]
+  },
+  {
+   "text": "Then see your real patch before we make the rest.",
+   "start": 37.44,
+   "end": 40.27,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Then",
+     "start": 37.44,
+     "end": 37.8
+    },
+    {
+     "w": "see",
+     "start": 37.8,
+     "end": 38.03
+    },
+    {
+     "w": "your",
+     "start": 38.03,
+     "end": 38.29
+    },
+    {
+     "w": "real",
+     "start": 38.29,
+     "end": 38.57
+    },
+    {
+     "w": "patch",
+     "start": 38.57,
+     "end": 38.93
+    },
+    {
+     "w": "before",
+     "start": 38.93,
+     "end": 39.44
+    },
+    {
+     "w": "we",
+     "start": 39.44,
+     "end": 39.57
+    },
+    {
+     "w": "make",
+     "start": 39.57,
+     "end": 39.77
+    },
+    {
+     "w": "the",
+     "start": 39.77,
+     "end": 39.84
+    },
+    {
+     "w": "rest.",
+     "start": 39.84,
+     "end": 40.27
+    }
+   ]
+  },
+  {
+   "text": "From just 25 pieces.",
+   "start": 40.61,
+   "end": 42.31,
+   "method": "syllable-estimate",
+   "words": [
+    {
+     "w": "From",
+     "start": 40.61,
+     "end": 40.77
+    },
+    {
+     "w": "just",
+     "start": 40.77,
+     "end": 41.0
+    },
+    {
+     "w": "25",
+     "start": 41.0,
+     "end": 41.79
+    },
+    {
+     "w": "pieces.",
+     "start": 41.79,
+     "end": 42.31
+    }
+   ]
+  },
+  {
+   "text": "Free artwork setup,",
+   "start": 42.62,
+   "end": 43.69,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Free",
+     "start": 42.62,
+     "end": 42.88
+    },
+    {
+     "w": "artwork",
+     "start": 42.88,
+     "end": 43.28
+    },
+    {
+     "w": "setup,",
+     "start": 43.28,
+     "end": 43.69
+    }
+   ]
+  },
+  {
+   "text": "free shipping to the lower 48.",
+   "start": 43.99,
+   "end": 45.8,
+   "method": "syllable-estimate",
+   "words": [
+    {
+     "w": "free",
+     "start": 43.99,
+     "end": 44.06
+    },
+    {
+     "w": "shipping",
+     "start": 44.06,
+     "end": 44.44
+    },
+    {
+     "w": "to",
+     "start": 44.44,
+     "end": 44.63
+    },
+    {
+     "w": "the",
+     "start": 44.63,
+     "end": 44.76
+    },
+    {
+     "w": "lower",
+     "start": 44.76,
+     "end": 45.22
+    },
+    {
+     "w": "48.",
+     "start": 45.22,
+     "end": 45.8
+    }
+   ]
+  },
+  {
+   "text": "Panther Patch.",
+   "start": 46.18,
+   "end": 46.96,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Panther",
+     "start": 46.18,
+     "end": 46.51
+    },
+    {
+     "w": "Patch.",
+     "start": 46.51,
+     "end": 46.96
+    }
+   ]
+  },
+  {
+   "text": "Get your free quote today!",
+   "start": 47.24,
+   "end": 48.54,
+   "method": "forced-alignment",
+   "words": [
+    {
+     "w": "Get",
+     "start": 47.24,
+     "end": 47.34
+    },
+    {
+     "w": "your",
+     "start": 47.34,
+     "end": 47.59
+    },
+    {
+     "w": "free",
+     "start": 47.59,
+     "end": 47.83
+    },
+    {
+     "w": "quote",
+     "start": 47.83,
+     "end": 48.1
+    },
+    {
+     "w": "today!",
+     "start": 48.1,
+     "end": 48.54
+    }
+   ]
+  }
+ ]
+}

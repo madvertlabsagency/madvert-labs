@@ -42,3 +42,37 @@ Only these clean phone-screen ranges are used, cropped `600:780:660:0` so the ex
 | 12.0–14.9 s | quantity |
 | 22.0–25.0 s | upload |
 | 34.0–36.5 s | "quote request is in" |
+
+# Panther Patch Meta ads — classic format (43 s + 20 s × Wolf / Bull / Tiger)
+
+`out/Panther-Patch-Meta-{Wolf,Bull,Tiger}{43,20}.mp4`. Engine: `src/pantherpatch/PpMetaAd.tsx`. Spec generator: `scripts/pp-meta-specs.py`.
+
+Each ad is built in the classic CPL / American Custom / FPP format, in this order:
+1. Hook on the patch footage.
+2. Every patch type on its own beat. The type photos are the client's own, from pantherpatch.com `/assets/types`, and the VO words pop up as chips.
+3. Hats / jackets / bags slams.
+4. The real desktop quote funnel in a browser frame.
+5. Offer slams: 25 pieces, free artwork setup, free shipping to the lower 48.
+6. End card.
+
+## Voiceovers
+- Supplied by the user: ElevenLabs "Mike Mills – Commercial Advertising".
+- Files: `assets/source/pantherpatch/audio/meta-{long,short}.mp3`.
+- Pauses are cut down to a breath with voBlocks: 0.05 s inside a sentence, 0.10 s between sentences.
+
+## Audio bed
+- Energetic daf at 128 bpm (`bedLevel` 0.8, duck 0.5), plus claps, unpitched vocal chops, doofs on each patch type, SFX and foley.
+- **No music.**
+
+## Funnel recording
+The recording is kept out of the repo, because later in it there are an email, a phone number and local files.
+
+Only these clean moments are used:
+
+| Range | Screen |
+|---|---|
+| 0.0–1.05 s | type grid |
+| 4.6–6.2 s | quantity |
+| 16.2–17.0 s | artwork uploaded (email field still empty) |
+| 7.0–8.4 s | "free Digital Mockup" panel |
+| 0.0–1.0 s | hero headline |

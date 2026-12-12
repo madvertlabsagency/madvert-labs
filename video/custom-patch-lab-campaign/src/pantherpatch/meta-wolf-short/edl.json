@@ -1,0 +1,53 @@
+{
+ "fps": 30,
+ "shots": [
+  {
+   "id": "s01",
+   "source": "w-hand.mp4",
+   "from": 112,
+   "frames": 32,
+   "srcIn": 0.3,
+   "srcOut": 2.2,
+   "trans": "cut",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s02",
+   "source": "w-cap.mp4",
+   "from": 144,
+   "frames": 18,
+   "srcIn": 0.3,
+   "srcOut": 2.2,
+   "trans": "punch",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s03",
+   "source": "w-jacket.mp4",
+   "from": 162,
+   "frames": 41,
+   "srcIn": 1.4,
+   "srcOut": 3.4,
+   "trans": "whip",
+   "interp": false,
+   "y": 90,
+   "scale": 1.1
+  },
+  {
+   "id": "s04",
+   "source": "w-bag.mp4",
+   "from": 381,
+   "frames": 48,
+   "srcIn": 3.4,
+   "srcOut": 7.0,
+   "trans": "impact",
+   "interp": false,
+   "y": 60,
+   "scale": 1.07
+  }
+ ]
+}

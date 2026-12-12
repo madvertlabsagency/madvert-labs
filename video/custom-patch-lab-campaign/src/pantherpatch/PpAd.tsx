@@ -15,19 +15,19 @@ import {CPL_THEME, Themed, type Theme} from '../shared/theme';
 import {ShotLayer, segPath, type Trans} from '../markhor/commercial';
 import {BrandProvider, Headline, Line, type Brand, type Word} from '../markhor/hyper';
 
-const INK = '#0A0A0B';
-const INK2 = '#1B1C1F';
-const VOLT = '#E3FF15';
-const TEAL = '#0D9488';
-const TEAL_D = '#0F766E';
-const WHITE = '#FFFFFF';
+export const INK = '#0A0A0B';
+export const INK2 = '#1B1C1F';
+export const VOLT = '#E3FF15';
+export const TEAL = '#0D9488';
+export const TEAL_D = '#0F766E';
+export const WHITE = '#FFFFFF';
 const LOGO = 'brand/pp-logo.webp'; // 512 x 512 tile, from pantherpatch.com
 const URL = 'pantherpatch.com';
-const FONT = 'Outfit, Inter, Arial, sans-serif';
-const STRIP = `linear-gradient(100deg, ${TEAL} 0%, ${TEAL_D} 100%)`;
-const VSTRIP = `linear-gradient(100deg, ${VOLT} 0%, #D2EE00 100%)`;
+export const FONT = 'Outfit, Inter, Arial, sans-serif';
+export const STRIP = `linear-gradient(100deg, ${TEAL} 0%, ${TEAL_D} 100%)`;
+export const VSTRIP = `linear-gradient(100deg, ${VOLT} 0%, #D2EE00 100%)`;
 /** shared components: `navy` = dark type colour, `cyan` = accent. */
-const PP_BRAND: Brand = {
+export const PP_BRAND: Brand = {
   c: {navy: INK, royal: TEAL, cyan: VOLT, white: WHITE, light: '#F6F7F4', deep: INK},
   font: FONT,
   weight: 800,
@@ -41,7 +41,7 @@ const PP_BRAND: Brand = {
   domain: URL,
   motif: 'strip',
 };
-const THEME: Theme = {
+export const THEME: Theme = {
   ...CPL_THEME,
   base: INK,
   tint: 'none',
@@ -50,7 +50,7 @@ const THEME: Theme = {
 };
 
 /** Dark field: ink with a soft volt glow and a teal light streak (the site's dark sections). */
-const DarkField: React.FC = () => {
+export const DarkField: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{background: `radial-gradient(90% 55% at 50% 30%, ${INK2} 0%, ${INK} 70%)`, overflow: 'hidden'}}>
@@ -63,16 +63,16 @@ const DarkField: React.FC = () => {
 
 /* ------------------------------------------------------------------ spec */
 
-type Shot = {id: string; from: number; frames: number; trans: Trans; scale?: number; y?: number; drift?: [number, number]; origin?: {x: number; y: number}};
-type W = {t: string; at: number; hi?: boolean};
-type Text =
+export type Shot = {id: string; from: number; frames: number; trans: Trans; scale?: number; y?: number; drift?: [number, number]; origin?: {x: number; y: number}};
+export type W = {t: string; at: number; hi?: boolean};
+export type Text =
   | {type: 'head'; from: number; to: number; top: number; size: number; lines: W[][]}
   | {type: 'slam'; from: number; to: number; text: string; size: number; top: number; sub?: string | null}
   | {type: 'label'; from: number; to: number; text: string};
-type VoWord = {w: string; start: number; end: number};
-type VoPhrase = {start: number; end: number; words: VoWord[]};
+export type VoWord = {w: string; start: number; end: number};
+export type VoPhrase = {start: number; end: number; words: VoWord[]};
 type Desk = {id: string; from: number; frames: number; step: number; title: string; zoom?: [number, number]};
-type Card = {from: number; lines: [string, number, boolean?][][]; cta: string; ctaAt: number; urlAt: number; size?: number};
+export type Card = {from: number; lines: [string, number, boolean?][][]; cta: string; ctaAt: number; urlAt: number; size?: number};
 export type PpSpec = {
   durationInFrames: number;
   voFile: string;
@@ -88,7 +88,7 @@ export type PpSpec = {
 /* ------------------------------------------------------------------ pieces */
 
 /** Wipe: the next panel sweeps in behind a volt bar. Local frames. */
-const Wipe: React.FC<{children: React.ReactNode; dur?: number}> = ({children, dur = 8}) => {
+export const Wipe: React.FC<{children: React.ReactNode; dur?: number}> = ({children, dur = 8}) => {
   const f = useCurrentFrame();
   const p = prog(f, 0, dur, easeInOut);
   return (
@@ -99,7 +99,7 @@ const Wipe: React.FC<{children: React.ReactNode; dur?: number}> = ({children, du
   );
 };
 
-const Slam: React.FC<{text: string; size: number; top: number; sub?: string | null; len: number}> = ({text, size, top, sub, len}) => {
+export const Slam: React.FC<{text: string; size: number; top: number; sub?: string | null; len: number}> = ({text, size, top, sub, len}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const s = spring({frame: f, fps, config: {damping: 11, stiffness: 320, mass: 0.55}});
@@ -116,7 +116,7 @@ const Slam: React.FC<{text: string; size: number; top: number; sub?: string | nu
 };
 
 /** Ink label with a volt bar (the site's dark chips). */
-const TopLabel: React.FC<{text: string; len: number}> = ({text, len}) => {
+export const TopLabel: React.FC<{text: string; len: number}> = ({text, len}) => {
   const f = useCurrentFrame();
   const p = prog(f, 0, 7, easeOut);
   const q = prog(f, len - 4, 4, easeIn);
@@ -131,7 +131,7 @@ const TopLabel: React.FC<{text: string; len: number}> = ({text, len}) => {
 };
 
 /** Word-synced captions: ink plate, white words, current word volt. */
-const Captions: React.FC<{phrases: VoPhrase[]; off: [number, number][]; top: number; low: [number, number][]; lowTop: number}> = ({phrases, off, top, low, lowTop}) => {
+export const Captions: React.FC<{phrases: VoPhrase[]; off: [number, number][]; top: number; low: [number, number][]; lowTop: number}> = ({phrases, off, top, low, lowTop}) => {
   const f = useCurrentFrame();
   const t = f / 30;
   if (off.some(([a, b]) => f >= a && f < b)) return null;
@@ -161,7 +161,7 @@ const Captions: React.FC<{phrases: VoPhrase[]; off: [number, number][]; top: num
 };
 
 /** The client's P tile (unaltered) + typeset wordmark, as in their site header. */
-const Logo: React.FC<{at: number; top: number; tile?: number}> = ({at, top, tile = 190}) => {
+export const Logo: React.FC<{at: number; top: number; tile?: number}> = ({at, top, tile = 190}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const s = spring({frame: f - at, fps, config: {damping: 15, stiffness: 150, mass: 0.8}});
@@ -187,7 +187,7 @@ const Logo: React.FC<{at: number; top: number; tile?: number}> = ({at, top, tile
 };
 
 /** The site's volt button: ink text + ink arrow box. */
-const VoltPill: React.FC<{at: number; text: string; top: number; size?: number}> = ({at, text, top, size = 54}) => {
+export const VoltPill: React.FC<{at: number; text: string; top: number; size?: number}> = ({at, text, top, size = 54}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const s = spring({frame: f - at, fps, config: {damping: 14, stiffness: 200, mass: 0.7}});
@@ -272,7 +272,7 @@ const PhoneBlock: React.FC<{items: Desk[]; start: number; dir: string}> = ({item
   );
 };
 
-const EndCard: React.FC<{card: Card}> = ({card}) => {
+export const EndCard: React.FC<{card: Card}> = ({card}) => {
   const f = useCurrentFrame();
   const url = prog(f, card.urlAt, 12, easeOut);
   return (
@@ -292,7 +292,7 @@ const EndCard: React.FC<{card: Card}> = ({card}) => {
   );
 };
 
-const FlashShake: React.FC<{flashes: number[]; shakes: number[]; children: React.ReactNode}> = ({flashes, shakes, children}) => {
+export const FlashShake: React.FC<{flashes: number[]; shakes: number[]; children: React.ReactNode}> = ({flashes, shakes, children}) => {
   const f = useCurrentFrame();
   const sh = shakes.reduce((a, s) => a + (f >= s && f < s + 9 ? 1 - (f - s) / 9 : 0), 0);
   const dx = Math.sin(f * 2.3) * 14 * sh;

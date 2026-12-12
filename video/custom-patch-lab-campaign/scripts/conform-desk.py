@@ -21,7 +21,7 @@ crop = spec.get('deskCrop', '1040:794:250:0')
 for w in spec['desk']:
     speed = (w['srcOut'] - w['srcIn']) / (w['frames'] / 30)
     vf = (f"trim=start={w['srcIn']:.3f}:end={w['srcOut'] + 0.3:.3f},setpts=(PTS-STARTPTS)/{speed:.5f},fps=30,"
-          f"crop={crop},tpad=stop_mode=clone:stop_duration=0.5,format=yuv420p")
+          f"crop={w.get('crop', crop)},tpad=stop_mode=clone:stop_duration=0.5,format=yuv420p")
     dst = out / f"{w['id']}.mp4"
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(src), '-an', '-vf', vf, '-frames:v', str(w['frames']), '-r', '30',
                     '-c:v', 'libx264', '-preset', 'slow', '-crf', '14', '-g', '15', str(dst)], check=True)
