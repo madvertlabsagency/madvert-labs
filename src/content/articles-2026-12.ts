@@ -781,6 +781,308 @@ export const december2026Articles: Article[] = [
     }
   },
   {
+    "slug": "email-migration-suppression-sign-off",
+    "title": "How Do You Check an Email Agency Has Preserved Unsubscribes?",
+    "metaTitle": "Email Platform Migration: Suppression and Audience Sign-Off",
+    "description": "Reconcile eligible subscribers, unsubscribes and unknown records before approving a platform switch. Test the migration without mailing real customers.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Email marketing",
+    "author": "organization",
+    "datePublished": "2026-12-13",
+    "dateModified": "2026-12-13",
+    "cover": {
+      "src": "/images/insights/email-migration-suppression-sign-off.webp",
+      "alt": "Envelopes sorted into two trays with one envelope set aside."
+    },
+    "answer": [
+      "Before an agency activates campaigns on a new platform, ask for a reconciliation of who can receive marketing email. A successful file import tells you how many rows arrived. The audience preview and suppression records tell you who could actually be sent the next campaign."
+    ],
+    "sections": [
+      {
+        "id": "scope",
+        "label": "Migration brief",
+        "title": "Ask for the records the subscriber export leaves out",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A retailer may have a newsletter list, a separate purchaser file and a suppression export. The same address can appear in all three. Have the agency map the source, timestamp, channel and reason for each status. A sale in the shop does not, by itself, explain whether the customer requested the newsletter."
+          },
+          {
+            "type": "p",
+            "text": "Keep the old sending configuration available for inspection while the new platform is being tested. Agree which platform sends each live flow during the overlap. Record the cutover time and capture unsubscribes received after the first export so nobody falls through the gap."
+          }
+        ]
+      },
+      {
+        "id": "example",
+        "label": "Worked example",
+        "title": "Reconcile unique addresses before judging the agency’s totals",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose 5,200 exported rows collapse to 5,000 unique addresses. After resolving overlaps and checking dates, the team documents 3,900 currently opted-in addresses, 650 unsubscribed, 150 undeliverable and 300 with unknown status. These are mutually exclusive groups in this example. The largest eligible marketing audience is 3,900 before campaign-specific exclusions."
+          },
+          {
+            "type": "p",
+            "text": "If a draft campaign shows 4,200 recipients, the 300-address difference is a lead to investigate. Compare the underlying sets: a matching count can still hide different people. Require a redacted exception report and keep unresolved records outside the active marketing audience. Klaviyo documents separate handling for existing subscribers and unsubscribes."
+          }
+        ]
+      },
+      {
+        "id": "acceptance",
+        "label": "Acceptance test",
+        "title": "Try a late unsubscribe before the first send",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Use client-controlled test addresses for an active subscriber, an unsubscribed customer and an address with unknown status. After the initial import, unsubscribe another test subscriber in the old system. Run the final update. Inspect a draft campaign audience and relevant flow eligibility without sending it to customers."
+          },
+          {
+            "type": "p",
+            "text": "Accept the transfer when the intended active record is eligible, the excluded test records remain excluded, and the late change has arrived. Keep source exports private, return a summary with counts and reasons, and assign one owner to disable overlapping sends at cutover."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should we delete excluded profiles to make the totals match?",
+        "a": "Keep the exclusion evidence needed for the migration. Deleting a profile and then importing it again can obscure the reason it was excluded."
+      },
+      {
+        "q": "What if two systems disagree about an address?",
+        "a": "Ask for the underlying events, channel and timestamps. Keep it out of marketing sends until the owner can establish its current status."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/digital-marketing",
+        "anchor": "Digital marketing services",
+        "note": "Scope an email platform handover."
+      },
+      {
+        "href": "/insights/seo-audit-deliverables",
+        "anchor": "Audit deliverables",
+        "note": "Use repeatable acceptance tests when commissioning agency work."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Migrate existing email subscribers and unsubscribes",
+        "publisher": "Klaviyo Help Center",
+        "url": "https://help.klaviyo.com/hc/en-us/articles/115005078487"
+      },
+      {
+        "title": "Migrate from another email service provider",
+        "publisher": "Klaviyo Help Center",
+        "url": "https://help.klaviyo.com/hc/en-us/articles/115005082767"
+      }
+    ],
+    "cta": {
+      "title": "Review an email migration brief",
+      "body": "Bring aggregate source counts, the proposed status mapping and the cutover plan.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "free-shipping-threshold-margin-pilot",
+    "title": "Should You Lower Your Store’s Free Shipping Threshold?",
+    "metaTitle": "Free Shipping Thresholds: Calculate the Cost Before a Pilot",
+    "description": "Model the subsidy on existing baskets and the contribution needed from extra orders. Check zones, discounts and delivered orders before approving a test.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Ecommerce",
+    "author": "organization",
+    "datePublished": "2026-12-13",
+    "dateModified": "2026-12-13",
+    "cover": {
+      "src": "/images/insights/free-shipping-threshold-margin-pilot.webp",
+      "alt": "A kraft box of folded linen on a parcel scale."
+    },
+    "answer": [
+      "Start with orders that already land between the old and proposed thresholds. Those buyers may receive a shipping discount even if their behaviour stays exactly the same. Ask your performance agency to price that cost before presenting an expected lift in conversion."
+    ],
+    "sections": [
+      {
+        "id": "inputs",
+        "label": "Baseline",
+        "title": "Find the baskets that will change price at checkout",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For a proposed reduction from PKR 5,000 to PKR 4,000, group delivered orders below PKR 4,000, from PKR 4,000 up to but excluding PKR 5,000, and at or above PKR 5,000. Calculate merchandise value on the same basis the checkout uses. Mark discounted baskets and any regions with different delivery fees."
+          },
+          {
+            "type": "p",
+            "text": "Separate what the customer pays from what the courier charges. On an existing order, waiving a PKR 250 customer fee costs PKR 250 in foregone revenue if everything else stays constant. On a genuinely additional order the store must also cover fulfilment, payment costs and courier charges."
+          }
+        ]
+      },
+      {
+        "id": "example",
+        "label": "Worked example",
+        "title": "Count the extra delivered orders needed to break even",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Imagine 80 existing monthly orders in the affected band, each paying PKR 250 shipping. Giving those orders free delivery would forgo PKR 20,000. Suppose an additional delivered order contributes PKR 800 after merchandise cost, courier, fulfilment, payment costs and any added advertising. The pilot needs 25 additional delivered orders just to offset that PKR 20,000."
+          },
+          {
+            "type": "p",
+            "text": "There is a second risk. Some shoppers who previously added an item to reach PKR 5,000 may now stop at PKR 4,200. If ten baskets each lose PKR 300 of contribution, the hurdle rises to PKR 23,000, or 29 extra orders at PKR 800 each when rounded up. Both figures are planning scenarios. Record what customers actually do."
+          }
+        ]
+      },
+      {
+        "id": "decision",
+        "label": "Pilot",
+        "title": "Test the checkout boundary before buying more traffic",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In each relevant shipping zone, test a basket just below the threshold, at the threshold, and one that changes band after a discount. Check the cart message, final rate and order record. A banner that promises free delivery while checkout adds a charge invalidates the offer test."
+          },
+          {
+            "type": "p",
+            "text": "Keep media spend and promotions comparable where possible. Report contribution per eligible visitor alongside order count, basket mix and delivery outcomes. For cash on delivery, allow refusals and returns to mature. Decide whether to continue from the change in total contribution after the fulfilment window."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can average order value set the threshold on its own?",
+        "a": "Two stores can share the same average with very different numbers of baskets near the threshold. Inspect the distribution and contribution."
+      },
+      {
+        "q": "Should all delivery zones share the pilot?",
+        "a": "Include only zones where the courier economics and checkout configuration match the proposal. Cost out remote areas separately."
+      }
+    ],
+    "related": [
+      {
+        "href": "/industries/ecommerce",
+        "anchor": "Ecommerce growth systems",
+        "note": "Review checkout and delivery economics."
+      },
+      {
+        "href": "/insights/cod-performance-marketing-delivered-order-roas",
+        "anchor": "Delivered-order ROAS",
+        "note": "Reconcile cash-on-delivery outcomes."
+      }
+    ],
+    "sources": [
+      {
+        "title": "How to calculate shipping costs for your online store",
+        "publisher": "Shopify",
+        "url": "https://www.shopify.com/pk/blog/common-shipping-questions"
+      }
+    ],
+    "cta": {
+      "title": "Check a free shipping proposal",
+      "body": "Bring basket-value bands, current customer fees and delivered-order costs by zone.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "quote-form-error-recovery-acceptance",
+    "title": "Can a Buyer Correct a Quote Form Without Starting Again?",
+    "metaTitle": "Quote Form Error Recovery: A Buyer’s Acceptance Test",
+    "description": "Use keyboard and screen-reader checks to test a rejected quote request. Agree how an agency will preserve valid entries and confirm a successful retry.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Conversion optimisation",
+    "author": "organization",
+    "datePublished": "2026-12-13",
+    "dateModified": "2026-12-13",
+    "cover": {
+      "src": "/images/insights/quote-form-error-recovery-acceptance.webp",
+      "alt": "Keyboard and a blank form on a blue work surface."
+    },
+    "answer": [
+      "Before signing off a new enquiry form, deliberately submit a near-complete request with one mistake. The buyer should be able to identify the field, understand the correction, keep their valid entries and finish the request using a keyboard. Test the rejected submission as carefully as the successful one."
+    ],
+    "sections": [
+      {
+        "id": "script",
+        "label": "Test case",
+        "title": "Give two reviewers the same believable request",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Use staging with a test destination. Fill in company, quantity, delivery city and project description. Enter a malformed email address and submit. Record which field receives focus, what message is visible and what a screen reader announces. Then correct the address without using a mouse. The buyer needs the error identified in words; a red outline alone gives too little information."
+          },
+          {
+            "type": "p",
+            "text": "Repeat with an error returned by the server after the browser accepts the inputs, such as a quantity outside the quoting range. Check that the supplier names the constraint and preserves unrelated fields. Where a browser requires an attachment to be selected again, explain the next action and retain the rest of the request."
+          }
+        ]
+      },
+      {
+        "id": "example",
+        "label": "Worked example",
+        "title": "Measure time lost before calling it a lead loss",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose 45 of 300 monthly starts encounter an error. Watching five representative staging tests shows retyping takes about two minutes when the form resets. If all 45 real error encounters had that same cost and each represented one visitor, the burden would be about 90 visitor-minutes. This is a workload estimate. It cannot establish that 45 leads were lost."
+          },
+          {
+            "type": "p",
+            "text": "To value a fix, count unique starts, encounters, successful corrections and accepted requests under one definition. For example, 27 accepted requests after 45 distinct visitors hit an error gives a 60% observed recovery rate. Investigate the other 18 without assigning each one the value of a sale. Keep personal form contents out of the analytics events."
+          }
+        ]
+      },
+      {
+        "id": "handover",
+        "label": "Sign-off",
+        "title": "Require a recorded retry and one downstream receipt",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Have the agency return a short recording or written test log for keyboard-only and screen-reader paths on the supported devices. For each error, include the trigger, notification, retained values and final result. W3C’s forms guidance covers both communicating errors and confirming successful completion."
+          },
+          {
+            "type": "p",
+            "text": "After the correction, verify one test reference reaches the designated test endpoint and exactly one success message is presented. A failed first attempt should not count as a successful enquiry. Give the owner the same test script to rerun when validation rules or field labels change."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does an automated accessibility score complete this test?",
+        "a": "Use it to find possible defects. A person still needs to attempt the correction and verify the question, message and focus order make sense together."
+      },
+      {
+        "q": "Should every validation error be counted as abandonment?",
+        "a": "An error followed by a successful submission is a recovered journey. Compare unique starts with accepted submissions before estimating abandonment."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/b2b-lead-generation",
+        "anchor": "B2B lead generation",
+        "note": "Scope the buyer’s request journey."
+      },
+      {
+        "href": "/insights/white-label-lead-generation-handoff",
+        "anchor": "Lead handoff",
+        "note": "Agree what qualifies as an accepted request."
+      }
+    ],
+    "sources": [
+      {
+        "title": "User notification in forms",
+        "publisher": "W3C Web Accessibility Initiative",
+        "url": "https://www.w3.org/WAI/tutorials/forms/notifications/"
+      }
+    ],
+    "cta": {
+      "title": "Test a quote form before launch",
+      "body": "Bring a staging link, the required fields and an example of a request sales would accept.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
     "slug": "website-migration-seo-sign-off",
     "title": "What should your SEO agency sign off before a website migration?",
     "metaTitle": "Website Migration SEO Sign-Off Checklist",
