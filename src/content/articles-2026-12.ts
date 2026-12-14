@@ -1464,6 +1464,303 @@ export const december2026Articles: Article[] = [
     }
   },
   {
+    "slug": "store-search-zero-results-pilot",
+    "title": "Should You Buy a Site Search Upgrade When Shoppers Find Nothing?",
+    "metaTitle": "Price a Store Search Repair Before Buying a New Search App",
+    "description": "Classify empty searches by stock, language and product data. Price a small repair against a search subscription and test it with actual buyer queries.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Ecommerce",
+    "author": "organization",
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "cover": {
+      "src": "/images/insights/store-search-zero-results-pilot.webp",
+      "alt": "A magnifying lens over cotton swatches and an empty slot in a sample drawer."
+    },
+    "answer": [
+      "Give the agency a sample of searches that returned no products and your catalogue for the same period. Pay first to establish which shoppers could have found something you actually sold. A new search engine cannot supply missing inventory."
+    ],
+    "sections": [
+      {
+        "id": "sample",
+        "label": "Diagnosis",
+        "title": "Use the exact words shoppers typed",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A Karachi textile shop might sell a throw under the title cotton blanket. A shopper typing sofa throw may be describing an existing item. Someone searching for an electric blanket wants a different product. Put the two searches in separate rows before discussing an app or rewriting hundreds of titles."
+          },
+          {
+            "type": "p",
+            "text": "Ask the merchandiser to name an acceptable result for each query, including material, size and stock constraints. Reproduce it on the actual storefront in the original language and market. Check whether an active filter, an unpublished variant or incomplete product data caused the empty page. Shopify’s Search & Discovery reports can help identify queries worth replaying."
+          }
+        ]
+      },
+      {
+        "id": "numbers",
+        "label": "Worked example",
+        "title": "Calculate what a fix could reasonably cover",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose 1,000 recorded search occurrences include 180 empty results. A manual review finds 70 wording mismatches for stocked products, 50 missing catalogue attributes, 40 requests for products the shop does not carry and 20 unresolved cases. At most 120 of these occurrences have a known merchandising or matching fix. They are searches, not 120 lost orders."
+          },
+          {
+            "type": "p",
+            "text": "If a rules-and-data pilot costs PKR 30,000 and each additional delivered order contributes PKR 1,500, the pilot needs 20 incremental orders to pay back. Compare that with a PKR 8,000 monthly subscription plus PKR 12,000 setup: PKR 36,000 over three months, before any ongoing editing. Compare both options over the same period and include staff time."
+          }
+        ]
+      },
+      {
+        "id": "acceptance",
+        "label": "Pilot",
+        "title": "Keep a control list of searches already working",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Agree ten missed queries and ten existing successes with the store owner. In staging, run them on a phone and capture the first visible results, current availability and whether an appropriate product is reachable. A rule mapping every throw query to blankets could make throw pillow searches worse."
+          },
+          {
+            "type": "p",
+            "text": "After release, compare empty-result rates with the query mix and catalogue availability. Check clicks on appropriate products and delivered orders over an agreed window. Record who maintains the product attributes as stock changes. If the problem is mostly absent inventory, send the evidence to buying rather than commissioning search software."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should we hide all empty-result pages?",
+        "a": "Suggest genuinely relevant alternatives and preserve the shopper’s query. A list of unrelated products can disguise an empty result without helping the buyer."
+      },
+      {
+        "q": "Do repeated searches represent separate customers?",
+        "a": "A shopper can reformulate a query several times. Report search occurrences and unique searching sessions separately when available."
+      }
+    ],
+    "related": [
+      {
+        "href": "/industries/ecommerce",
+        "anchor": "Ecommerce growth systems",
+        "note": "Review the path from search to product."
+      },
+      {
+        "href": "/insights/ecommerce-seo-agency-category-page-pilot",
+        "anchor": "Category-page pilot",
+        "note": "Evaluate catalogue navigation alongside search."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Shopify Search & Discovery reports and analytics",
+        "publisher": "Shopify Help Center",
+        "url": "https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-analytics"
+      }
+    ],
+    "cta": {
+      "title": "Review a store search proposal",
+      "body": "Bring your empty-query export, a current product list and the agency’s proposed fee.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "ga4-refund-tracking-acceptance",
+    "title": "How Can You Tell Whether Your GA4 Setup Handles Partial Refunds?",
+    "metaTitle": "GA4 Refund Tracking: A Buyer’s Acceptance Test",
+    "description": "Match full and partial refunds to original transactions, check item quantities and prevent a retry from inflating refunds before approving a tracking project.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Measurement",
+    "author": "organization",
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "cover": {
+      "src": "/images/insights/ga4-refund-tracking-acceptance.webp",
+      "alt": "A folded shirt and a receipt in an open returns parcel."
+    },
+    "answer": [
+      "Ask the agency to trace an order with two different items from purchase through a partial refund. Match the event to the original transaction and check the refunded amount, currency and item quantity against the store record. Seeing a purchase in GA4 does not establish that returns reach it."
+    ],
+    "sections": [
+      {
+        "id": "scope",
+        "label": "Scope",
+        "title": "Define the event that releases a refund",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A customer opening a return request, a warehouse receiving a parcel and a merchant issuing a refund are three different moments. Choose the authoritative store status for money actually refunded. Document how exchanges, store credit, shipping adjustments and rejected requests enter your own reconciliation."
+          },
+          {
+            "type": "p",
+            "text": "Google’s ecommerce guidance uses a refund event with the transaction ID of the original purchase. For item-level reporting, supply the refunded item details. Ask the agency where that event originates if staff issue a refund days later while the customer is offline. A confirmation-page tag alone cannot observe an action taken later in the merchant’s back office."
+          }
+        ]
+      },
+      {
+        "id": "ledger",
+        "label": "Worked example",
+        "title": "Give finance a transaction it can calculate by hand",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In a test environment, order A contains two shirts at PKR 3,000 each and one belt at PKR 2,000. Assume no tax, delivery charge or discount. Purchase merchandise value is PKR 8,000. Returning one shirt yields a PKR 3,000 refund, quantity one, under order A. Retained merchandise value is PKR 5,000."
+          },
+          {
+            "type": "p",
+            "text": "If the belt is refunded a week later, the second adjustment is PKR 2,000 under the same purchase ID. Cumulative refunds become PKR 5,000. Retained value becomes PKR 3,000. Replaying the first store notification should leave those amounts unchanged. The implementation needs to distinguish a retry of one refund from a second legitimate refund on the same order."
+          }
+        ]
+      },
+      {
+        "id": "handover",
+        "label": "Acceptance",
+        "title": "Inspect both the event and the processed report",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Require a test record for a full refund, partial refund, second partial refund and retry. Record the store adjustment reference, time, original order ID, item, currency and amount without including customer details. Verify in a test property, then inspect the processed report after it becomes available."
+          },
+          {
+            "type": "p",
+            "text": "Reconcile using the same date basis. December refunds for November purchases belong in a refund-date report for December but change the retained value of the November order cohort. State which question the dashboard answers before using it to judge agency performance."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should a return request trigger a refund event?",
+        "a": "Use the merchant’s documented refund decision or money movement. Pending requests may be denied or exchanged."
+      },
+      {
+        "q": "Can an order ID alone prevent duplicate refunds?",
+        "a": "Multiple legitimate refunds can refer to one order. The sending system needs to recognise each adjustment and its retries."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/performance-marketing",
+        "anchor": "Performance marketing",
+        "note": "Define revenue used in campaign decisions."
+      },
+      {
+        "href": "/insights/cod-performance-marketing-delivered-order-roas",
+        "anchor": "Delivered-order ROAS",
+        "note": "Reconcile order outcomes before comparing returns."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Measure ecommerce, including refunds",
+        "publisher": "Google Analytics for Developers",
+        "url": "https://developers.google.com/analytics/devguides/collection/ga4/ecommerce"
+      }
+    ],
+    "cta": {
+      "title": "Check a refund tracking proposal",
+      "body": "Bring a redacted example with two adjustments, the store’s status definitions and a sample report.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "google-ads-sitelink-destination-audit",
+    "title": "Which Sitelinks Should Your Google Ads Agency Run for Each Service?",
+    "metaTitle": "Google Ads Sitelinks: Audit Destinations Before Launch",
+    "description": "Check account-wide and service-specific sitelinks against real buyer tasks. Separate clicks on a sitelink from clicks elsewhere on the same ad.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Paid advertising",
+    "author": "organization",
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "cover": {
+      "src": "/images/insights/google-ads-sitelink-destination-audit.webp",
+      "alt": "Three brass arrows point toward separate teal doors in an architectural model."
+    },
+    "answer": [
+      "Ask the agency to match each sitelink to a task a buyer can complete on its destination page. Open the final URL on a phone. Check the service, location and promise in the link text against what the visitor actually finds."
+    ],
+    "sections": [
+      {
+        "id": "map",
+        "label": "Buying brief",
+        "title": "Map the promise all the way to the destination",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For a commercial interiors firm, Completed offices could open a relevant project gallery, Request a site survey could open its survey form, and Fit-out process could lead to a real delivery timeline. Three links to the homepage leave the buyer to repeat the navigation the ad appeared to offer."
+          },
+          {
+            "type": "p",
+            "text": "Check the scope of each association. Google supports sitelinks at several account levels. An account-wide residential portfolio may be a poor fit for a commercial-only campaign. Ask to see the eligible manual and automatically created assets where applicable. Record the actual association and destination rather than relying on an ad mock-up."
+          }
+        ]
+      },
+      {
+        "id": "sample",
+        "label": "Worked example",
+        "title": "Read the clicks against the correct denominator",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose ads showing a Site survey sitelink record 400 total clicks during a period. In this illustrative breakdown, 60 were on that link and 340 were elsewhere on the ads. Dividing six verified survey requests from those 60 link visits by 400 gives 1.5%, which answers a different question from the link-visit completion rate of 6 ÷ 60 = 10%."
+          },
+          {
+            "type": "p",
+            "text": "Ask the agency how it identified the 60 clicks and matched the six requests. A count of ad clicks when an asset appeared cannot establish the link’s individual traffic. A change in click rate also cannot establish incremental demand: the buyer might have used the headline in the absence of that sitelink."
+          }
+        ]
+      },
+      {
+        "id": "test",
+        "label": "Release check",
+        "title": "Test a temporary offer and a permanent service link separately",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For each destination, record the final page after redirects, mobile heading, expected action and owner. Follow the exact tracking URL with a test browser and confirm parameters survive any redirects. Check a form or phone destination in an approved test context. A successful page load alone will miss a gallery for the wrong service."
+          },
+          {
+            "type": "p",
+            "text": "If a seasonal survey offer expires Friday, agree the asset end date and what happens to its landing page afterwards. Keep evergreen service links independently maintained. In the monthly review, check destinations again whenever the client changes navigation, opens a branch or removes a service."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Will all approved sitelinks appear on every impression?",
+        "a": "Google determines which eligible assets to show. Agree to inspect eligibility, delivery and actual clicks separately."
+      },
+      {
+        "q": "Can we reuse a sitelink across campaigns?",
+        "a": "Yes, where the promise and destination fit the buyers in each campaign. Keep a named owner for shared content."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/google-ads",
+        "anchor": "Google Ads management",
+        "note": "Review Search campaign assets and destinations."
+      },
+      {
+        "href": "/insights/compare-google-ads-management-proposals",
+        "anchor": "Compare agency proposals",
+        "note": "Scope the work included in paid search management."
+      }
+    ],
+    "sources": [
+      {
+        "title": "About sitelink assets",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/2375416"
+      }
+    ],
+    "cta": {
+      "title": "Review your Search sitelinks",
+      "body": "Bring a campaign export, your service list and the pages intended for each buyer task.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
     "slug": "seo-agency-backlink-proposal",
     "title": "Should You Approve the Backlink Package in Your SEO Proposal?",
     "metaTitle": "How to Review an SEO Agency’s Backlink Package",
