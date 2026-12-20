@@ -2,6 +2,346 @@ import type { Article } from "./articles";
 
 export const december2026Articles: Article[] = [
   {
+    "slug": "second-location-google-business-profile",
+    "title": "Should Your Local SEO Agency Create a Second Google Business Profile?",
+    "metaTitle": "When a Second Business Location Qualifies for Google Maps",
+    "description": "Check a proposed branch against real staffing, customer access and service operations before paying an SEO agency to create or manage another Maps listing.",
+    "category": "SEO & AI search",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "cover": {
+      "src": "/images/insights/second-location-google-business-profile.webp",
+      "alt": "Street-facing design studio with a brass sign and a model house inside"
+    },
+    "answer": [
+      "Ask the person who runs the proposed branch what happens when a customer turns up during the published hours. Then ask the agency to identify the applicable Google eligibility rule. A second city in a sales plan is insufficient evidence for a second listing."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Location facts",
+        "title": "Start with the door a customer would use",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A Karachi interiors firm has a staffed design studio, a rented mailing address in Lahore and a team that travels to installation sites. These facts describe three different ways the business operates. Ask for the actual public name, address, signage, staffing hours, customer entrance and local contact route for each proposed profile."
+          },
+          {
+            "type": "p",
+            "text": "For a storefront, confirm customers can visit the business there. Google rules out a virtual office used only as a mailing address. A coworking location has additional conditions, including clear signage, customers received there and the business’s own staff present during opening hours. A receptionist employed by the building does not establish those facts."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Dispatch",
+        "title": "Check eligibility separately for a service-area operation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "If the business goes to customers and does not serve them at its base, review Google’s address-display rules before exposing the address. A service-area business with genuinely separate operating locations, service areas and staff may qualify for multiple profiles. Ask who works from each base and which jobs they serve. Sales coverage on a map cannot answer that question."
+          },
+          {
+            "type": "p",
+            "text": "Look for an existing listing or former branch name before commissioning creation. Record who manages it and whether its details are correct. An existing eligible profile may need access recovery or a correction rather than a second listing for the same operation."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Example",
+        "title": "Separate the quoted work by location",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative proposal: three profile setups at PKR 15,000 each, followed by PKR 5,000 per profile per month. The existing Karachi studio already has a managed profile. The Lahore address receives mail only. A new staffed showroom in Hyderabad receives visitors and has no existing listing. Subject to confirming the facts and Google verification, the scope contains one proposed new setup, one existing-profile review and one excluded address."
+          },
+          {
+            "type": "p",
+            "text": "Ask the provider to reprice those three lines. At the quoted unit rate the single setup is PKR 15,000. The review still needs its own scope. Ongoing management should state which locations receive updates, who confirms holiday hours and who answers branch-specific enquiries."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "label": "Handover",
+        "title": "Give the branch manager a practical sign-off",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Have the manager check the directions from the street, published hours, phone route and customer-facing name. Keep business-controlled access and document how future changes are approved. If a branch moves or closes, the person responsible for the premises should know who updates its listing."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can we create one profile for each city we serve?",
+        "a": "Review the operating facts and eligibility for each location. Serving customers in a city can support a service-area description without establishing a separate branch."
+      },
+      {
+        "q": "What if the address qualifies but verification is pending?",
+        "a": "Track setup, submission and verification as separate milestones. A request for verification is evidence of a pending step."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/seo",
+        "anchor": "SEO services",
+        "note": "Scope local search work by operating location."
+      },
+      {
+        "href": "/insights/local-seo-agency-service-area-brief",
+        "anchor": "Service-area brief",
+        "note": "Document where dispatch can fulfil work."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Guidelines for representing your business",
+        "publisher": "Google Business Profile Help",
+        "url": "https://support.google.com/business/answer/3038177"
+      },
+      {
+        "title": "Manage your service areas",
+        "publisher": "Google Business Profile Help",
+        "url": "https://support.google.com/business/answer/9157481"
+      }
+    ],
+    "cta": {
+      "title": "Review a proposed branch listing",
+      "body": "Bring the proposed locations, operating hours and any existing Maps listings.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "after-hours-search-ads-call-schedule",
+    "title": "Should Your Google Ads Agency Turn Off Search Ads After Hours?",
+    "metaTitle": "After-Hours Search Ads: Check Calls, Callbacks and Bookings",
+    "description": "Compare after-hours bookings and callback costs before changing your Search ad schedule. Separate call-asset hours from the hours your campaign can run.",
+    "category": "Paid advertising",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "cover": {
+      "src": "/images/insights/after-hours-search-ads-call-schedule.webp",
+      "alt": "Dark blue office telephone and an analogue clock at dusk"
+    },
+    "answer": [
+      "Separate buyers who need an immediate answer from buyers willing to book tomorrow. Compare what both groups cost to serve. You can limit when a call asset appears while keeping a useful online enquiry route available after closing."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Evidence",
+        "title": "Trace a missed call to its eventual outcome",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "An HVAC installer might receive an urgent breakdown call at 10 pm and a quotation request for a planned replacement five minutes later. The first customer may already have hired someone by morning. The second may prefer to submit photos overnight. Ask the agency and dispatcher to distinguish missed, returned, qualified and booked contacts across the same period."
+          },
+          {
+            "type": "p",
+            "text": "Use one identifier per enquiry where available, allow time for callbacks and report unknown outcomes. Count the booking once if a caller also submits a form. Confirm whether the account’s time zone matches the schedule used by the local team, especially when a Pakistan-based operator serves buyers overseas."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Controls",
+        "title": "Show two settings and the actual landing page",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A campaign ad schedule sets the times when its ads are eligible to show. A call asset has its own scheduling controls. Ask the agency to demonstrate the resulting combination for a weekday evening and a weekend. Switching off a call asset does not remove the phone number printed on a landing page."
+          },
+          {
+            "type": "p",
+            "text": "Read the page as a buyer after closing. If nobody answers until morning, show the response window and a form that can actually accept the request. If the offer promises emergency dispatch, route those campaigns only to a team that can deliver that service."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Worked example",
+        "title": "Include the cost of returning calls",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative staffed-hours spend of PKR 60,000 produces 12 booked jobs, or PKR 5,000 each before handling costs. Overnight spend of PKR 24,000 produces three bookings immediately and two more after callbacks. After PKR 3,000 in extra callback labour, the overnight cost is PKR 27,000 divided by five, or PKR 5,400 per booking. Looking only at the three immediate bookings would miss the value of the callback work."
+          },
+          {
+            "type": "p",
+            "text": "If the ceiling is PKR 6,000 per booking including incremental handling, that overnight group clears it. If just one callback booking materialises, the same cost divided by four is PKR 6,750. Apply consistent cost definitions, check cancellations and compare job margins before shifting spend."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "label": "Test",
+        "title": "Change one route and set a review date",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Choose a campaign, local-time window and outcome threshold. For planned work, test a truthful callback offer during the same overnight hours. For urgent work, test limiting exposure to covered shifts. Compare similar weekdays and record changes in weather, demand and staffing. A heatwave can swamp the effect of a scheduling change."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does a phone click mean a call was answered?",
+        "a": "A click shows an attempt to use the phone route. Use available call records and dispatch outcomes to establish whether a conversation or booking took place."
+      },
+      {
+        "q": "Should we exclude weekends if there were no same-day bookings?",
+        "a": "Check later callbacks, web enquiries, spend and the volume of observations. Some weekend buyers book during the following workweek."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/google-ads",
+        "anchor": "Google Ads management",
+        "note": "Review campaign schedules and commercial outcomes."
+      },
+      {
+        "href": "/insights/google-ads-primary-conversion-goal",
+        "anchor": "Choosing a conversion goal",
+        "note": "Identify which action informs campaign bidding."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Set up an ad schedule",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/6372656"
+      },
+      {
+        "title": "About call assets",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/2453991"
+      }
+    ],
+    "cta": {
+      "title": "Review an after-hours campaign",
+      "body": "Bring the campaign time zone, roster and an anonymised sample of calls, callbacks and completed bookings.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "exhibition-qr-code-qualified-enquiries",
+    "title": "Did Your Exhibition Booth Generate Enough Qualified Enquiries?",
+    "metaTitle": "How to Measure Exhibition Enquiries Before Rebooking",
+    "description": "Give booth materials distinct campaign links, reconcile walk-ups with form enquiries and calculate the cost per qualified opportunity before renewing a stand.",
+    "category": "Lead generation",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "cover": {
+      "src": "/images/insights/exhibition-qr-code-qualified-enquiries.webp",
+      "alt": "Exhibition table tent beside architectural finish samples"
+    },
+    "answer": [
+      "Before rebooking a stand, reconcile visits from booth materials, conversations staff recorded and enquiries sales accepted. A scan can start a conversation, but one visitor may scan several times and a serious buyer may never scan at all."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Before print",
+        "title": "Make the placement identifiable after the event",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "An interior fit-out firm is demonstrating finishes at a property expo. Put one tagged destination on the counter card and a second on the takeaway sample. Use the same source, medium and campaign convention for the event, with a different content value for each placement. For example, source property_expo, medium offline, campaign fitout_dec and content sample_card. Keep personal details out of campaign labels."
+          },
+          {
+            "type": "p",
+            "text": "Print a proof at its final size and scan it under booth-like light on two phones. Follow any redirect, check that the destination retains the intended parameters and submit a test request. Verify the campaign values in available analytics and the actual enquiry received by sales. Keep the printed URL usable for buyers who take samples back to their office."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "At the booth",
+        "title": "Give walk-up conversations an equally reliable record",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Ask staff for the few facts needed for a meaningful follow-up: company, project type, timing and the next action the buyer requested. Give the conversation a reference. A scan for a brochure and a scheduled discussion about a named project warrant different treatment. Agree how sales will recognise a qualified opportunity before reviewing the totals."
+          },
+          {
+            "type": "p",
+            "text": "GA4 campaign parameters can identify tagged traffic where measurement is available. They cannot identify every attendee or every conversation. A colleague may open a forwarded sample link days later. Attribute that visit to the material and keep physical attendance unconfirmed."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Worked example",
+        "title": "Reconcile overlap before dividing cost",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative event cost is PKR 240,000 including the stand, printing, travel and incremental staffing. Staff log 30 distinct conversations and the site receives 18 distinct enquiry submissions. Eight submissions came from people already in the staff log. Reconciliation gives 40 distinct contacts across the two routes. Sales accepts 12 project opportunities, leaving a cost of PKR 20,000 per accepted opportunity."
+          },
+          {
+            "type": "p",
+            "text": "If the firm wins three of the twelve at PKR 100,000 contribution each before exhibition costs, those jobs contribute PKR 300,000. Against the event cost, that leaves PKR 60,000 before other overhead. Record any pre-existing opportunities separately. A sale influenced at the booth and one first discovered there can both matter, but they answer different renewal questions."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "label": "Renewal",
+        "title": "Set the next decision against mature outcomes",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Report early enquiries after the event, then revisit the same group after a typical sales cycle. List unresolved deals and do not count their quoted value as earned contribution. If the sample cards generate few visits but several valuable projects, repeating that placement may be more attractive than buying a larger stand."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can the scan counter replace form and sales records?",
+        "a": "It counts activity at the code or link, depending on the provider. Repeat use, forwarded links and visitors who abandon the page prevent it from measuring unique qualified opportunities."
+      },
+      {
+        "q": "What if a buyer was already in our pipeline?",
+        "a": "Mark that account as pre-existing and record the next step the booth helped secure. Report influenced opportunities separately from new ones."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/b2b-lead-generation",
+        "anchor": "B2B lead generation",
+        "note": "Define the accounts and opportunities worth pursuing."
+      },
+      {
+        "href": "/insights/lead-generation-vs-qualified-lead-generation",
+        "anchor": "Qualified lead criteria",
+        "note": "Agree how sales will accept an enquiry."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Collect campaign data with custom URLs",
+        "publisher": "Google Analytics Help",
+        "url": "https://support.google.com/analytics/answer/10917952"
+      }
+    ],
+    "cta": {
+      "title": "Review an exhibition measurement plan",
+      "body": "Bring the booth materials, event cost breakdown and the questions sales uses to qualify a project.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
     "slug": "seo-audit-deliverables",
     "title": "What to Ask an SEO Audit Agency to Deliver",
     "metaTitle": "SEO Audit Deliverables for Business Owners",
@@ -2154,308 +2494,6 @@ export const december2026Articles: Article[] = [
     }
   },
   {
-    "slug": "guest-checkout-redesign-pilot",
-    "title": "Should You Pay for a Guest Checkout Redesign?",
-    "metaTitle": "Guest Checkout Redesign: A Buyer’s Pilot and Break-Even Test",
-    "description": "Compare a guest checkout pilot with a full redesign using completed orders, contribution and support workload. Set a threshold before approving the quote.",
-    "eyebrow": "Buyer’s guide",
-    "category": "Ecommerce",
-    "author": "organization",
-    "datePublished": "2026-12-10",
-    "dateModified": "2026-12-10",
-    "cover": {
-      "src": "/images/insights/guest-checkout-redesign-pilot.webp",
-      "alt": "A paper shopping bag, receipt and smartphone on a shop counter."
-    },
-    "answer": [
-      "Ask the agency to show a first-time shopper completing a purchase on your current mobile checkout. If account creation interrupts an ordinary retail purchase, price a limited guest-checkout test before funding a rebuild. Keep the payment methods, delivery terms and product offer comparable."
-    ],
-    "sections": [
-      {
-        "id": "journey",
-        "label": "Diagnosis",
-        "title": "Find the first point where a new shopper needs help",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Open a private browser on a phone, add an in-stock item and use an email address that has never bought from the store. Ask a colleague to finish unaided. Record where they look for a password, what they think the sign-in button does and whether they can find delivery costs. Repeat with a returning buyer. A saved login can hide the very problem a first-time visitor faces."
-          },
-          {
-            "type": "p",
-            "text": "Baymard’s checkout research describes offering account creation after order confirmation. Ask the agency to demonstrate that route using your store’s actual configuration. Confirm that a guest still receives an order number, delivery updates and a working route to support. Wholesale buyers who require negotiated prices or credit approval need a separate test."
-          }
-        ]
-      },
-      {
-        "id": "economics",
-        "label": "Worked example",
-        "title": "Calculate how many additional orders would pay for the change",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Suppose the pilot and implementation cost PKR 60,000. A delivered order contributes PKR 1,200 after product, payment and fulfilment costs. The change must generate 50 additional delivered orders to recover the fee. At 2,000 eligible first-time checkout starts per month, a one-month payback would require a 2.5 percentage-point lift in delivered orders per start."
-          },
-          {
-            "type": "p",
-            "text": "If the current rate is 20%, the one-month target is 22.5%. That calculation sets a commercial threshold. It does not predict the result or tell you how much traffic is enough for a reliable test. Ask for the test design, traffic requirement and decision date before spending the fee."
-          }
-        ]
-      },
-      {
-        "id": "acceptance",
-        "label": "Sign-off",
-        "title": "Give customer support a vote on the release",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Split eligible traffic consistently if your platform supports it. Count each shopper once under the agreed assignment, allow the return and delivery window to mature and show the denominators. Track duplicate orders, failed payments and support contacts about order status alongside the primary measure."
-          },
-          {
-            "type": "p",
-            "text": "Before paying the balance, ask a support agent to locate a guest order and handle an address correction using the normal identity checks. Keep a rollback path for checkout failures. Document any concurrent discount, stockout or delivery change that affects interpretation."
-          }
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What if the store already offers guest checkout?",
-        "a": "Test whether first-time shoppers recognise it. A label or placement change may be enough to justify a smaller quote."
-      },
-      {
-        "q": "Can we count placed cash-on-delivery orders immediately?",
-        "a": "Use placements for an early operational read and reconcile deliveries and cancellations before calculating payback."
-      }
-    ],
-    "related": [
-      {
-        "href": "/industries/ecommerce",
-        "anchor": "Ecommerce growth systems",
-        "note": "Review the purchase journey."
-      },
-      {
-        "href": "/insights/cod-performance-marketing-delivered-order-roas",
-        "anchor": "Delivered-order economics",
-        "note": "Reconcile orders through fulfilment."
-      }
-    ],
-    "sources": [
-      {
-        "title": "Save Account Creation for the Confirmation Step",
-        "publisher": "Baymard Institute",
-        "url": "https://baymard.com/research-articles/delayed-account-creation"
-      }
-    ],
-    "cta": {
-      "title": "Review the checkout pilot",
-      "body": "Bring a mobile checkout recording, contribution per delivered order and the proposed implementation fee.",
-      "label": "Book a Business Strategy Call"
-    }
-  },
-  {
-    "slug": "creator-promo-code-commission-rules",
-    "title": "Which Promo-Code Orders Should Earn a Creator Commission?",
-    "metaTitle": "Creator Promo Codes: Decide Which Orders Earn Commission",
-    "description": "Settle link and code conflicts, cancellations and coupon-site leakage before launch. Use an order-level example to calculate a defensible creator payout.",
-    "eyebrow": "Buyer’s guide",
-    "category": "Performance marketing",
-    "author": "organization",
-    "datePublished": "2026-12-10",
-    "dateModified": "2026-12-10",
-    "cover": {
-      "src": "/images/insights/creator-promo-code-commission-rules.webp",
-      "alt": "Two coloured coupon tickets beside a parcel tied with twine."
-    },
-    "answer": [
-      "Agree a commission rule before issuing the code. Specify what happens when one creator supplies the link, another supplies the code, or the code appears on a public coupon page. A code redemption is evidence of use. It cannot establish who originally introduced the buyer."
-    ],
-    "sections": [
-      {
-        "id": "terms",
-        "label": "Contract",
-        "title": "Choose a rule finance can apply to a single order",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Suppose a shopper clicks Sana’s link on Monday and enters Ali’s code at checkout on Tuesday. Link priority and code priority can both be implemented in some programmes, but they pay different people. Write one worked conflict into the brief. Check the actual tracking platform’s attribution settings against the agreement before launch."
-          },
-          {
-            "type": "p",
-            "text": "Define the commission base explicitly. A merchant might choose fulfilled merchandise revenue after discounts and returns, excluding delivery charges and tax. Specify the settlement date, eligible products, treatment of partial returns and whether existing customers qualify. Give the creator the same written rules that finance uses."
-          }
-        ]
-      },
-      {
-        "id": "ledger",
-        "label": "Worked example",
-        "title": "Reconcile the code report to the payout statement",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Consider four orders using one creator’s code, each with PKR 5,000 of merchandise after discount. Two are delivered without disputes. One is cancelled. The fourth is delivered after a different partner’s eligible click. Suppose the written rule gives that click priority, pays 8% on eligible merchandise and excludes cancellations."
-          },
-          {
-            "type": "p",
-            "text": "The creator’s code appears on PKR 20,000 of placed merchandise. The two eligible orders yield PKR 10,000 × 8% = PKR 800 payable to this creator. Record the other delivered order against the winning partner and the cancelled order against no payout. If one eligible order later receives a PKR 1,000 partial refund, the next statement needs a PKR 80 adjustment under that rule."
-          }
-        ]
-      },
-      {
-        "id": "dispute",
-        "label": "Exceptions",
-        "title": "Handle a leaked code without erasing legitimate work",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "A sudden rise in redemptions without tracked clicks could come from a spoken mention, a forwarded message or a coupon listing. Review the public listing, publication times and aggregate order patterns before changing anyone’s payout. Freeze disputed rows separately and pay undisputed rows on schedule."
-          },
-          {
-            "type": "p",
-            "text": "Test the rule with the agency using example orders before activation. Require a statement with a non-personal order reference, merchandise basis, partner credited, reason, adjustments and amount payable. Keep incremental lift as a separate research question; a correct payout proves that the contract was applied."
-          }
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Should code-only orders count?",
-        "a": "They can, if the written rule allows them. Agree how offline mentions, cross-device purchases and conflicting partner clicks are handled."
-      },
-      {
-        "q": "What if a creator asks for buyer contact details?",
-        "a": "A payout can usually be reviewed with order references, dates, values and reasons. Provide only what is necessary to resolve the dispute."
-      }
-    ],
-    "related": [
-      {
-        "href": "/services/performance-marketing",
-        "anchor": "Performance marketing",
-        "note": "Define attribution and reconciliation."
-      },
-      {
-        "href": "/insights/performance-agency-new-customer-commission",
-        "anchor": "New-customer commission terms",
-        "note": "Compare eligibility rules for performance fees."
-      }
-    ],
-    "sources": [
-      {
-        "title": "Promo Codes FAQ",
-        "publisher": "impact.com Help Center",
-        "url": "https://help.impact.com/brand/what-would-you-like-to-learn-about/platform-features/promo-codes/promo-codes-faq"
-      }
-    ],
-    "cta": {
-      "title": "Check a proposed creator agreement",
-      "body": "Bring the commission clause, example orders and the partner platform’s configured attribution rule.",
-      "label": "Book a Business Strategy Call"
-    }
-  },
-  {
-    "slug": "industrial-catalogue-pdf-acceptance",
-    "title": "How Should You Accept a Digital Product Catalogue from an Agency?",
-    "metaTitle": "Industrial PDF Catalogue: A Procurement Acceptance Test",
-    "description": "Test part-number search, specification reading order and quote links on a sample spread before approving a full industrial catalogue redesign.",
-    "eyebrow": "Buyer’s guide",
-    "category": "Creative production",
-    "author": "organization",
-    "datePublished": "2026-12-10",
-    "dateModified": "2026-12-10",
-    "cover": {
-      "src": "/images/insights/industrial-catalogue-pdf-acceptance.webp",
-      "alt": "An open illustrated parts catalogue with a machined metal flange on the workbench."
-    },
-    "answer": [
-      "Send the designer a difficult product spread and ask a buyer to find one exact part, read its dimensions and request a quote. Make those three tasks the pilot deliverable. A print proof alone cannot show what happens when procurement opens the downloaded file on a phone."
-    ],
-    "sections": [
-      {
-        "id": "pilot",
-        "label": "Brief",
-        "title": "Start with the page a salesperson has to explain",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Choose two visually similar parts whose specifications differ in one important way. Supply approved part numbers, units, drawings and the destination for enquiries. Mark the authoritative data source and who signs off engineering changes. If the job includes both print and download editions, specify a press-ready file and a separate screen-tested file."
-          },
-          {
-            "type": "p",
-            "text": "A scan can look sharp and still contain no searchable text. W3C describes using optical character recognition to create text from scans, then checking the result. In a parts catalogue, a zero substituted for the letter O can direct a buyer to the wrong item. Compare copied codes character by character with your product register."
-          }
-        ]
-      },
-      {
-        "id": "sample",
-        "label": "Worked example",
-        "title": "Use a two-part test with a known correct answer",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "For an illustrative pump catalogue, PX-108-A fits a 40 mm inlet and PX-108-B fits a 50 mm inlet. Ask a colleague unfamiliar with the range to find PX-108-B in the downloaded file, copy the code into an email draft and report its inlet size. Then have a second reviewer read the table with a screen reader. A code found on the page can still be paired with the wrong dimension if the reading order skips across columns."
-          },
-          {
-            "type": "p",
-            "text": "Suppose a supplier quotes PKR 2,000 per spread for 24 spreads. The full design fee is PKR 48,000. Agree whether the PKR 2,000 pilot counts toward that total and whether corrections to a faulty export are included. Once the supplier fixes the pilot, require the same checks on all safety-critical dimensions and changed part codes, with technical sign-off by the product owner."
-          }
-        ]
-      },
-      {
-        "id": "handover",
-        "label": "Release",
-        "title": "Test the distributed copy and retain an editable master",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Open the file served from the actual download link. Try search, text selection, keyboard navigation and the quote link. Verify that the request identifies the correct part when a URL is shared outside the catalogue. On a phone, confirm the drawing and key specification can be read at a useful zoom."
-          },
-          {
-            "type": "p",
-            "text": "Record the edition date, approved product register, source artwork and person who can replace the download. Keep one permanent catalogue landing page so sales can share a stable destination. When one part changes, update its row, repeat the copy and reading-order tests, and archive the superseded edition internally."
-          }
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Is a searchable PDF automatically accessible?",
-        "a": "Search tests whether a string can be found. Check reading order, table associations, navigation and meaningful descriptions separately."
-      },
-      {
-        "q": "Should every product drawing be redone?",
-        "a": "Pilot an existing drawing at the final output size. Rework drawings where the buyer cannot identify the required detail or the product owner finds an error."
-      }
-    ],
-    "related": [
-      {
-        "href": "/services/branding-marketing",
-        "anchor": "Branding and marketing",
-        "note": "Scope a digital catalogue."
-      },
-      {
-        "href": "/insights/branding-agency-editable-file-handover",
-        "anchor": "Editable file handover",
-        "note": "Agree who can maintain the next edition."
-      }
-    ],
-    "sources": [
-      {
-        "title": "PDF7: Performing OCR on a scanned PDF document",
-        "publisher": "W3C Web Accessibility Initiative",
-        "url": "https://www.w3.org/WAI/WCAG22/Techniques/pdf/PDF7"
-      },
-      {
-        "title": "PDF3: Ensuring correct tab and reading order",
-        "publisher": "W3C Web Accessibility Initiative",
-        "url": "https://www.w3.org/WAI/WCAG22/Techniques/pdf/PDF3.html"
-      }
-    ],
-    "cta": {
-      "title": "Review a sample catalogue spread",
-      "body": "Bring a difficult product table, the approved specifications and the designer’s delivery list.",
-      "label": "Book a Business Strategy Call"
-    }
-  },
-  {
     "slug": "sold-out-product-page-seo",
     "title": "Should Your SEO Agency Remove a Sold-Out Product Page?",
     "metaTitle": "Sold-Out Product Pages: Keep, Redirect or Retire?",
@@ -2792,6 +2830,942 @@ export const december2026Articles: Article[] = [
     "cta": {
       "title": "Review a brand handover scope",
       "body": "Bring the proposed deliverables, your printer’s requirements and the first edit your team expects to make.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "search-impression-share-budget-increase",
+    "title": "Does Lost Search Impression Share Justify a Bigger Google Ads Budget?",
+    "metaTitle": "When Lost Impression Share Supports a Budget Increase",
+    "description": "Read Search lost impression share by budget and rank, then test whether the extra spend buys enough accepted enquiries to justify an agency’s proposed increase.",
+    "category": "Paid advertising",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "cover": {
+      "src": "/images/insights/search-impression-share-budget-increase.webp",
+      "alt": "Brass auction paddle in front of rows of navy auction seats"
+    },
+    "answer": [
+      "Ask which campaign ran out of budget and what an additional qualified enquiry is worth. Lost impression share describes an opportunity to show an ad. The case for spending more depends on the cost and value of the extra business."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Campaign evidence",
+        "title": "Read one campaign row before reviewing an account average",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Ask for Search impression share, Search lost IS (budget), Search lost IS (rank), spend and accepted enquiries for the same Search campaign and dates. Google estimates eligible impressions using the auctions your ads could enter. Changing targeting changes that pool. Comparing last month’s national campaign with this month’s Karachi-only campaign can give the same percentage a different meaning."
+          },
+          {
+            "type": "p",
+            "text": "Budget loss estimates missed exposure attributable to insufficient budget. Rank loss points to Ad Rank as the constraint. If rank loss dominates, ask the agency to inspect bids, ad relevance and the landing experience. More campaign budget alone does little for auctions the ad cannot win at its current rank."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Worked decision",
+        "title": "Calculate the price of the next enquiry",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative baseline: PKR 90,000 produces 30 sales-accepted enquiries, or PKR 3,000 each. The agency wants another PKR 30,000. Your maximum acquisition cost per accepted enquiry is PKR 4,000, based on close rate and contribution per sale. The extra spend must produce at least eight additional accepted enquiries to meet that limit."
+          },
+          {
+            "type": "p",
+            "text": "Suppose spend rises to PKR 120,000 and accepted enquiries reach 36. The blended average looks affordable at roughly PKR 3,333. But the extra six enquiries cost PKR 5,000 each if the difference is attributable to the budget change. If the same increase produced ten extra enquiries, the marginal cost would be PKR 3,000. The additional spend deserves its own denominator."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Trial design",
+        "title": "Agree when the agency can spend and when it must stop",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Write down the campaign, extra amount, review date and decision rule. Avoid changing the landing offer, geographic scope and bidding goal during the same test where practical. Check whether sales can handle additional enquiries during the hours the campaign will run."
+          },
+          {
+            "type": "p",
+            "text": "Compare matched weekdays and allow time for qualification. Separate brand searches from non-brand work, record material demand changes and describe a before-and-after comparison as directional. A holiday surge could improve both impression volume and lead quality without any help from the budget increase."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "label": "Approval",
+        "title": "Choose the action that fits the evidence",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Approve a capped test when budget loss is meaningful, enquiries are relevant and the incremental economics are plausible. If the campaign already buys unsuitable traffic, review the query mix first. Keep the old settings and a dated export so the buyer can reconstruct the decision."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does 20% lost impression share mean 20% more sales are available?",
+        "a": "No. The estimate concerns impressions in eligible auctions. Auction prices, click rates and conversion quality for the additional exposure can differ."
+      },
+      {
+        "q": "Should we aim for full impression share?",
+        "a": "Set a business constraint first. Some auctions are worth leaving to competitors when their expected acquisition cost exceeds what a sale contributes."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/google-ads",
+        "anchor": "Google Ads management",
+        "note": "Assess campaign constraints and budget decisions."
+      },
+      {
+        "href": "/insights/google-ads-search-terms-agency-review",
+        "anchor": "Search terms review",
+        "note": "Check which demand the campaign would buy."
+      }
+    ],
+    "sources": [
+      {
+        "title": "About impression share",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/2497703"
+      },
+      {
+        "title": "Get impression share data",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/7103314"
+      }
+    ],
+    "cta": {
+      "title": "Review a budget increase",
+      "body": "Bring the campaign-level impression-share export, recent spend and the cost ceiling for an accepted enquiry.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "core-web-vitals-agency-sign-off",
+    "title": "What Should You Accept as Proof of a Website Speed Fix?",
+    "metaTitle": "How to Sign Off an Agency’s Core Web Vitals Work",
+    "description": "Scope a speed project around a buyer journey, compare reproducible lab tests and check real-user evidence before signing off an agency’s performance work.",
+    "category": "SEO & AI search",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "cover": {
+      "src": "/images/insights/core-web-vitals-agency-sign-off.webp",
+      "alt": "Phone beside a steel stopwatch on a slate surface"
+    },
+    "answer": [
+      "Have the agency reproduce the delay on a page that matters to customers. Agree how to verify the repair immediately and how to check its effect on real visitors later. A score from one desktop homepage run answers only a small part of that brief."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Baseline",
+        "title": "Choose the task that is slow",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For a furniture retailer, the complaint may be that changing a fabric swatch makes the mobile product page freeze. Start on the actual product URL, select the swatch and try to add the selected variant to the basket. Record the device, connection, starting state and what the customer experiences. A fast homepage can coexist with an unusable selector."
+          },
+          {
+            "type": "p",
+            "text": "Ask the agency to distinguish slow display of the main content (LCP), delayed response to interactions (INP) and unexpected layout movement (CLS). For the swatch complaint, a trace of that interaction is more informative than an image-compression proposal alone."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Evidence",
+        "title": "Separate a repeatable repair test from a field result",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "PageSpeed Insights combines a controlled Lighthouse test with real-user data when Chrome’s dataset has enough observations. Check whether the field panel refers to the exact URL or the wider origin, and whether it covers phones or desktops. The rolling field window includes visits from before a new release."
+          },
+          {
+            "type": "p",
+            "text": "Have the developer keep the lab settings and browser conditions consistent. Run the same path several times before and after the change. A scripted swatch interaction needs its own test when the standard page-load audit never clicks it. Keep the trace and an export of the basket showing the correct variant."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Worked example",
+        "title": "Read two apparently conflicting results",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative test: five comparable mobile lab runs yield a median LCP of 3.8 seconds before a change and 2.4 seconds after it. A field report still shows mobile LCP of 3.4 seconds at the 75th percentile for the whole origin. These numbers use different populations and statistics. They can both be accurate on the release date."
+          },
+          {
+            "type": "p",
+            "text": "Accept a narrowly defined loading repair if the agreed lab test passes and the purchase journey still works. Leave the origin-wide outcome pending and review after the field window contains post-release visits. Neither LCP result establishes that the swatch delay was fixed. Re-test the actual interaction before signing that item off."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "label": "Delivery",
+        "title": "Write the acceptance note so the next release can be checked",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Record the affected template, URLs, deployment date, before-and-after evidence and owner for regression checks. When a low-traffic URL has no field data, report that gap and consider consent-appropriate first-party performance measurement. A public performance score cannot tell the owner whether checkout, form validation or product selection still works."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can the supplier guarantee every page passes the field assessment immediately?",
+        "a": "A new deployment cannot replace historical field observations immediately. Agree on what can be demonstrated at release and the later measurement window."
+      },
+      {
+        "q": "Should a faster page automatically increase sales?",
+        "a": "Faster use can remove friction. Establishing a sales effect also requires comparable traffic, offer, stock and purchase tracking."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/seo",
+        "anchor": "SEO services",
+        "note": "Scope technical work and its acceptance criteria."
+      },
+      {
+        "href": "/insights/seo-audit-deliverables",
+        "anchor": "SEO audit deliverables",
+        "note": "Ask for reproducible issues and a developer handover."
+      }
+    ],
+    "sources": [
+      {
+        "title": "About PageSpeed Insights",
+        "publisher": "Google for Developers",
+        "url": "https://developers.google.com/speed/docs/insights/v5/about"
+      },
+      {
+        "title": "Web Vitals",
+        "publisher": "web.dev",
+        "url": "https://web.dev/articles/vitals"
+      }
+    ],
+    "cta": {
+      "title": "Review a website speed proposal",
+      "body": "Bring the affected mobile journey, the agency’s baseline and the sign-off criteria in its quote.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "b2b-quote-form-artwork-upload",
+    "title": "Should Your B2B Quote Form Require an Artwork Upload?",
+    "metaTitle": "When to Require Artwork on a B2B Quote Form",
+    "description": "Choose when buyers must attach artwork or specifications. Compare quote-ready requests, estimator workload and mobile upload failures before making the field mandatory.",
+    "category": "Lead generation",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "cover": {
+      "src": "/images/insights/b2b-quote-form-artwork-upload.webp",
+      "alt": "Embroidered mountain patch beside its pencil sketch and a caliper"
+    },
+    "answer": [
+      "Ask your estimator which decision genuinely depends on the file. A buyer exploring a custom patch may know quantity, dimensions and backing before the artwork is ready. A repeat buyer requesting exact reproduction may have a specification that changes the entire quote."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Buyer stage",
+        "title": "Distinguish an estimate from a firm quotation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Give sales two anonymised requests. One asks for a rough price for 200 embroidered patches, eight centimetres wide. Another asks to reproduce fine lettering on an exact shape for a fixed delivery date. The first might support a range after a short description. The second may need artwork review before anyone commits to price or feasibility."
+          },
+          {
+            "type": "p",
+            "text": "Have the agency label the next step accurately. A buyer submitting a description can request an estimate or design discussion. A buyer with approved artwork can request a production quote. If both routes promise the same firm quote but only one collects the necessary input, the form shifts its ambiguity onto sales."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Mobile test",
+        "title": "Try the form with and without a usable file",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Start on a phone with a brief but no artwork stored locally. Can the buyer explain the design and see what will happen next? Then test a valid image, an oversized file and an unsupported format. Give size and format instructions before selection, preserve other answers after an error and confirm which attachment reached the estimator."
+          },
+          {
+            "type": "p",
+            "text": "Review what the team actually needs at this stage. A photo may support a rough discussion while final pricing requires a vector file or dimensioned drawing. Spell out that distinction and offer an appropriate later handoff for confidential or unavailable material."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Worked example",
+        "title": "Count requests the estimator can act on",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative comparison: 200 starts with a required upload yield 40 submissions, of which 32 are ready for pricing. Another 200 starts with an optional upload yield 60 submissions, of which 36 are ready immediately. The ready share of submissions falls from 80% to 60%, yet ready requests per 100 starts rise from 16 to 18."
+          },
+          {
+            "type": "p",
+            "text": "The optional version also leaves 24 requests needing follow-up, compared with eight under the required version. At five minutes each, the extra sixteen consume 80 minutes. If four additional quote-ready requests justify that time, optional upload may be worthwhile. Check comparable traffic, product complexity and downstream orders before rolling the change across every product."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "label": "Pilot",
+        "title": "Write the acceptance rule with sales",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For a pilot, record starts, successful submissions, files received, immediately priceable requests and time spent chasing details. Assign a reason to each unusable request. A cluster of missing dimensions calls for clearer size guidance. A cluster of failed uploads calls for a technical fix. Requiring artwork for every buyer would treat both problems as the same one."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What if the buyer cannot share a drawing before a confidentiality agreement?",
+        "a": "Offer an initial scoping route that asks for non-confidential quantities and requirements. Explain who arranges the later file exchange and when a firm price becomes possible."
+      },
+      {
+        "q": "Should a file attachment count as a qualified lead?",
+        "a": "Assess product fit, quantity, timing and whether sales can take a defined next step. An attachment by itself establishes none of those conditions."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/b2b-lead-generation",
+        "anchor": "B2B lead generation",
+        "note": "Agree what makes an enquiry useful to sales."
+      },
+      {
+        "href": "/insights/lead-generation-vs-qualified-lead-generation",
+        "anchor": "Qualified lead criteria",
+        "note": "Define the acceptance rule before comparing channels."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Form instructions",
+        "publisher": "W3C Web Accessibility Initiative",
+        "url": "https://www.w3.org/WAI/tutorials/forms/instructions/"
+      },
+      {
+        "title": "Request a quotation",
+        "publisher": "APEX",
+        "url": "https://apexcps.net/request-a-quote"
+      }
+    ],
+    "cta": {
+      "title": "Review a quote-form brief",
+      "body": "Bring your quote form, two requests sales could price immediately and two that needed further information.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "product-variant-url-seo-scope",
+    "title": "Should You Pay an SEO Agency for a Page per Product Variant?",
+    "metaTitle": "Product Variant URLs: How to Scope an Ecommerce SEO Quote",
+    "description": "Price a variant template, test a shared product link and check the selected SKU before commissioning dozens of colour and size pages.",
+    "category": "SEO",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "cover": {
+      "src": "/images/insights/product-variant-url-seo-scope.webp",
+      "alt": "Three individually tagged rolls of cloth in sage, terracotta and indigo."
+    },
+    "answer": [
+      "Before approving a per-page quote, send the agency one product family and ask for a working link to one exact combination. A shopper opening the link should see the promised colour, size, price and availability, and get that SKU in the basket."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Architecture",
+        "title": "Decide what deserves its own destination",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A Karachi bedding store might offer a cotton sheet in three colours and four sizes. Those twelve sellable SKUs need twelve correct inventory records. They do not automatically need twelve separately written search pages. Ask which differences change what a buyer wants to learn. A fitted sheet with different depth requirements may deserve instructions. A second dye colour may only need a photograph and a working selector."
+          },
+          {
+            "type": "p",
+            "text": "Google documents both a single product page with selectable variants and a multi-page design. Ask the agency to name the model it proposes, show the canonical URL for each sample, and explain how links open a preselected variant. A selector that works after a click can still lose the choice when someone shares the link."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Worked example",
+        "title": "Compare the actual units in the quote",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose a proposal prices twelve descriptions at PKR 2,500 each. That is PKR 30,000 for copy. An alternative quotes PKR 18,000 for the selector and markup template, plus PKR 700 to verify each of twelve SKUs: PKR 26,400. The second quote still needs a photography allowance if colour images are missing. Compare the same final deliverables before treating the PKR 3,600 difference as a saving."
+          },
+          {
+            "type": "p",
+            "text": "Choose two awkward cases for the pilot: a sold-out king size and a queen size with a different price. Open both links in fresh browser sessions on a phone. Match the rendered offer and basket contents to the merchant’s inventory sheet. Save the expected SKU and observed outcome beside each URL."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Acceptance",
+        "title": "Price the next colour before approving the first twelve",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Ask the merchandiser to add a fourth colour on staging. Check whether its image, stock state, working link and product group appear through the normal catalogue workflow. Request a separately priced change if each new colour requires developer work. Include one structured-data validation result and a list of remaining exceptions in the handover."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does every SKU need separate SEO copy?",
+        "a": "Use distinct copy where the buying decision changes. Specify shared information once and reserve variant-level fields for genuine differences."
+      },
+      {
+        "q": "What if the shared link opens the default colour?",
+        "a": "Return the link as a failed pilot item with the expected SKU and actual selection. Repeat the test after the fix on a new session."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/seo",
+        "anchor": "SEO services",
+        "note": "Scope a catalogue pilot."
+      },
+      {
+        "href": "/insights/ecommerce-seo-agency-category-page-pilot",
+        "anchor": "Category-page pilot",
+        "note": "Evaluate the collection that sends shoppers to these products."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Product variant structured data",
+        "publisher": "Google Search Central",
+        "url": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+      }
+    ],
+    "cta": {
+      "title": "Review one product family",
+      "body": "Bring a product export, two variant links and the agency’s itemised quote.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "shared-google-ads-budget-branches",
+    "title": "Should Two Branches Share One Google Ads Budget?",
+    "metaTitle": "Shared Google Ads Budgets for Two Branches",
+    "description": "Test whether two branches can share Search spend using appointment capacity, contribution and each manager’s minimum coverage requirement.",
+    "category": "Paid advertising",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "cover": {
+      "src": "/images/insights/shared-google-ads-budget-branches.webp",
+      "alt": "Brass balance with silver tokens on one pan and blue weights on the other."
+    },
+    "answer": [
+      "Pool spend only when the owner can accept either branch receiving the next customer and both branches can fulfil that work. A shared budget lets available spend move between eligible campaigns. It cannot reserve appointments or guarantee a branch a particular share."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Business rule",
+        "title": "Ask who owns the next available appointment",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Imagine two branches sell the same inspection. The Karachi team has two slots left this week. Hyderabad has ten. If Karachi generates cheaper forms, giving both campaigns one budget can still favour a branch that has little capacity. Before changing settings, have each manager state the minimum coverage they require, appointments available and the point at which intake closes."
+          },
+          {
+            "type": "p",
+            "text": "Check that both campaigns optimise for a comparable outcome. One may count a phone tap while the other imports attended appointments. Until the definitions match, a low cost per conversion tells you little about which branch can profitably use extra spend."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Worked example",
+        "title": "Compare contribution after media at each branch",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Illustrative weekly figures: Karachi spends PKR 24,000 for eight attended inspections worth PKR 5,000 contribution each before media. That leaves PKR 16,000. Hyderabad spends PKR 18,000 for six attended inspections worth PKR 3,500 each, leaving PKR 3,000. Both average PKR 3,000 per attendance, yet their margin and remaining capacity differ."
+          },
+          {
+            "type": "p",
+            "text": "If another PKR 9,000 would bring three appointments at the historical average, Karachi can currently accommodate only two. Count the third only if a later slot is acceptable and the customer actually attends. Ask the agency to show both branches in the weekly report even if finance pays a single invoice."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Approval",
+        "title": "Write the exception into the buying brief",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For an eligible pair of Search campaigns with similar goals, agree the shared average daily budget, review date and who may move a branch back to an individual budget. Record spending and attendance per branch before the change. Revisit when capacity, contribution or booking definitions shift. Keep a separately funded campaign where a contractual minimum or launch commitment makes allocation across branches unacceptable."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does pooling spend split it equally?",
+        "a": "No. Shared budgets can reallocate unused budget across participating campaigns as opportunities arise."
+      },
+      {
+        "q": "What evidence should finance request?",
+        "a": "Use branch-level spend, attended appointments, contribution before media and remaining capacity for the same dates. Include the usual delay between a click and attendance."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/google-ads",
+        "anchor": "Google Ads management",
+        "note": "Review branch-level buying constraints."
+      },
+      {
+        "href": "/insights/google-ads-primary-conversion-goal",
+        "anchor": "Selecting a conversion goal",
+        "note": "Check what each campaign counts."
+      }
+    ],
+    "sources": [
+      {
+        "title": "About shared budgets",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/10487241"
+      }
+    ],
+    "cta": {
+      "title": "Review a proposed shared budget",
+      "body": "Bring each branch’s capacity and two comparable campaign reports.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "video-agency-caption-handover",
+    "title": "Which Caption Files Should You Buy with a Video Retainer?",
+    "metaTitle": "Video Agency Caption Handover for Urdu and English Cuts",
+    "description": "Scope captions by language, final edit and placement. Test timing, speaker changes and playback before approving a video agency invoice.",
+    "category": "Creative production",
+    "eyebrow": "Buyer’s guide",
+    "author": "organization",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "cover": {
+      "src": "/images/insights/video-agency-caption-handover.webp",
+      "alt": "Turquoise editing headphones beside a camera and film slate."
+    },
+    "answer": [
+      "Ask for a timed, editable caption file matched to each approved edit and language, plus a burned-in version wherever the placement requires it. Name the reviewer who can check the spoken language and the person responsible for changes after the edit locks."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Deliverables",
+        "title": "Give the editor a placement list before requesting a price",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A manufacturer commissioning an Urdu factory tour may need Urdu captions for its site, an English translation for export buyers and a vertical cut for social. Captioning the Urdu speech and translating technical terms into English are different jobs. Supply a glossary with machine names, model codes and the approved spelling of the company name."
+          },
+          {
+            "type": "p",
+            "text": "Captions carry speech and meaningful sound. If an off-camera supervisor answers the presenter, identify the speaker when the image leaves that unclear. If a warning buzzer explains why a machine stops, convey it. A transcript is useful for reviewing terminology, but it does not show whether the viewer gets the information at the right moment."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "label": "Worked example",
+        "title": "Count timed tracks against locked cuts",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose the quote covers one 90-second master and two separately edited 20-second clips, each requiring Urdu and English. That is six timed tracks. A square export using the identical timeline may reuse its track after a placement check. A vertical recut that moves the demonstration ahead of the introduction needs new timing."
+          },
+          {
+            "type": "p",
+            "text": "At illustrative rates of PKR 2,000 per timed track plus PKR 3,000 for a technical translation review, the six-track package costs PKR 15,000. Ask whether this includes the editable files, one correction pass, and rendered copies. Agree a recut fee for changes after timing approval."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "label": "Acceptance",
+        "title": "Watch once with the sound off, then check the words",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Load the delivered file in the actual website player. Verify that the correct language can be selected, timing survives the upload and Urdu displays in the right reading order. On a phone, look for wrapping that hides a product label. Play each cut with and without sound and compare numbers and units against the signed script."
+          },
+          {
+            "type": "p",
+            "text": "Return corrections as timestamps with replacement text. Keep the clean master, caption track, approved translation and burned-in export under the same edit version. A later price change in the voice-over then has a clear list of affected files."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is an auto-caption export acceptable?",
+        "a": "It can serve as a first draft. Make approval depend on a language reviewer checking the actual export, including timing, names and meaningful sounds."
+      },
+      {
+        "q": "Do two aspect ratios always require separate caption timing?",
+        "a": "They can share timing if the edit is identical. Check line breaks and safe placement separately on each rendered layout."
+      }
+    ],
+    "related": [
+      {
+        "href": "/studios",
+        "anchor": "Madvert Studios",
+        "note": "Discuss editing and localisation."
+      },
+      {
+        "href": "/insights/social-media-retainer-originals-and-versions",
+        "anchor": "Retainer originals and versions",
+        "note": "Scope delivery of masters and cutdowns."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Captions/Subtitles",
+        "publisher": "W3C Web Accessibility Initiative",
+        "url": "https://www.w3.org/WAI/media/av/captions/"
+      }
+    ],
+    "cta": {
+      "title": "Scope caption delivery before filming",
+      "body": "Bring the placements, languages and final cut list so the deliverables can be quoted individually.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "guest-checkout-redesign-pilot",
+    "title": "Should You Pay for a Guest Checkout Redesign?",
+    "metaTitle": "Guest Checkout Redesign: A Buyer’s Pilot and Break-Even Test",
+    "description": "Compare a guest checkout pilot with a full redesign using completed orders, contribution and support workload. Set a threshold before approving the quote.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Ecommerce",
+    "author": "organization",
+    "datePublished": "2026-12-10",
+    "dateModified": "2026-12-10",
+    "cover": {
+      "src": "/images/insights/guest-checkout-redesign-pilot.webp",
+      "alt": "A paper shopping bag, receipt and smartphone on a shop counter."
+    },
+    "answer": [
+      "Ask the agency to show a first-time shopper completing a purchase on your current mobile checkout. If account creation interrupts an ordinary retail purchase, price a limited guest-checkout test before funding a rebuild. Keep the payment methods, delivery terms and product offer comparable."
+    ],
+    "sections": [
+      {
+        "id": "journey",
+        "label": "Diagnosis",
+        "title": "Find the first point where a new shopper needs help",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Open a private browser on a phone, add an in-stock item and use an email address that has never bought from the store. Ask a colleague to finish unaided. Record where they look for a password, what they think the sign-in button does and whether they can find delivery costs. Repeat with a returning buyer. A saved login can hide the very problem a first-time visitor faces."
+          },
+          {
+            "type": "p",
+            "text": "Baymard’s checkout research describes offering account creation after order confirmation. Ask the agency to demonstrate that route using your store’s actual configuration. Confirm that a guest still receives an order number, delivery updates and a working route to support. Wholesale buyers who require negotiated prices or credit approval need a separate test."
+          }
+        ]
+      },
+      {
+        "id": "economics",
+        "label": "Worked example",
+        "title": "Calculate how many additional orders would pay for the change",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose the pilot and implementation cost PKR 60,000. A delivered order contributes PKR 1,200 after product, payment and fulfilment costs. The change must generate 50 additional delivered orders to recover the fee. At 2,000 eligible first-time checkout starts per month, a one-month payback would require a 2.5 percentage-point lift in delivered orders per start."
+          },
+          {
+            "type": "p",
+            "text": "If the current rate is 20%, the one-month target is 22.5%. That calculation sets a commercial threshold. It does not predict the result or tell you how much traffic is enough for a reliable test. Ask for the test design, traffic requirement and decision date before spending the fee."
+          }
+        ]
+      },
+      {
+        "id": "acceptance",
+        "label": "Sign-off",
+        "title": "Give customer support a vote on the release",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Split eligible traffic consistently if your platform supports it. Count each shopper once under the agreed assignment, allow the return and delivery window to mature and show the denominators. Track duplicate orders, failed payments and support contacts about order status alongside the primary measure."
+          },
+          {
+            "type": "p",
+            "text": "Before paying the balance, ask a support agent to locate a guest order and handle an address correction using the normal identity checks. Keep a rollback path for checkout failures. Document any concurrent discount, stockout or delivery change that affects interpretation."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What if the store already offers guest checkout?",
+        "a": "Test whether first-time shoppers recognise it. A label or placement change may be enough to justify a smaller quote."
+      },
+      {
+        "q": "Can we count placed cash-on-delivery orders immediately?",
+        "a": "Use placements for an early operational read and reconcile deliveries and cancellations before calculating payback."
+      }
+    ],
+    "related": [
+      {
+        "href": "/industries/ecommerce",
+        "anchor": "Ecommerce growth systems",
+        "note": "Review the purchase journey."
+      },
+      {
+        "href": "/insights/cod-performance-marketing-delivered-order-roas",
+        "anchor": "Delivered-order economics",
+        "note": "Reconcile orders through fulfilment."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Save Account Creation for the Confirmation Step",
+        "publisher": "Baymard Institute",
+        "url": "https://baymard.com/research-articles/delayed-account-creation"
+      }
+    ],
+    "cta": {
+      "title": "Review the checkout pilot",
+      "body": "Bring a mobile checkout recording, contribution per delivered order and the proposed implementation fee.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "creator-promo-code-commission-rules",
+    "title": "Which Promo-Code Orders Should Earn a Creator Commission?",
+    "metaTitle": "Creator Promo Codes: Decide Which Orders Earn Commission",
+    "description": "Settle link and code conflicts, cancellations and coupon-site leakage before launch. Use an order-level example to calculate a defensible creator payout.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Performance marketing",
+    "author": "organization",
+    "datePublished": "2026-12-10",
+    "dateModified": "2026-12-10",
+    "cover": {
+      "src": "/images/insights/creator-promo-code-commission-rules.webp",
+      "alt": "Two coloured coupon tickets beside a parcel tied with twine."
+    },
+    "answer": [
+      "Agree a commission rule before issuing the code. Specify what happens when one creator supplies the link, another supplies the code, or the code appears on a public coupon page. A code redemption is evidence of use. It cannot establish who originally introduced the buyer."
+    ],
+    "sections": [
+      {
+        "id": "terms",
+        "label": "Contract",
+        "title": "Choose a rule finance can apply to a single order",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose a shopper clicks Sana’s link on Monday and enters Ali’s code at checkout on Tuesday. Link priority and code priority can both be implemented in some programmes, but they pay different people. Write one worked conflict into the brief. Check the actual tracking platform’s attribution settings against the agreement before launch."
+          },
+          {
+            "type": "p",
+            "text": "Define the commission base explicitly. A merchant might choose fulfilled merchandise revenue after discounts and returns, excluding delivery charges and tax. Specify the settlement date, eligible products, treatment of partial returns and whether existing customers qualify. Give the creator the same written rules that finance uses."
+          }
+        ]
+      },
+      {
+        "id": "ledger",
+        "label": "Worked example",
+        "title": "Reconcile the code report to the payout statement",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Consider four orders using one creator’s code, each with PKR 5,000 of merchandise after discount. Two are delivered without disputes. One is cancelled. The fourth is delivered after a different partner’s eligible click. Suppose the written rule gives that click priority, pays 8% on eligible merchandise and excludes cancellations."
+          },
+          {
+            "type": "p",
+            "text": "The creator’s code appears on PKR 20,000 of placed merchandise. The two eligible orders yield PKR 10,000 × 8% = PKR 800 payable to this creator. Record the other delivered order against the winning partner and the cancelled order against no payout. If one eligible order later receives a PKR 1,000 partial refund, the next statement needs a PKR 80 adjustment under that rule."
+          }
+        ]
+      },
+      {
+        "id": "dispute",
+        "label": "Exceptions",
+        "title": "Handle a leaked code without erasing legitimate work",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A sudden rise in redemptions without tracked clicks could come from a spoken mention, a forwarded message or a coupon listing. Review the public listing, publication times and aggregate order patterns before changing anyone’s payout. Freeze disputed rows separately and pay undisputed rows on schedule."
+          },
+          {
+            "type": "p",
+            "text": "Test the rule with the agency using example orders before activation. Require a statement with a non-personal order reference, merchandise basis, partner credited, reason, adjustments and amount payable. Keep incremental lift as a separate research question; a correct payout proves that the contract was applied."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should code-only orders count?",
+        "a": "They can, if the written rule allows them. Agree how offline mentions, cross-device purchases and conflicting partner clicks are handled."
+      },
+      {
+        "q": "What if a creator asks for buyer contact details?",
+        "a": "A payout can usually be reviewed with order references, dates, values and reasons. Provide only what is necessary to resolve the dispute."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/performance-marketing",
+        "anchor": "Performance marketing",
+        "note": "Define attribution and reconciliation."
+      },
+      {
+        "href": "/insights/performance-agency-new-customer-commission",
+        "anchor": "New-customer commission terms",
+        "note": "Compare eligibility rules for performance fees."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Promo Codes FAQ",
+        "publisher": "impact.com Help Center",
+        "url": "https://help.impact.com/brand/what-would-you-like-to-learn-about/platform-features/promo-codes/promo-codes-faq"
+      }
+    ],
+    "cta": {
+      "title": "Check a proposed creator agreement",
+      "body": "Bring the commission clause, example orders and the partner platform’s configured attribution rule.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "industrial-catalogue-pdf-acceptance",
+    "title": "How Should You Accept a Digital Product Catalogue from an Agency?",
+    "metaTitle": "Industrial PDF Catalogue: A Procurement Acceptance Test",
+    "description": "Test part-number search, specification reading order and quote links on a sample spread before approving a full industrial catalogue redesign.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Creative production",
+    "author": "organization",
+    "datePublished": "2026-12-10",
+    "dateModified": "2026-12-10",
+    "cover": {
+      "src": "/images/insights/industrial-catalogue-pdf-acceptance.webp",
+      "alt": "An open illustrated parts catalogue with a machined metal flange on the workbench."
+    },
+    "answer": [
+      "Send the designer a difficult product spread and ask a buyer to find one exact part, read its dimensions and request a quote. Make those three tasks the pilot deliverable. A print proof alone cannot show what happens when procurement opens the downloaded file on a phone."
+    ],
+    "sections": [
+      {
+        "id": "pilot",
+        "label": "Brief",
+        "title": "Start with the page a salesperson has to explain",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Choose two visually similar parts whose specifications differ in one important way. Supply approved part numbers, units, drawings and the destination for enquiries. Mark the authoritative data source and who signs off engineering changes. If the job includes both print and download editions, specify a press-ready file and a separate screen-tested file."
+          },
+          {
+            "type": "p",
+            "text": "A scan can look sharp and still contain no searchable text. W3C describes using optical character recognition to create text from scans, then checking the result. In a parts catalogue, a zero substituted for the letter O can direct a buyer to the wrong item. Compare copied codes character by character with your product register."
+          }
+        ]
+      },
+      {
+        "id": "sample",
+        "label": "Worked example",
+        "title": "Use a two-part test with a known correct answer",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For an illustrative pump catalogue, PX-108-A fits a 40 mm inlet and PX-108-B fits a 50 mm inlet. Ask a colleague unfamiliar with the range to find PX-108-B in the downloaded file, copy the code into an email draft and report its inlet size. Then have a second reviewer read the table with a screen reader. A code found on the page can still be paired with the wrong dimension if the reading order skips across columns."
+          },
+          {
+            "type": "p",
+            "text": "Suppose a supplier quotes PKR 2,000 per spread for 24 spreads. The full design fee is PKR 48,000. Agree whether the PKR 2,000 pilot counts toward that total and whether corrections to a faulty export are included. Once the supplier fixes the pilot, require the same checks on all safety-critical dimensions and changed part codes, with technical sign-off by the product owner."
+          }
+        ]
+      },
+      {
+        "id": "handover",
+        "label": "Release",
+        "title": "Test the distributed copy and retain an editable master",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Open the file served from the actual download link. Try search, text selection, keyboard navigation and the quote link. Verify that the request identifies the correct part when a URL is shared outside the catalogue. On a phone, confirm the drawing and key specification can be read at a useful zoom."
+          },
+          {
+            "type": "p",
+            "text": "Record the edition date, approved product register, source artwork and person who can replace the download. Keep one permanent catalogue landing page so sales can share a stable destination. When one part changes, update its row, repeat the copy and reading-order tests, and archive the superseded edition internally."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is a searchable PDF automatically accessible?",
+        "a": "Search tests whether a string can be found. Check reading order, table associations, navigation and meaningful descriptions separately."
+      },
+      {
+        "q": "Should every product drawing be redone?",
+        "a": "Pilot an existing drawing at the final output size. Rework drawings where the buyer cannot identify the required detail or the product owner finds an error."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/branding-marketing",
+        "anchor": "Branding and marketing",
+        "note": "Scope a digital catalogue."
+      },
+      {
+        "href": "/insights/branding-agency-editable-file-handover",
+        "anchor": "Editable file handover",
+        "note": "Agree who can maintain the next edition."
+      }
+    ],
+    "sources": [
+      {
+        "title": "PDF7: Performing OCR on a scanned PDF document",
+        "publisher": "W3C Web Accessibility Initiative",
+        "url": "https://www.w3.org/WAI/WCAG22/Techniques/pdf/PDF7"
+      },
+      {
+        "title": "PDF3: Ensuring correct tab and reading order",
+        "publisher": "W3C Web Accessibility Initiative",
+        "url": "https://www.w3.org/WAI/WCAG22/Techniques/pdf/PDF3.html"
+      }
+    ],
+    "cta": {
+      "title": "Review a sample catalogue spread",
+      "body": "Bring a difficult product table, the approved specifications and the designer’s delivery list.",
       "label": "Book a Business Strategy Call"
     }
   }
