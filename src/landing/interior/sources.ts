@@ -52,7 +52,6 @@ export const sourceNumber = (k: SourceKey) => SOURCE_KEYS.indexOf(k) + 1;
 export const FAQS: { q: string; a: string }[] = [
   { q: "What do you count as a qualified inquiry?", a: "A person who has told you the property type, size, project scope, finish level and start date, and who sits inside the rules we agree with you before launch. For example, you may only want villas above a certain size, or full turnkey fit-outs." },
   { q: "Do you guarantee a number of projects?", a: "No. We control the offer, the ads, the funnel and the follow-up. Your pricing, your design and your sales meeting decide who signs. On the call we look at your market and tell you what we think is realistic." },
-  { q: "Who pays for the ads?", a: "You do, directly to Meta or Google from your own ad account. You keep the account, the data and the audiences." },
   { q: "Do we need video footage?", a: "A phone and one of your sites are enough to start. We write the script, direct the shoot remotely or in person where we can, and edit the variations." },
   { q: "We already get leads from Instagram. Why change anything?", a: "If those leads are turning into projects, keep going. If your team spends the day replying to people who only ask for a price, the missing part is qualification and follow-up, and that is what we build." },
   { q: "Will more questions reduce the number of leads?", a: "Yes, and that is the point. Some people will leave at the size or budget question. Your designers then spend their time on people who finished it." },
