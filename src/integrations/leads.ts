@@ -1,6 +1,7 @@
 import { after } from "next/server";
 import { dispatchLead } from "./webhooks";
 import { sendGa4, sendMetaCapi } from "./conversions";
+import { sendKlaviyoLead } from "./klaviyo";
 import { emailShell, esc, sendEmail } from "./email";
 import { clientIp } from "./rate-limit";
 import type { LeadPayload } from "./types";
@@ -38,7 +39,7 @@ const conversionName: Record<LeadPayload["kind"], { meta: "Lead" | "Schedule" | 
 export function processLead(lead: LeadPayload, opts: { alreadyDispatched?: boolean } = {}) {
   after(async () => {
     const conv = conversionName[lead.kind];
-    const tasks: Promise<unknown>[] = [sendMetaCapi(lead, conv.meta), sendGa4(lead, conv.ga)];
+    const tasks: Promise<unknown>[] = [sendMetaCapi(lead, conv.meta), sendGa4(lead, conv.ga), sendKlaviyoLead(lead)];
     // Routes that must confirm CRM delivery before answering call dispatchLead themselves.
     if (!opts.alreadyDispatched) tasks.unshift(dispatchLead(lead));
     const notify = process.env.LEAD_NOTIFICATION_EMAIL;
