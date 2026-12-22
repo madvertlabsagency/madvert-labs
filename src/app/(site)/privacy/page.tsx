@@ -24,6 +24,10 @@ export default function PrivacyPage() {
             cookies to measure visits and conversions.
           </p>
           <p>Booking a call creates a calendar event that includes the answers you provide. We only read calendar availability to show open times; no calendar details are shared with visitors.</p>
+          <p>
+            We use Klaviyo to send emails. If you sign up, or send us a form, we may email you about what you asked for and share useful marketing advice. Klaviyo may also record which
+            pages you view on this site once we know your email address. Every email has an unsubscribe link.
+          </p>
           <p>To ask what we hold about you or to have it deleted, contact us through the contact page.</p>
         </div>
       </div>

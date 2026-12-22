@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { Logo } from "@/components/ui/Logo";
 import { Cta } from "@/components/ui/Button";
+import { NewsletterForm } from "@/components/layout/NewsletterForm";
+import { klaviyoPublic } from "@/lib/klaviyo";
 import { GrowthRibbon } from "@/components/visuals/GrowthRibbon";
 import { footerNav, legalNav, office, officeLines, partnerNav, services, site, socialProfiles, whatsapp } from "@/lib/site";
 
@@ -18,6 +20,7 @@ export function Footer() {
                 {site.primaryCta.label}
               </Cta>
             </div>
+            {klaviyoPublic.newsletterListId ? <NewsletterForm /> : null}
             <address className="mt-10 not-italic text-[14.5px] leading-relaxed text-ink-2">
               <p className="t-label mb-3">
                 <Link href="/digital-marketing-agency-karachi" className="hover:text-ink">
