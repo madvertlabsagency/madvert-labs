@@ -164,6 +164,7 @@ export const socialProfiles = [
 export const partnerNav = [
   { label: "White Label for Agencies", href: "/white-label-partnership" },
   { label: "Custom Patch RFQs", href: "/custom-patches" },
+  { label: "Interior Design Leads", href: "/interior-design" },
 ];
 
 /** Small reference links in the footer's bottom bar. */
