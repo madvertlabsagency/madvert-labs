@@ -15,6 +15,35 @@ export const KLAVIYO_METRICS = {
   client: "Became Client",
 } as const;
 
+/** The email flows and segments filter on these exact words. */
+export type Industry = "Custom patches" | "Interior design" | "Solar" | "Real estate";
+
+const industryByTag: [prefix: string, industry: Industry][] = [
+  ["custom-patches", "Custom patches"],
+  ["patches", "Custom patches"],
+  ["interior-design", "Interior design"],
+];
+const industryByPath: [path: string, industry: Industry][] = [
+  ["/custom-patches", "Custom patches"],
+  ["/interior-design", "Interior design"],
+  ["/industries/solar-energy", "Solar"],
+  ["/industries/real-estate", "Real estate"],
+];
+
+/** Reads the industry from CRM tags. Unknown stays undefined, so a known value is never overwritten. */
+export function industryFromTags(tags: string[] = []): Industry | undefined {
+  const names = tags.map((t) => t.toLowerCase().trim().replace(/[\s_]+/g, "-"));
+  return industryByTag.find(([prefix]) => names.some((t) => t.startsWith(prefix)))?.[1];
+}
+
+/** The page's own form decides first, then the industry page the visitor arrived on. */
+export function industryFromLead(lead: Pick<LeadPayload, "service" | "attribution">): Industry | undefined {
+  const fromForm = industryFromTags(lead.service ? [lead.service] : []);
+  if (fromForm) return fromForm;
+  const landing = (lead.attribution.landing_page ?? "").replace(/^https?:\/\/[^/]+/, "").split(/[?#]/)[0];
+  return industryByPath.find(([path]) => landing === path || landing.startsWith(`${path}/`))?.[1];
+}
+
 export type KlaviyoEvent = {
   metric: string;
   /** Klaviyo keeps only the first event per profile, metric and uniqueId, so repeats are harmless. */
@@ -22,6 +51,7 @@ export type KlaviyoEvent = {
   email: string;
   name?: string;
   organization?: string;
+  industry?: Industry;
   properties?: Record<string, string | undefined>;
 };
 
@@ -45,7 +75,7 @@ export async function trackKlaviyo(e: KlaviyoEvent) {
         type: "event",
         attributes: {
           unique_id: e.uniqueId,
-          properties: e.properties ?? {},
+          properties: { ...e.properties, industry: e.industry },
           metric: { data: { type: "metric", attributes: { name: e.metric } } },
           profile: {
             data: {
@@ -55,6 +85,7 @@ export async function trackKlaviyo(e: KlaviyoEvent) {
                 first_name: first || undefined,
                 last_name: rest.join(" ") || undefined,
                 organization: e.organization || undefined,
+                properties: e.industry ? { industry: e.industry } : undefined,
               },
             },
           },
@@ -78,6 +109,7 @@ export async function sendKlaviyoLead(lead: LeadPayload) {
     email: lead.contact.email,
     name: lead.contact.name,
     organization: lead.contact.business,
+    industry: industryFromLead(lead),
     properties: {
       form: lead.kind,
       service: lead.service,
