@@ -1,0 +1,176 @@
+/* ───────────── Free SEO and AI search audit (sa-*) ───────────── */
+.sa-input {
+  width: 100%;
+  min-width: 0;
+  height: 56px;
+  padding: 0 20px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface-solid);
+  color: var(--ink);
+  font-size: 17px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.sa-input::placeholder {
+  color: var(--ink-3);
+}
+.sa-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+.sa-input[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+
+.is-pass {
+  --sa-tone: var(--success);
+}
+.is-warn {
+  --sa-tone: var(--warning);
+}
+.is-fail {
+  --sa-tone: var(--danger);
+}
+
+.sa-progress,
+.sa-bar {
+  height: 6px;
+  margin-top: 10px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--line);
+}
+.sa-progress span,
+.sa-bar span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--sa-tone, var(--accent));
+}
+.sa-progress span {
+  width: 35%;
+  animation: sa-slide 1.5s ease-in-out infinite;
+}
+@keyframes sa-slide {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(290%);
+  }
+}
+
+.sa-scores {
+  display: grid;
+  gap: 28px;
+}
+.sa-total {
+  display: grid;
+  align-content: center;
+  padding: 24px;
+  border-radius: 18px;
+  background: color-mix(in srgb, var(--sa-tone) 9%, var(--surface-solid));
+}
+.sa-total-value {
+  font-family: var(--font-display);
+  font-size: clamp(56px, 7vw, 84px);
+  font-weight: 650;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.sa-total-value span {
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--ink-3);
+}
+
+.sa-status {
+  flex: none;
+  justify-self: start;
+  align-self: start;
+  min-width: 84px;
+  padding: 4px 10px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--sa-tone);
+  background: color-mix(in srgb, var(--sa-tone) 13%, transparent);
+}
+.sa-check {
+  display: grid;
+  gap: 10px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+.sa-check:last-child {
+  border-bottom: 0;
+}
+.sa-locked {
+  margin-top: 16px;
+  padding: 24px;
+  border-radius: 18px;
+  background: var(--surface-glass-strong);
+}
+.sa-pitch {
+  margin-top: 36px;
+  padding-top: 32px;
+  border-top: 1px solid var(--line-strong);
+}
+@media (min-width: 768px) {
+  .sa-scores {
+    grid-template-columns: minmax(240px, 5fr) 7fr;
+    gap: 40px;
+  }
+  .sa-check {
+    grid-template-columns: 96px 1fr;
+    gap: 20px;
+  }
+}
+
+.sa-dialog {
+  width: min(100% - 32px, 500px);
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 0;
+  overflow-y: auto;
+  border: 1px solid var(--line-strong);
+  border-radius: 24px;
+  background: var(--surface-solid);
+  color: var(--ink);
+}
+.sa-dialog::backdrop {
+  background: rgb(5 9 18 / 0.72);
+}
+.sa-dialog[open] {
+  animation: sa-pop 0.24s ease-out both;
+}
+@keyframes sa-pop {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+.sa-dialog-inner {
+  position: relative;
+  padding: 24px;
+}
+@media (min-width: 640px) {
+  .sa-dialog-inner {
+    padding: 32px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sa-progress span {
+    width: 100%;
+    animation: none;
+    opacity: 0.5;
+  }
+  .sa-dialog[open] {
+    animation: none;
+  }
+}
