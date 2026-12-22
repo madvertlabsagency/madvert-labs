@@ -1,11 +1,10 @@
 "use client";
 
-import Link from "next/link";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
-import { track, trackConversion, trackLeadMagnet } from "@/analytics/track";
+import { track } from "@/analytics/track";
 import { Button, Cta } from "@/components/ui/Button";
-import { newEventId, TextField, Turnstile } from "@/forms/Fields";
 import { postJson } from "@/forms/submit";
+import { DownloadPdf, ToolLeadDialog } from "./ToolLead";
 import { groupLabels, SITE_AUDIT_NAME, SITE_AUDIT_SOURCE, type AuditCheck, type AuditGroup, type AuditPreview, type AuditReport, type CheckStatus } from "@/tools/site-audit/types";
 import "@/styles/site-audit.css";
 
@@ -60,129 +59,6 @@ function Scores({ data }: { data: Pick<AuditPreview, "score" | "groups" | "host"
           </li>
         ))}
       </ul>
-    </div>
-  );
-}
-
-function UnlockDialog({ open, preview, onClose, onUnlock }: { open: boolean; preview: AuditPreview; onClose: () => void; onUnlock: (r: AuditReport) => void }) {
-  const ref = useRef<HTMLDialogElement>(null);
-  const openedAt = useRef(0);
-  const eventId = useRef("");
-  const titleId = useId();
-  const [values, setValues] = useState({ firstName: "", email: "", phone: "" });
-  const [trap, setTrap] = useState("");
-  const [token, setToken] = useState<string>();
-  const [errors, setErrors] = useState<Record<string, string[]>>({});
-  const [error, setError] = useState<string | null>(null);
-  const [sending, setSending] = useState(false);
-  const count = preview.locked.length;
-
-  useEffect(() => {
-    const d = ref.current;
-    if (!d) return;
-    if (open && !d.open) {
-      openedAt.current ||= Date.now();
-      eventId.current ||= newEventId();
-      d.showModal();
-      trackLeadMagnet("lead_magnet_form_start", SITE_AUDIT_NAME);
-    } else if (!open && d.open) d.close();
-  }, [open]);
-
-  async function submit(e: React.FormEvent) {
-    e.preventDefault();
-    if (sending) return;
-    setSending(true);
-    setError(null);
-    setErrors({});
-    const res = await postJson("/api/tools/site-audit/report", { ...values, url: preview.url, website_confirm: trap, startedAt: openedAt.current, eventId: eventId.current, turnstileToken: token });
-    setSending(false);
-    if (!res.ok || !res.report) {
-      setErrors(res.fields ?? {});
-      setError(res.error ?? "Something went wrong. Please try again.");
-      return;
-    }
-    trackConversion("Lead", eventId.current, { content_name: "free-seo-audit" });
-    trackLeadMagnet("lead_magnet_conversion", SITE_AUDIT_NAME, { lead_source: SITE_AUDIT_SOURCE });
-    onUnlock(res.report as AuditReport);
-  }
-
-  const field = (name: keyof typeof values) => ({
-    name,
-    value: values[name],
-    onChange: (e: React.ChangeEvent<HTMLInputElement>) => setValues((v) => ({ ...v, [name]: e.target.value })),
-    error: errors[name]?.[0],
-  });
-
-  return (
-    <dialog ref={ref} className="sa-dialog" aria-labelledby={titleId} onClose={onClose} onClick={(e) => e.target === e.currentTarget && onClose()}>
-      <form onSubmit={submit} noValidate className="sa-dialog-inner">
-        <div className="flex items-start justify-between gap-4">
-          <h3 id={titleId} className="t-h3">
-            {count ? `See the other ${count} ${count === 1 ? "problem" : "problems"} and how to fix them` : "Open your full report"}
-          </h3>
-          <button type="button" onClick={onClose} aria-label="Close" className="grid h-10 w-10 flex-none place-items-center rounded-full border border-line text-ink">
-            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
-              <path d="M3 3l10 10M13 3L3 13" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
-            </svg>
-          </button>
-        </div>
-        <p className="mt-3 text-[15.5px] leading-relaxed text-ink-2">The full report for {preview.host} opens here straight away, with the fix for each problem and a PDF you can download.</p>
-        <div className="mt-6 grid gap-4">
-          <TextField label="First name" autoComplete="given-name" {...field("firstName")} />
-          <TextField label="Email address" type="email" inputMode="email" autoComplete="email" {...field("email")} />
-          <TextField label="WhatsApp number" type="tel" autoComplete="tel" optional {...field("phone")} />
-        </div>
-        <div aria-hidden="true" style={{ position: "absolute", left: "-10000px", width: 1, height: 1, overflow: "hidden" }}>
-          <label>
-            Leave this field empty
-            <input type="text" tabIndex={-1} autoComplete="off" value={trap} onChange={(e) => setTrap(e.target.value)} />
-          </label>
-        </div>
-        {open ? <Turnstile onToken={setToken} /> : null}
-        {error ? (
-          <p role="alert" className="mt-4 text-[14px] text-danger">
-            {error}
-          </p>
-        ) : null}
-        <Button type="submit" size="lg" arrow disabled={sending} className="mt-6 w-full">
-          {sending ? "Opening your report" : "Open My Full Report"}
-        </Button>
-        <p className="mt-4 text-[13px] text-ink-3">
-          We may follow up about your results. Unsubscribe any time. <Link href="/privacy" className="underline underline-offset-4">Privacy policy</Link>
-        </p>
-      </form>
-    </dialog>
-  );
-}
-
-function DownloadPdf({ report }: { report: AuditReport }) {
-  const [state, setState] = useState<"idle" | "working" | "failed">("idle");
-  async function download() {
-    setState("working");
-    try {
-      const { auditPdf } = await import("@/tools/site-audit/pdf");
-      const href = URL.createObjectURL(new Blob([(await auditPdf(report)) as BlobPart], { type: "application/pdf" }));
-      const a = document.createElement("a");
-      a.href = href;
-      a.download = `madvert-labs-audit-${report.host.replace(/[^a-z\d.-]/gi, "-")}.pdf`;
-      a.click();
-      setTimeout(() => URL.revokeObjectURL(href), 60_000);
-      trackLeadMagnet("lead_magnet_download", SITE_AUDIT_NAME);
-      setState("idle");
-    } catch {
-      setState("failed");
-    }
-  }
-  return (
-    <div className="mt-6">
-      <Button type="button" size="lg" onClick={download} disabled={state === "working"}>
-        {state === "working" ? "Preparing your PDF" : "Download the PDF Report"}
-      </Button>
-      {state === "failed" ? (
-        <p role="alert" className="mt-3 text-[14px] text-danger">
-          The PDF could not be created. Please try again.
-        </p>
-      ) : null}
     </div>
   );
 }
@@ -289,7 +165,13 @@ export function SiteAudit() {
       {shown ? (
         <div ref={results} tabIndex={-1} className="mt-10 outline-none" aria-label={`Audit results for ${shown.host}`} role="region">
           <Scores data={shown} />
-          {report ? <DownloadPdf report={report} /> : null}
+          {report ? (
+            <DownloadPdf
+              name={SITE_AUDIT_NAME}
+              filename={`madvert-labs-audit-${report.host.replace(/[^a-z\d.-]/gi, "-")}.pdf`}
+              build={() => import("@/tools/site-audit/pdf").then((m) => m.auditPdf(report))}
+            />
+          ) : null}
 
           {report ? (
             groupOrder.map((g) => {
@@ -351,14 +233,20 @@ export function SiteAudit() {
             </div>
           </div>
           {preview && !report ? (
-            <UnlockDialog
+            <ToolLeadDialog
               key={preview.checkedAt}
               open={popup}
-              preview={preview}
+              title={preview.locked.length ? `See the other ${preview.locked.length} ${preview.locked.length === 1 ? "problem" : "problems"} and how to fix them` : "Open your full report"}
+              text={`The full report for ${preview.host} opens here straight away, with the fix for each problem and a PDF you can download.`}
+              endpoint="/api/tools/site-audit/report"
+              payload={{ url: preview.url }}
+              name={SITE_AUDIT_NAME}
+              slug="free-seo-audit"
+              source={SITE_AUDIT_SOURCE}
               onClose={closePopup}
-              onUnlock={(r) => {
+              onDone={(res) => {
                 setPopup(false);
-                setReport(r);
+                setReport(res.report as AuditReport);
               }}
             />
           ) : null}

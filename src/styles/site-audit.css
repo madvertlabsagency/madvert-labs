@@ -174,3 +174,38 @@
     animation: none;
   }
 }
+
+/* Report tables (profit calculator) */
+.sa-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+.sa-table caption {
+  padding-bottom: 12px;
+  text-align: left;
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.sa-table th,
+.sa-table td {
+  padding: 11px 0 11px 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+  font-weight: 500;
+  color: var(--ink);
+}
+.sa-table td {
+  white-space: nowrap;
+}
+.sa-table th:first-child {
+  padding-left: 0;
+  text-align: left;
+}
+.sa-table thead th {
+  font-size: 13.5px;
+  color: var(--ink-3);
+}

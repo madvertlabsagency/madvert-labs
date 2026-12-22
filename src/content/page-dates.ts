@@ -38,6 +38,7 @@ export const pageDates: Record<string, string> = {
   "/glossary": "2026-10-27",
   "/insights": "2026-10-18",
   "/tools/cost-per-qualified-lead-calculator": "2026-10-18",
+  "/tools/profit-margin-roas-calculator": "2026-12-22",
   "/tools/free-seo-audit": "2026-12-22",
   "/studios": "2026-10-15",
   "/case-studies": "2026-10-15",

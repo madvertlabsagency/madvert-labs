@@ -66,7 +66,7 @@ export const topicClusters: TopicCluster[] = [
   {
     id: "paid-acquisition",
     name: "Meta Ads, Google Ads and paid acquisition",
-    topics: ["meta ads lead generation", "facebook ads agency", "google ads agency", "PPC agency", "performance marketing agency", "meta ads cost pakistan", "meta ads vs google ads", "lead forms vs landing pages"],
+    topics: ["meta ads lead generation", "facebook ads agency", "google ads agency", "PPC agency", "performance marketing agency", "meta ads cost pakistan", "meta ads vs google ads", "lead forms vs landing pages", "roas calculator", "profit margin calculator", "break-even roas"],
     intent: "Commercial: businesses hiring someone to run paid advertising for leads or sales.",
     pages: [
       { href: "/services/meta-ads", anchor: "Meta Ads lead generation", role: "primary" },
@@ -85,6 +85,7 @@ export const topicClusters: TopicCluster[] = [
       { href: "/case-studies/home-improvement-uae", anchor: "Home improvement leads in the UAE at $3.10", role: "proof" },
       { href: "/case-studies/tap-center-fitness", anchor: "Fitness Meta Ads at 8-9% CTR", role: "proof" },
       { href: "/industries/ecommerce", anchor: "Meta Ads for e-commerce brands", role: "industry" },
+      { href: "/tools/profit-margin-roas-calculator", anchor: "Profit margin and ROAS calculator", role: "tool" },
     ],
   },
   {
