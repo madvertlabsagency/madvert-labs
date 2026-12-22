@@ -630,6 +630,7 @@ export const industryPages: IndustryPage[] = [
       },
     ],
     related: [
+      { href: "/tools/profit-margin-roas-calculator", anchor: "Profit margin and ROAS calculator", note: "Work out your margin and break-even ROAS, returns included." },
       { key: "meta-ads", anchor: "Meta Ads campaigns", note: "How Facebook and Instagram campaigns are planned, built and tested." },
       { key: "studios", anchor: "Ad creative and video production", note: "Creator content, product video and statics for testing." },
       { key: "conversion", anchor: "Product and landing page optimisation", note: "Pages that turn paid traffic into purchases." },

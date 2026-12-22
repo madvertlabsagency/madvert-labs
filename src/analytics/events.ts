@@ -13,6 +13,7 @@ export type AnalyticsEvent =
   | "case_study_open"
   | "resource_download"
   | "site_audit_run"
+  | "profit_calculator_used"
   | "showreel_play"
   | "vsl_play"
   | "white_label_call_click"

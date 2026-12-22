@@ -332,6 +332,7 @@ export const servicePages: Record<string, ServicePageContent> = {
       },
     ],
     related: [
+      { href: "/tools/profit-margin-roas-calculator", anchor: "Profit margin and break-even ROAS calculator", note: "Find the ROAS your margin needs before you scale." },
       { href: "/industries/solar-energy", anchor: "Solar lead generation", note: "See how project type and property eligibility shape solar enquiries." },
       { key: "meta-ads", anchor: "Meta Ads lead generation", note: "Facebook and Instagram campaigns built for sales conversations." },
       { key: "google-ads", anchor: "Google Ads lead generation", note: "Search and Performance Max for buyers already looking." },
@@ -463,6 +464,7 @@ export const servicePages: Record<string, ServicePageContent> = {
       },
     ],
     related: [
+      { href: "/tools/profit-margin-roas-calculator", anchor: "Profit margin and break-even ROAS calculator", note: "Check what your store needs from its ads to make money." },
       { href: "/industries/real-estate", anchor: "Real estate lead generation", note: "See how investor qualification and agent follow-up fit into property campaigns." },
       { key: "client-acquisition", anchor: "The wider client acquisition system", note: "How paid social fits alongside search, SEO and AI search visibility." },
       { key: "performance-marketing", anchor: "Performance marketing across platforms", note: "Meta, Google and YouTube planned and measured together." },
