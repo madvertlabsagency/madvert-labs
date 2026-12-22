@@ -6,7 +6,7 @@ import { useCallback, useEffect, useId, useRef, useState } from "react";
 import { Logo } from "@/components/ui/Logo";
 import { Cta, Arrow } from "@/components/ui/Button";
 import { Icon3D } from "@/components/ui/Icon3D";
-import { mainNav, services, site, pillars } from "@/lib/site";
+import { industryNav, mainNav, services, site, pillars } from "@/lib/site";
 import { ThemeToggle } from "./ThemeToggle";
 
 export function Header() {
@@ -189,7 +189,7 @@ export function Header() {
                     See how Madvert works <Arrow />
                   </Link>
                 </div>
-                <ul className="col-span-12 grid grid-cols-3 gap-x-3 gap-y-1 xl:col-span-9 xl:gap-x-6 xl:gap-y-2">
+                <ul className="col-span-9 grid grid-cols-2 content-start gap-x-3 gap-y-1 xl:col-span-6 xl:gap-y-2">
                   {services.map((s) => (
                     <li key={s.href}>
                       <Link
@@ -222,6 +222,19 @@ export function Header() {
                     </Link>
                   </li>
                 </ul>
+                <div className="col-span-3 border-l border-line pl-6 xl:pl-8">
+                  <p className="t-label">Industries</p>
+                  <ul className="mt-3 grid">
+                    {industryNav.map((l) => (
+                      <li key={l.href}>
+                        <IndustryLink {...l} className="group/btn flex items-center justify-between gap-2 rounded-xl px-3 py-2.5 font-display text-[15px] font-semibold text-ink transition-colors hover:bg-glass-strong" />
+                      </li>
+                    ))}
+                  </ul>
+                  <Link href="/industries" className="group/btn mt-3 inline-flex items-center gap-2 px-3 text-[14px] font-semibold text-accent-text">
+                    All industries <Arrow />
+                  </Link>
+                </div>
               </div>
             </div>
           ) : null}
@@ -258,6 +271,16 @@ export function Header() {
                     ))}
                   </ul>
                 </li>
+                <li className="py-5">
+                  <p className="t-label mb-3">Industries</p>
+                  <ul className="grid grid-cols-2 gap-x-4">
+                    {industryNav.map((l) => (
+                      <li key={l.href}>
+                        <IndustryLink {...l} className="block py-2.5 font-display text-[16px] font-medium" />
+                      </li>
+                    ))}
+                  </ul>
+                </li>
                 {mainNav
                   .filter((i) => !("mega" in i))
                   .slice(1)
@@ -275,6 +298,19 @@ export function Header() {
           </div>
         ) : null}
     </>
+  );
+}
+
+function IndustryLink({ label, href, standalone, className }: (typeof industryNav)[number] & { className: string }) {
+  const track = { "data-track": "industry_card_click", "data-track-label": `menu ${label}` };
+  return standalone ? (
+    <a href={href} className={className} {...track}>
+      {label}
+    </a>
+  ) : (
+    <Link href={href} className={className} {...track}>
+      {label}
+    </Link>
   );
 }
 

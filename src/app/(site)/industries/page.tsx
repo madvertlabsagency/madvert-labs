@@ -9,7 +9,7 @@ import { SpSection } from "@/components/service-page/SpSection";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Arrow } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Section";
-import { industriesFaqs, industriesMeta, industriesPath, industryPages, otherProvenIndustries } from "@/content/industries";
+import { industriesFaqs, industriesMeta, industriesPath, industryPages, landingIndustries, otherProvenIndustries } from "@/content/industries";
 import { pageDates } from "@/content/page-dates";
 import { pageMetadata, schema } from "@/lib/seo";
 import { absoluteUrl } from "@/lib/site";
@@ -36,7 +36,7 @@ export default function IndustriesPage() {
               <DirectAnswer label="Industries at a glance" updated={updated}>
                 <p>
                   Madvert Labs builds lead generation and growth systems for real estate, solar energy, home services and e-commerce businesses, and has published work for
-                  fitness, bookkeeping, agencies, luxury interiors and events. Every industry on this page links to a real{" "}
+                  fitness, bookkeeping, agencies, luxury interiors and events. Almost every industry on this page links to a real{" "}
                   <Link href="/case-studies" className="sp-inline-link">
                     case study
                   </Link>{" "}
@@ -50,6 +50,22 @@ export default function IndustriesPage() {
 
       <SpSection id="industry-pages" label="Industry guides" title="Lead generation by industry">
         <ul className="grid grid-cols-1 gap-5 md:grid-cols-2">
+          {landingIndustries.map((p) => (
+            <li key={p.path} data-reveal>
+              <a
+                href={p.path}
+                data-track="industry_card_click"
+                data-track-label={p.path.slice(1)}
+                className="panel group/btn flex h-full flex-col p-7 transition-[border-color,transform] duration-300 hover:-translate-y-0.5 hover:border-line-strong"
+              >
+                <span className="t-label">{p.name}</span>
+                <h2 className="mt-3 inline-flex items-center gap-2 font-display text-[21px] font-semibold leading-snug text-ink">
+                  {p.title} <Arrow />
+                </h2>
+                <span className="mt-3 text-[15px] leading-relaxed text-ink-2">{p.summary}</span>
+              </a>
+            </li>
+          ))}
           {industryPages.map((p, i) => (
             <li key={p.slug} data-reveal style={{ ["--reveal-delay" as string]: (i % 2) * 60 }}>
               <Link

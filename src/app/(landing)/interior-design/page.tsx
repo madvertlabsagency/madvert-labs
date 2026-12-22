@@ -5,6 +5,22 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { DemoFunnel } from "@/landing/interior/DemoFunnel";
 import { Emails } from "@/landing/interior/Emails";
 import { BookingPanel, FunnelProvider, LeadPopup, StickyCta } from "@/landing/interior/Funnel";
+import {
+  CreativeBars,
+  EasyFormScene,
+  EveryoneScene,
+  FormVsFunnel,
+  I3D,
+  type Icon3D,
+  Journey,
+  LateReplyScene,
+  MediaBuying,
+  OfferScene,
+  PhoneCallScene,
+  PlanningTimeline,
+  RetargetAds,
+  Stack,
+} from "@/landing/interior/Scenes";
 import { FAQS, SOURCE_KEYS, SOURCES, sourceNumber } from "@/landing/interior/sources";
 import { BookButton, Cite, delay, Heading, Icon } from "@/landing/interior/ui";
 import { pageMetadata } from "@/lib/seo";
@@ -41,30 +57,12 @@ const BRIEF = [
 ];
 
 const FUNNEL_SHOTS = [
-  ["Property type", "Property type step: apartment, villa, townhouse or commercial"],
-  ["Property details", "Property details step: area, bedrooms and bathrooms"],
-  ["Project scope", "Project scope step: light upgrade, standard renovation or full turnkey fit-out"],
-  ["Finish level", "Finish level step: essential, premium or signature"],
-  ["Estimate review", "Estimate review step listing every answer"],
-  ["Free consultation", "Consultation booking calendar"],
-];
-
-const RETARGET = [
-  { who: "Watched the video, did not click", see: "A finished project and what it cost per sqft", ask: "Get your own estimate" },
-  { who: "Opened the page, did not start", see: "A designer answering the question they are afraid to ask", ask: "Answer one question" },
-  { who: "Started the form, did not finish", see: "“Your estimate is two questions away”", ask: "Finish the estimate" },
-  { who: "Finished, did not book a meeting", see: "A site walk-through with your team", ask: "Pick a time" },
-];
-
-const STACK = [
-  ["Offer and positioning", "One clear reason to choose you, for the projects you want more of."],
-  ["Video ads", "Script, shoot direction, editing and variations every month."],
-  ["Meta and Google Ads", "Media buying across Instagram, Facebook, Search and YouTube."],
-  ["Landing page and funnel", "Built in your brand, with your price ranges and your rules."],
-  ["Retargeting", "Separate ads for each point where people stop."],
-  ["Email and WhatsApp flows", "Follow-up that runs until they book, reply or say no."],
-  ["SEO and AI search", "So you also show up when they search or ask ChatGPT."],
-  ["CRM and reporting", "Every inquiry in one pipeline, tracked from the ad to the signed project."],
+  "Property type step: apartment, villa, townhouse or commercial",
+  "Property details step: area, bedrooms and bathrooms",
+  "Project scope step: light upgrade, standard renovation or full turnkey fit-out",
+  "Finish level step: essential, premium or signature",
+  "Estimate review step listing every answer",
+  "Consultation booking calendar",
 ];
 
 export default function InteriorDesignPage() {
@@ -144,10 +142,10 @@ export default function InteriorDesignPage() {
           <div className="container-x">
             <Heading id="problem-title" title="You are getting leads. You are not getting projects.">
               <p>
-                Your designer replies in five minutes. The answer is “price?”. Then “send me some designs first”. Then nothing. Your team is busy all day, and the pipeline is still empty.
+                Your team is busy all day, and the pipeline is still empty.
               </p>
               <p>
-                You are not alone in this. When Houzz asked U.S. interior designers about their top business challenges, 43% said finding prospective customers. It came ahead of the economy and rising costs.
+                You are not alone. 43% of U.S. interior designers told Houzz that finding customers is a top challenge.
                 <Cite k="houzzIndustry" />
               </p>
             </Heading>
@@ -182,51 +180,29 @@ export default function InteriorDesignPage() {
 
         {/* Why quality is low */}
         <section aria-labelledby="why-title" className="section-y border-t border-line">
-          <div className="container-x grid gap-12 lg:grid-cols-[1fr_1.35fr] lg:gap-16">
-            <div className="lg:sticky lg:top-28 lg:self-start">
-              <Heading id="why-title" title="Why the leads are bad, and why it is not your sales team">
-                <p>Bad leads are usually built in before the first call. These are the four places where it happens.</p>
-              </Heading>
-            </div>
-            <ol className="divide-y divide-line-strong border-y border-line-strong">
+          <div className="container-x">
+            <Heading id="why-title" title="Why the leads are bad, and why it is not your sales team">
+              <p>It goes wrong in four places, all before the first call.</p>
+            </Heading>
+            <ol className="mt-12 grid gap-5 md:grid-cols-2">
               {[
-                {
-                  t: "The form is too easy to send",
-                  b: (
-                    <>
-                      Meta&rsquo;s instant form is set to “More Volume” by default, and it fills in the name and number from the person&rsquo;s profile. Two taps and you have a “lead” who does not remember you.
-                      <Cite k="metaForms" />
-                    </>
-                  ),
-                  f: "We ask about the project first and the phone number last.",
-                },
-                {
-                  t: "The ad attracts everyone",
-                  b: "“Free 3D design” brings people who want a free 3D design. An ad with no price, no scope and no project type tells Meta to find anybody.",
-                  f: "The offer and the script call out the exact project you want.",
-                },
-                {
-                  t: "Nobody asked the hard questions",
-                  b: "Your designer finds out on the phone that it is one bedroom, a rented flat, or a project for 2029. That call cost you an hour.",
-                  f: "Size, scope, finish and start date are answered before you see the lead.",
-                },
-                {
-                  t: "The reply came too late, or only once",
-                  b: (
-                    <>
-                      Companies that contacted a lead within an hour were nearly 7 times as likely to qualify it as those that waited longer. In the same research, 23% of companies never replied at all.
-                      <Cite k="hbr" />
-                    </>
-                  ),
-                  f: "The calendar opens on the same page, and the follow-up runs by itself.",
-                },
-              ].map((x) => (
-                <li key={x.t} className="py-7" data-reveal>
-                  <h3 className="text-[1.35rem] font-extrabold tracking-tight">{x.t}</h3>
-                  <p className="mt-2.5 leading-relaxed text-muted">{x.b}</p>
-                  <p className="mt-3 flex items-start gap-2.5 font-semibold">
-                    <Icon name="check" className="mt-1 h-4 w-4 text-accent" stroke={3} /> {x.f}
-                  </p>
+                { s: <EasyFormScene />, t: "The form is too easy", b: <>Meta fills in the name and number for them.<Cite k="metaForms" /></>, f: "We ask about the project first." },
+                { s: <EveryoneScene />, t: "The ad attracts everyone", b: "“Free 3D design” brings people who want free designs.", f: "Our ads call out the project you want." },
+                { s: <PhoneCallScene />, t: "Nobody asked the hard questions", b: "Your designer finds out on the phone, an hour later.", f: "Size, scope and date come with the lead." },
+                { s: <LateReplyScene />, t: "The reply came too late", b: <>Within an hour, you are nearly 7 times as likely to qualify them.<Cite k="hbr" /></>, f: "They book a time on the same page." },
+              ].map((x, i) => (
+                <li key={x.t} className="card overflow-hidden shadow-md" data-reveal style={delay((i % 2) * 80)}>
+                  {x.s}
+                  <div className="p-6 sm:p-7">
+                    <h3 className="text-[1.45rem] font-extrabold leading-tight tracking-tight">{x.t}</h3>
+                    <p className="mt-2 text-muted">{x.b}</p>
+                    <p className="mt-4 flex items-start gap-2.5 text-[1.05rem] font-bold">
+                      <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[#0a8a5a] text-white">
+                        <Icon name="check" className="h-3.5 w-3.5" stroke={3.5} />
+                      </span>
+                      {x.f}
+                    </p>
+                  </div>
                 </li>
               ))}
             </ol>
@@ -236,69 +212,47 @@ export default function InteriorDesignPage() {
         {/* System */}
         <section id="system" aria-labelledby="system-title" className="theme-dark section-y">
           <div className="container-x">
-            <Heading id="system-title" title="How a stranger on Instagram becomes a site visit">
-              <p>Performance marketing means every step is measured, and each step does one job. This is the order we build it in.</p>
-            </Heading>
+            <Heading id="system-title" title="How a stranger on Instagram becomes a site visit" />
+            <Journey />
 
-            <div className="mt-14 space-y-16 lg:space-y-24">
-              <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-14" data-reveal>
+            <div className="mt-20 space-y-20 lg:mt-28 lg:space-y-28">
+              <div className="grid items-center gap-8 lg:grid-cols-[1fr_1.3fr] lg:gap-14" data-reveal>
                 <div>
-                  <h3 className="display h3">First, an offer worth answering</h3>
-                  <p className="lead mt-4">
-                    “Contact us for a quote” is not an offer. For Casa Elegance it was <b className="text-fg">“Get your interior design cost in 2 minutes”</b>. It gives the homeowner the one thing nobody wants to tell them, and it gives you their project details in return.
-                  </p>
+                  <h3 className="display h3">An offer worth answering</h3>
+                  <p className="lead mt-4">They get a price. You get their project details.</p>
                 </div>
-                <blockquote className="card p-7 sm:p-9">
-                  <p className="text-[clamp(1.5rem,3vw,2.2rem)] font-extrabold leading-[1.1] tracking-tight">“Planning to renovate your home in Dubai, Sharjah, or Ajman?”</p>
-                  <footer className="mt-4 text-muted">Opening line of the Casa Elegance video ad</footer>
-                </blockquote>
+                <OfferScene />
               </div>
 
-              <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-14" data-reveal>
-                <div className="visual-frame lg:order-2">
-                  <Image src={img("casa-ad-creatives")} alt="Real video ad creatives from the Casa Elegance campaign: a site engineer in a hard hat speaking to camera, and the estimate screen" width={1264} height={730} sizes="(min-width: 1024px) 560px, 100vw" className="h-auto w-full rounded-[0.85rem]" />
+              <div className="grid items-center gap-8 lg:grid-cols-[1.3fr_1fr] lg:gap-14" data-reveal>
+                <div className="visual-frame">
+                  <Image src={img("casa-ad-creatives")} alt="Real video ad creatives from the Casa Elegance campaign: a site engineer in a hard hat speaking to camera, and the estimate screen" width={1264} height={730} sizes="(min-width: 1024px) 660px, 100vw" className="h-auto w-full rounded-[0.85rem]" />
                 </div>
                 <div>
-                  <h3 className="display h3">Then a video ad that filters while it plays</h3>
-                  <p className="lead mt-4">
-                    We write the script, direct the shoot, edit it and cut several versions. A person on site in a hard hat, talking about real costs, stops a homeowner and gets skipped by everyone else.
-                  </p>
-                  <p className="mt-4 leading-relaxed text-muted">
-                    We put this much work into the video because creative drove 49% of the sales lift in a study of nearly 450 ad campaigns. Targeting drove 11%. Those were consumer goods, but the lesson carries over: the ad does most of the targeting.
-                    <Cite k="ncs" />
-                  </p>
+                  <h3 className="display h3">A video ad that filters while it plays</h3>
+                  <p className="lead mt-4">Homeowners stop. Everyone else scrolls on.</p>
+                  <div className="mt-6">
+                    <CreativeBars />
+                    <p className="mt-3 text-[0.9rem] text-muted">
+                      Share of sales lift, across nearly 450 consumer goods campaigns.
+                      <Cite k="ncs" />
+                    </p>
+                  </div>
                 </div>
-              </div>
-
-              <div className="grid items-start gap-8 lg:grid-cols-2 lg:gap-14" data-reveal>
-                <div>
-                  <h3 className="display h3">Then media buying that follows the project, not the click</h3>
-                  <p className="lead mt-4">A cheap lead is easy to buy. We decide where the money goes by who finishes the funnel and who books.</p>
-                </div>
-                <dl className="card divide-y divide-line px-6 sm:px-8">
-                  {[
-                    ["Test", "Different hooks, offers and property types run side by side on a small budget."],
-                    ["Cut", "Ads that bring names but no finished forms are switched off, even when the cost per lead looks good."],
-                    ["Scale", "Budget moves to the ads that bring the right scope and size."],
-                    ["Feed back", "We send your booked and signed projects back to Meta, so it looks for more people like them."],
-                  ].map(([k, v]) => (
-                    <div key={k} className="grid gap-1 py-5 sm:grid-cols-[6.5rem_1fr] sm:gap-4">
-                      <dt className="text-lg font-extrabold text-accent">{k}</dt>
-                      <dd className="text-muted">{v}</dd>
-                    </div>
-                  ))}
-                </dl>
               </div>
 
               <div data-reveal>
-                <div className="max-w-3xl">
-                  <h3 className="display h3">Then a landing page that does the first meeting for you</h3>
-                  <p className="lead mt-4">These are the screens from the Casa Elegance funnel. Six steps, from property type to a booked consultation.</p>
-                </div>
-                <ol className="no-scrollbar -mx-5 mt-8 flex snap-x gap-4 overflow-x-auto px-5 pb-2 md:-mx-8 md:px-8 lg:mx-0 lg:grid lg:grid-cols-3 lg:px-0">
-                  {FUNNEL_SHOTS.map(([t, alt], i) => (
-                    <li key={t} className="w-[17rem] shrink-0 snap-center overflow-hidden rounded-2xl border border-line lg:w-auto">
-                      <Image src={img(`casa-funnel-${i + 1}`)} alt={alt} width={365} height={i < 3 ? 416 : 463} sizes="(min-width: 1024px) 390px, 272px" className="aspect-[9/10] h-auto w-full object-cover object-top" />
+                <h3 className="display h3 max-w-3xl">Media buying that follows the project, not the click</h3>
+                <MediaBuying />
+              </div>
+
+              <div data-reveal>
+                <h3 className="display h3 max-w-3xl">A landing page that does the first meeting for you</h3>
+                <p className="lead mt-4">The Casa Elegance funnel, from property type to a booked consultation.</p>
+                <ol className="no-scrollbar -mx-5 mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-2 md:-mx-8 md:px-8 lg:mx-0 lg:grid lg:grid-cols-3 lg:gap-5 lg:px-0">
+                  {FUNNEL_SHOTS.map((alt, i) => (
+                    <li key={alt} className="w-[19rem] shrink-0 snap-center overflow-hidden rounded-[1.1rem] lg:w-auto">
+                      <Image src={img(`funnel-step-${i + 1}`)} alt={alt} width={820} height={934} sizes="(min-width: 1024px) 390px, 304px" className="h-auto w-full" />
                     </li>
                   ))}
                 </ol>
@@ -366,36 +320,42 @@ export default function InteriorDesignPage() {
         <section aria-labelledby="forms-title" className="section-y">
           <div className="container-x">
             <Heading id="forms-title" title="Why we do not recommend Meta lead forms">
-              <p>Meta is a great place to find homeowners. Its built-in form is a poor place to qualify them. It is made to be quick, and a project worth six figures is not a quick decision.</p>
+              <p>Meta is a great place to find homeowners. Its form is a poor place to qualify them.</p>
             </Heading>
-            <div className="mt-10 overflow-hidden rounded-[1.25rem] border border-line-strong bg-surface" data-reveal>
-              <table className="block w-full text-left md:table">
-                <thead className="block md:table-header-group">
-                  <tr className="grid grid-cols-2 border-b border-line-strong md:table-row">
-                    <th scope="col" className="hidden md:table-cell md:w-[24%] md:p-5"><span className="sr-only">Compared on</span></th>
-                    <th scope="col" className="p-4 font-semibold md:w-[36%] md:p-5 text-muted">Meta instant form</th>
-                    <th scope="col" className="bg-accent-soft p-4 font-extrabold md:p-5">Your own funnel</th>
+            <FormVsFunnel brief={BRIEF} />
+            <table className="mt-6 block w-full overflow-hidden rounded-[1.25rem] border border-line-strong bg-surface text-left" data-reveal>
+              <thead className="sr-only">
+                <tr>
+                  <th scope="col">Compared on</th>
+                  <th scope="col">Meta form</th>
+                  <th scope="col">Your funnel</th>
+                </tr>
+              </thead>
+              <tbody className="block divide-y divide-line">
+                {(
+                  [
+                    ["form", "First question", "Name and number", "What are we designing?"],
+                    ["page", "They see", "One ad", "Your work and prices"],
+                    ["chat", "If they leave", "You guess why", "You know the exact step"],
+                    ["calendar", "What is next", "You chase them", "They book you"],
+                  ] as [Icon3D, string, string, string][]
+                ).map(([icon, k, a, b]) => (
+                  <tr key={k} className="grid grid-cols-2 items-center gap-x-4 gap-y-3 px-5 py-5 md:grid-cols-[1.1fr_1fr_1.1fr] md:px-8">
+                    <th scope="row" className="col-span-2 flex items-center gap-4 text-lg font-extrabold md:col-span-1">
+                      <I3D name={icon} className="h-14 w-14 md:h-[4.5rem] md:w-[4.5rem]" /> {k}
+                    </th>
+                    <td className="flex items-center gap-2.5 text-muted">
+                      <Icon name="x" className="h-4 w-4 text-red-600" stroke={3.5} /> {a}
+                    </td>
+                    <td className="flex items-center gap-2.5 font-bold">
+                      <Icon name="check" className="h-4 w-4 text-[#0a8a5a]" stroke={3.5} /> {b}
+                    </td>
                   </tr>
-                </thead>
-                <tbody className="block md:table-row-group">
-                  {[
-                    ["First thing they do", "Confirm a pre-filled name and number", "Answer a question about their property"],
-                    ["What they see of you", "One ad and a form", "Your work, your prices, your team"],
-                    ["What you learn", "Contact details, unless you add questions", "Size, scope, finish, start date, drawings"],
-                    ["If they stop halfway", "You can show them the ad again", "You know which step they left, and answer that doubt"],
-                    ["What happens next", "Someone has to call them", "They pick a consultation time themselves"],
-                  ].map(([k, a, b]) => (
-                    <tr key={k} className="grid grid-cols-2 border-b border-line last:border-0 md:table-row">
-                      <th scope="row" className="col-span-2 px-4 pt-4 align-top font-bold md:p-5">{k}</th>
-                      <td className="p-4 align-top text-muted md:p-5">{a}</td>
-                      <td className="bg-accent-soft p-4 align-top md:p-5 font-semibold">{b}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            <p className="mt-5 max-w-3xl text-muted">
-              Casa Elegance is the proof. <b className="text-fg">All 111 inquiries came through the website funnel</b>, not a Meta form. The ad did its job on Instagram, and the qualifying happened on the page.
+                ))}
+              </tbody>
+            </table>
+            <p className="mt-6 text-lg">
+              <b>All 111 Casa Elegance inquiries came through the website funnel</b>, not a Meta form.
             </p>
           </div>
         </section>
@@ -405,23 +365,21 @@ export default function InteriorDesignPage() {
           <div className="container-x">
             <Heading id="retarget-title" title="Most people will not book on day one. We bring them back.">
               <p>
-                A kitchen takes 9.6 months to plan on average, and a living room 8.1 months.
-                <Cite k="houzzHome" /> Somebody who leaves your page today may still sign with a studio in spring. Retargeting makes sure they remember yours.
+                They plan for months.
+                <Cite k="houzzHome" /> So the ad they see next depends on where they stopped.
               </p>
             </Heading>
-            <ul className="mt-10 grid gap-4 md:grid-cols-2">
-              {RETARGET.map((r, i) => (
-                <li key={r.who} className="card p-6 sm:p-7" data-reveal style={delay(i * 60)}>
-                  <h3 className="text-lg font-extrabold">{r.who}</h3>
-                  <p className="mt-2 text-muted">They see: {r.see}</p>
-                  <p className="mt-4 inline-block rounded-lg bg-accent-soft px-3 py-1.5 text-[0.92rem] font-bold text-accent">{r.ask}</p>
-                </li>
-              ))}
-            </ul>
-            <p className="mt-8 max-w-3xl text-lg leading-relaxed" data-reveal>
-              Does it work? In a controlled experiment with an online home improvement seller, retargeting brought <b>14.6% more visitors</b> back to the site within four weeks.
-              <Cite k="retargeting" />
-            </p>
+            <PlanningTimeline />
+            <div className="mt-14">
+              <RetargetAds />
+            </div>
+            <div className="mt-12 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-7" data-reveal>
+              <b className="text-grad text-[clamp(3.4rem,7vw,5.5rem)] font-extrabold leading-none tracking-tighter">+14.6%</b>
+              <p className="max-w-md text-lg">
+                more visitors came back within four weeks, in a controlled test with a home improvement store.
+                <Cite k="retargeting" />
+              </p>
+            </div>
           </div>
         </section>
 
@@ -429,40 +387,47 @@ export default function InteriorDesignPage() {
         <section id="emails" aria-labelledby="emails-title" className="section-y border-t border-line">
           <div className="container-x">
             <Heading id="emails-title" title="They stopped replying. The emails did not.">
-              <p>A lead who goes quiet has not said no. They are waiting for a handover, a salary, or for two people to agree on a tile. So we keep emailing until they book, reply or say no.</p>
-              <p>These are not “just following up” emails. Each one helps them plan the project, in your brand.</p>
+              <p>We email until they book, reply or say no. Every email helps them plan, in your brand.</p>
             </Heading>
             <Emails />
             <div className="mt-12 grid gap-8 lg:grid-cols-[1fr_1.1fr] lg:gap-14">
               <div data-reveal>
                 <h3 className="display h3">Why email, in 2026?</h3>
-                <p className="lead mt-4">Because you own the list. Instagram decides who sees your post. Nobody decides who gets your email.</p>
-                <ul className="mt-6 divide-y divide-line-strong border-y border-line-strong">
-                  <li className="py-5">
-                    <b>It pays back.</b> 35% of marketing leaders report $10 to $36 for every $1 spent on email. Another 30% report $36 to $50.
-                    <Cite k="litmus" />
-                  </li>
-                  <li className="py-5">
-                    <b>Automated beats one-off.</b> Flows got a 5.58% click rate against 1.69% for single campaigns, across Klaviyo&rsquo;s customers, mostly online stores.
-                    <Cite k="klaviyo" />
-                  </li>
-                  <li className="py-5">
-                    <b>It matches how people renovate.</b> When planning takes eight or nine months, one phone call is not a follow-up plan.
-                    <Cite k="houzzHome" />
-                  </li>
-                </ul>
+                <p className="lead mt-4">Because you own the list. Instagram does not.</p>
+                <div className="mt-7 space-y-4 font-bold">
+                  {[["Automated flows", 5.58, "from-[#0057e0] to-[#00b4ff]"], ["One-off campaigns", 1.69, "from-[#5c7694] to-[#8fa6bf]"]].map(([l, n, c]) => (
+                    <div key={l}>
+                      <p className="flex justify-between">
+                        <span>{l}</span>
+                        <span>{n}% click</span>
+                      </p>
+                      <p className="mt-1.5 h-6 overflow-hidden rounded-full bg-surface-3">
+                        <span className={`sc-once block h-full rounded-full bg-gradient-to-r ${c}`} style={{ width: `${(Number(n) / 5.58) * 100}%` }} />
+                      </p>
+                    </div>
+                  ))}
+                </div>
+                <p className="mt-3 text-[0.9rem] text-muted">
+                  Across Klaviyo&rsquo;s customers, mostly online stores.
+                  <Cite k="klaviyo" />
+                </p>
+                <p className="mt-7 border-t border-line-strong pt-6 text-lg">
+                  <b className="text-grad block text-[2.6rem] font-extrabold leading-none tracking-tighter">$10 to $36</b>
+                  <span className="mt-2 block">back for every $1 spent on email, say 35% of marketing leaders. Another 30% say $36 to $50.
+                  <Cite k="litmus" /></span>
+                </p>
               </div>
               <div className="demo self-start overflow-hidden rounded-[1.4rem] shadow-lg" data-reveal>
                 <div className="p-6 sm:p-9">
                   <p className="text-[clamp(1.7rem,3.4vw,2.5rem)] font-extrabold leading-[1.04] tracking-tight">What does a villa fit-out really cost in Dubai?</p>
-                  <p className="mt-4 text-white/70">Get the 2-page price guide: cost per sqft for each finish, what quotes leave out, and what to ask before you sign.</p>
+                  <p className="mt-4 text-white/70">Get the 2-page price guide.</p>
                   <div className="mt-6 grid gap-2.5 sm:grid-cols-[1fr_auto]" aria-hidden>
                     <span className="rounded-xl border border-white/20 px-4 py-3.5 text-white/55">Email address</span>
                     <span className="demo-btn grid place-items-center">Send me the guide</span>
                   </div>
                 </div>
                 <p className="border-t border-white/10 px-6 py-4 text-[0.92rem] text-white/65 sm:px-9">
-                  Example of the sign-up we add to your website. It catches people who are not ready for an estimate yet, and puts them in the email flow.
+                  Example sign-up for your website. It catches people who are not ready for an estimate yet.
                 </p>
               </div>
             </div>
@@ -470,22 +435,15 @@ export default function InteriorDesignPage() {
         </section>
 
         {/* Full stack */}
-        <section aria-labelledby="stack-title" className="theme-dark section-y">
-          <div className="container-x grid gap-12 lg:grid-cols-[1fr_1.5fr] lg:gap-16">
-            <div>
+        <section aria-labelledby="stack-title" className="theme-dark stack-grad section-y">
+          <div className="container-x">
+            <div className="flex flex-col gap-7 lg:flex-row lg:items-end lg:justify-between">
               <Heading id="stack-title" title="One team for all of it">
-                <p>When the ad agency, the web developer and the email person are three companies, each one blames the other two. We run the full stack, so there is one number to look at and one team to call.</p>
+                <p className="text-white/85">One number to look at. One team to call.</p>
               </Heading>
-              <BookButton from="stack" className="mt-8" />
+              <BookButton from="stack" className="shrink-0 self-start !bg-none !bg-white lg:self-auto" />
             </div>
-            <dl className="grid gap-x-10 sm:grid-cols-2">
-              {STACK.map(([k, v]) => (
-                <div key={k} className="border-t border-line-strong py-5" data-reveal>
-                  <dt className="text-lg font-bold">{k}</dt>
-                  <dd className="mt-1.5 text-muted">{v}</dd>
-                </div>
-              ))}
-            </dl>
+            <Stack />
           </div>
         </section>
 
