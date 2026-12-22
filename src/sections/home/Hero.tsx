@@ -24,8 +24,10 @@ export function Hero() {
           <div data-reveal>
             <Eyebrow>Digital Marketing Agency · Karachi, Pakistan</Eyebrow>
           </div>
-          <h1 id="hero-title" data-reveal style={{ ["--reveal-delay" as string]: 80 }} className="t-display mt-7 !text-[clamp(38px,4.6vw,66px)]">
-            Your Business Does Not Need More Marketing. <span className="t-grad">It Needs a Growth System That Actually Works.</span>
+          <h1 id="hero-title" data-reveal style={{ ["--reveal-delay" as string]: 80 }} className="t-display mt-7 !text-[clamp(26px,8.4vw,56px)] lg:!text-[clamp(42px,4.1vw,60px)]">
+            <span className="block">You Need a </span>
+            <span className="t-grad block">Growth System, </span>
+            <span className="block">Not More Marketing.</span>
           </h1>
           <p data-reveal style={{ ["--reveal-delay" as string]: 160 }} className="t-lead measure mt-7">
             Madvert Labs is a digital marketing agency in Karachi, Pakistan. We connect branding, customer acquisition,
