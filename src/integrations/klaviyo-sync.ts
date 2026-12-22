@@ -1,6 +1,6 @@
 import "server-only";
 import { ghl, ghlConfig, type GhlConfig } from "./ghl";
-import { KLAVIYO_METRICS, klaviyoReady, trackKlaviyo, type KlaviyoEvent } from "./klaviyo";
+import { industryFromTags, KLAVIYO_METRICS, klaviyoReady, trackKlaviyo, type KlaviyoEvent } from "./klaviyo";
 
 /**
  * Tells Klaviyo what happened after the form: call booked, call held, call missed, became a client.
@@ -18,7 +18,7 @@ const PAGE = 100;
 const MAX_PAGES = 5;
 const BATCH = 5;
 
-type Contact = { id: string; email?: string; firstName?: string; lastName?: string; contactName?: string; companyName?: string };
+type Contact = { id: string; email?: string; firstName?: string; lastName?: string; contactName?: string; companyName?: string; tags?: string[] };
 export type Appointment = { id: string; appointmentStatus?: string; appoinmentStatus?: string; status?: string; startTime?: string; dateAdded?: string };
 type Won = { id: string; contactId?: string; contact?: { id?: string; email?: string; name?: string } };
 
@@ -101,7 +101,7 @@ export async function syncCrmToKlaviyo({ days = CONTACT_DAYS }: { days?: number 
           const res = await ghl<{ events?: Appointment[] }>(cfg.config, "appointments", "GET", `/contacts/${encodeURIComponent(c.id)}/appointments`);
           const name = [c.firstName, c.lastName].filter(Boolean).join(" ") || c.contactName;
           for (const a of res.events ?? []) {
-            for (const ev of appointmentEvents(a, now)) await send({ ...ev, email: c.email!, name, organization: c.companyName });
+            for (const ev of appointmentEvents(a, now)) await send({ ...ev, email: c.email!, name, organization: c.companyName, industry: industryFromTags(c.tags) });
           }
         } catch (err) {
           failed++;
