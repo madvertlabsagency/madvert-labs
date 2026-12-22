@@ -12,6 +12,7 @@ export type AnalyticsEvent =
   | "challenge_form_complete"
   | "case_study_open"
   | "resource_download"
+  | "site_audit_run"
   | "showreel_play"
   | "vsl_play"
   | "white_label_call_click"

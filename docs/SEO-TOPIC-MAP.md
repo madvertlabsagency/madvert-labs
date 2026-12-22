@@ -21,6 +21,7 @@ One search intent, one primary URL. The live version is `src/content/topic-map.t
 | C | Meta Ads for e-commerce | `/industries/ecommerce` | Earthly Elementals case study |
 | D. SEO / AI SEO / AEO | AI SEO services; AEO services; ChatGPT visibility | `/services/ai-seo-aeo` | `/glossary/ai-seo`, `/glossary/aeo`, `/insights/what-is-aeo`, SEO and AI Search Playbook |
 | D | SEO services in Karachi (590/mo, KD 11); SEO expert in Karachi (590/mo, KD 13); SEO services in Pakistan (1,600/mo, KD 33) | `/services/seo` | `/services/ai-seo-aeo` |
+| D | free SEO audit; SEO audit tool; SEO checker | `/tools/free-seo-audit` | `/services/seo`, `/services/ai-seo-aeo` |
 | D | what is AEO (long guide) | `/insights/what-is-aeo` | `/glossary/aeo` (short definition, links to the guide) |
 | D | SEO vs AEO vs GEO; what is GEO | `/insights/seo-vs-aeo-vs-geo` | `/services/ai-seo-aeo` |
 | C | Meta Ads vs Google Ads; lead forms vs landing pages; why Facebook leads don't convert | `/insights/meta-ads-vs-google-ads-lead-generation`, `/insights/facebook-lead-forms-vs-landing-pages`, `/insights/why-facebook-leads-dont-convert` | `/services/meta-ads`, `/services/google-ads` |

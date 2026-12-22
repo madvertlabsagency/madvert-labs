@@ -90,14 +90,14 @@ export function Header() {
         onMouseLeave={scheduleClose}
       >
         <div
-          className="container-x flex items-center justify-between gap-6 transition-[height] duration-300"
+          className="container-x flex items-center justify-between gap-3 transition-[height] duration-300"
           style={{ height: scrolled ? 64 : 76 }}
         >
           <div className="shrink-0">
             <Logo height={scrolled ? 26 : 30} priority className="transition-[height] duration-300" />
           </div>
 
-          <nav aria-label="Main" className="hidden xl:block">
+          <nav aria-label="Main" className="hidden min-[56.25rem]:block">
             <ul className="flex items-center gap-0.5">
               {mainNav.map((item) =>
                 "mega" in item && item.mega ? (
@@ -108,7 +108,7 @@ export function Header() {
                       aria-expanded={megaOpen}
                       aria-controls={megaId}
                       onClick={(e) => setMegaOpen((v) => (e.detail === 0 ? !v : true))}
-                      className={`relative flex h-10 items-center gap-1.5 whitespace-nowrap rounded-full px-3 text-[14px] font-medium transition-colors 2xl:px-3.5 2xl:text-[14.5px] ${
+                      className={`relative flex h-10 items-center gap-1.5 whitespace-nowrap rounded-full px-1.5 text-[13.5px] font-medium transition-colors xl:px-2.5 xl:text-[14px] 2xl:px-3.5 2xl:text-[14.5px] ${
                         isActive("/services") || megaOpen ? "text-ink" : "text-ink-2 hover:text-ink"
                       }`}
                     >
@@ -120,11 +120,11 @@ export function Header() {
                     </button>
                   </li>
                 ) : (
-                  <li key={item.href} onMouseEnter={scheduleClose}>
+                  <li key={item.href} onMouseEnter={scheduleClose} className={item.href === "/" ? "hidden xl:block" : undefined}>
                     <Link
                       href={item.href}
                       aria-current={isActive(item.href) ? "page" : undefined}
-                      className={`relative flex h-10 items-center whitespace-nowrap rounded-full px-3 text-[14px] font-medium transition-colors 2xl:px-3.5 2xl:text-[14.5px] ${
+                      className={`relative flex h-10 items-center whitespace-nowrap rounded-full px-1.5 text-[13.5px] font-medium transition-colors xl:px-2.5 xl:text-[14px] 2xl:px-3.5 2xl:text-[14.5px] ${
                         isActive(item.href) ? "text-ink" : "text-ink-2 hover:text-ink"
                       }`}
                     >
@@ -138,20 +138,21 @@ export function Header() {
           </nav>
 
           <div className="flex items-center gap-2.5 sm:gap-3">
-            <div className="hidden sm:block">
+            <div className="hidden 2xl:block">
               <ThemeToggle />
             </div>
-            <div className="sm:hidden">
+            <div className="2xl:hidden">
               <ThemeToggle compact />
             </div>
-            <div className="hidden md:block">
+            <div className="hidden md:max-[56.25rem]:block lg:block">
               <Cta href={site.shortCta.href} size="sm" track="strategy_call_click" trackLabel="header_cta">
-                {site.shortCta.label}
+                <span className="lg:max-xl:hidden">{site.shortCta.label}</span>
+                <span className="hidden lg:max-xl:inline">Book a Call</span>
               </Cta>
             </div>
             <button
               type="button"
-              className="grid h-10 w-10 place-items-center rounded-full border border-line bg-glass xl:hidden"
+              className="grid h-10 w-10 place-items-center rounded-full border border-line bg-glass min-[56.25rem]:hidden"
               aria-label={mobileOpen ? "Close menu" : "Open menu"}
               aria-expanded={mobileOpen}
               aria-controls="mobile-nav"
@@ -171,7 +172,7 @@ export function Header() {
             <div
               id={megaId}
               onMouseEnter={openMega}
-              className="anim-menu absolute inset-x-0 top-full z-[var(--z-menu)] hidden border-b xl:block"
+              className="anim-menu absolute inset-x-0 top-full z-[var(--z-menu)] hidden max-h-[calc(100dvh-64px)] overflow-y-auto border-b min-[56.25rem]:block"
               style={{
                 background: "var(--menu-bg)",
                 borderColor: "var(--menu-border)",
@@ -180,15 +181,15 @@ export function Header() {
                 WebkitBackdropFilter: "blur(18px)",
               }}
             >
-              <div className="container-x grid grid-cols-12 gap-8 py-9">
-                <div className="col-span-3 border-r border-line pr-8">
+              <div className="container-x grid grid-cols-12 gap-8 py-6 xl:py-9">
+                <div className="hidden border-r border-line pr-8 xl:col-span-3 xl:block">
                   <p className="t-label">What we do</p>
                   <p className="t-h3 mt-4">Everything between attention and revenue. Connected.</p>
                   <Link href="/services" className="group/btn mt-6 inline-flex items-center gap-2 text-[14px] font-semibold text-accent-text">
                     See how Madvert works <Arrow />
                   </Link>
                 </div>
-                <ul className="col-span-9 grid grid-cols-3 gap-x-6 gap-y-2">
+                <ul className="col-span-12 grid grid-cols-3 gap-x-3 gap-y-1 xl:col-span-9 xl:gap-x-6 xl:gap-y-2">
                   {services.map((s) => (
                     <li key={s.href}>
                       <Link
@@ -233,7 +234,7 @@ export function Header() {
             role="dialog"
             aria-modal="true"
             aria-label="Menu"
-            className="anim-fade fixed inset-0 z-[var(--z-drawer)] overflow-y-auto bg-[var(--surface-solid)] pt-[76px] xl:hidden"
+            className="anim-fade fixed inset-0 z-[var(--z-drawer)] overflow-y-auto bg-[var(--surface-solid)] pt-[76px] min-[56.25rem]:hidden"
           >
             <div className="bg-blueprint pointer-events-none absolute inset-0 opacity-60" aria-hidden="true" />
             <nav aria-label="Mobile" className="container-x relative pb-10 pt-6">

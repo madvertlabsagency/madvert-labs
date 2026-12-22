@@ -44,6 +44,7 @@ export function GET() {
     "## Optional",
     `- [Digital marketing agency in Karachi](${absoluteUrl("/digital-marketing-agency-karachi")})`,
     `- [Growth glossary](${absoluteUrl("/glossary")})`,
+    `- [Free SEO audit tool](${absoluteUrl("/tools/free-seo-audit")})`,
     `- [Cost per qualified lead calculator](${absoluteUrl("/tools/cost-per-qualified-lead-calculator")})`,
     `- [Press and media kit](${absoluteUrl("/press")})`,
     "",

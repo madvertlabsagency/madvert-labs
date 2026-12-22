@@ -7,6 +7,10 @@
       "schedule": "0 6 * * *"
     },
     {
+      "path": "/api/klaviyo/sync",
+      "schedule": "0 4 * * *"
+    },
+    {
       "path": "/api/indexnow/sync",
       "schedule": "30 5 * * *"
     },

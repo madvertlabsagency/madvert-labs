@@ -3,7 +3,17 @@ import { z } from "zod";
 import { attributionSchema } from "@/forms/schemas";
 import { getLeadMagnet } from "@/content/lead-magnets";
 import { clientIp, rateLimit } from "@/integrations/rate-limit";
+import { syncCrmToKlaviyo } from "@/integrations/klaviyo-sync";
 import { dispatchEvent } from "@/integrations/webhooks";
+
+let lastSync = 0;
+/** A booking just happened: give the CRM a moment to save it, then stop the "book a call" emails. */
+async function syncBooking() {
+  if (Date.now() - lastSync < 60_000) return;
+  lastSync = Date.now();
+  await new Promise((r) => setTimeout(r, 8000));
+  await syncCrmToKlaviyo({ days: 1 }).catch((e) => console.error("[events] klaviyo sync failed:", e instanceof Error ? e.message : e));
+}
 
 const schema = z.object({
   event: z.enum(["calendar_opened", "calendar_booked"]),
@@ -32,5 +42,6 @@ export async function POST(req: Request) {
       ...d.attribution,
     }),
   );
+  if (d.event === "calendar_booked") after(syncBooking);
   return NextResponse.json({ ok: true });
 }

@@ -70,7 +70,7 @@ export class GhlError extends Error {
   }
 }
 
-async function ghl<T>(cfg: GhlConfig, step: string, method: "GET" | "POST", path: string, body?: unknown): Promise<T> {
+export async function ghl<T>(cfg: GhlConfig, step: string, method: "GET" | "POST", path: string, body?: unknown): Promise<T> {
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), TIMEOUT_MS);
   let res: Response;

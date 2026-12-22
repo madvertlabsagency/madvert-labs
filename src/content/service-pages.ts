@@ -995,6 +995,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     ],
     related: [
       { key: "client-acquisition", anchor: "Paid and organic client acquisition", note: "How SEO works alongside paid media in one acquisition plan." },
+      { href: "/tools/free-seo-audit", anchor: "Free SEO audit tool", note: "Check one page and see what to fix first." },
       { key: "ai-seo-aeo", anchor: "Visibility in AI search answers", note: "Extend SEO foundations to Google AI Overviews, ChatGPT Search and Copilot." },
       { key: "google-ads", anchor: "Paid search while rankings build", note: "Capture search demand immediately with Google Ads." },
       { key: "web-development", anchor: "Fast, crawlable websites", note: "Technical foundations built in from the first line of code." },
@@ -1124,6 +1125,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     ],
     related: [
       { key: "client-acquisition", anchor: "Client acquisition, including AI search", note: "Where AI visibility fits with paid and organic demand." },
+      { href: "/tools/free-seo-audit", anchor: "Free AI search and SEO audit", note: "See whether AI search can read your page." },
       { key: "seo", anchor: "Search engine optimisation fundamentals", note: "Crawling, indexing and content: the base AI search depends on." },
       { key: "web-development", anchor: "Server-rendered, fast websites", note: "Sites whose content is readable without running scripts." },
       { key: "branding-marketing", anchor: "Consistent brand messaging and PR", note: "One clear story about the business, told the same way everywhere." },

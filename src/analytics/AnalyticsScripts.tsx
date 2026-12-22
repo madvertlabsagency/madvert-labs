@@ -1,4 +1,5 @@
 import Script from "next/script";
+import { klaviyoPublic } from "@/lib/klaviyo";
 import { analyticsIds } from "@/lib/site";
 
 /**
@@ -39,6 +40,7 @@ export function AnalyticsScripts() {
           {`!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','${pixel}');fbq('track','PageView');`}
         </Script>
       ) : null}
+      {klaviyoPublic.companyId ? <Script id="klaviyo" src={`https://static.klaviyo.com/onsite/js/${klaviyoPublic.companyId}/klaviyo.js`} strategy="lazyOnload" /> : null}
       {clarity ? (
         <Script id="clarity" strategy="lazyOnload">
           {`(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","${clarity}");`}
