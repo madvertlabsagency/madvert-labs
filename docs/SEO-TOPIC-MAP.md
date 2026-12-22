@@ -61,3 +61,7 @@ Published in batch 1 (27 October 2026): `/services/b2b-lead-generation`, `/insig
 | What an External Growth Department Does Week to Week | Founder POV | A | |
 | The Offer Is the Real Campaign | Founder POV | F | Link to Build That Offer |
 | Why Cheap Leads Can Be Expensive | Founder POV | B | |
+
+## Landing page: interior design leads
+
+`/interior-design` is the primary URL for "interior design leads" and "interior design lead generation" (UAE, US and others). `/interior-design/demo` is a noindex, shareable funnel demo; `?studio=Name` shows it under a prospect's name. Code: `src/app/(landing)`, `src/landing/interior`, `src/app/api/interior-lead`. Leads are tagged `interior-design-application` or `interior-design-popup` in GoHighLevel.

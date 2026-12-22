@@ -58,6 +58,7 @@ export const topicClusters: TopicCluster[] = [
       { href: "/industries", anchor: "Lead generation by industry", role: "industry" },
       { href: "/industries/real-estate", anchor: "Real estate lead generation", role: "industry" },
       { href: "/industries/home-services", anchor: "Home improvement lead generation", role: "industry" },
+      { href: "/interior-design", anchor: "Interior design leads for studios and fit-out firms", role: "industry" },
       { href: "/custom-patches", anchor: "Qualified custom patch RFQs", role: "primary" },
       { href: "/resources/qualified-lead-generation-playbook", anchor: "Qualified Lead Generation Playbook", role: "resource" },
     ],

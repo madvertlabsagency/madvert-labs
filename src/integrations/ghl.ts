@@ -115,12 +115,14 @@ export async function upsertContact(
     companyName?: string;
     website?: string;
     customFields: CustomFieldValue[];
+    /** Defaults to the Patches Partnership page. */
+    source?: string;
   },
 ) {
   const res = await ghl<{ new?: boolean; contact?: { id?: string } }>(cfg, "contact_upsert", "POST", "/contacts/upsert", {
     locationId: cfg.locationId,
-    ...contact,
     source: PATCHES_GHL.source,
+    ...contact,
   });
   const id = res.contact?.id;
   if (!id) throw new GhlError("contact_upsert", 200, "response had no contact id");
