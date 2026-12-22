@@ -65,7 +65,15 @@ export function LocationIndustries() {
       <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {karachiIndustries.map((ind) => (
           <li key={ind.name} className="rounded-2xl border border-line bg-glass p-5" data-reveal>
-            <p className="font-display text-[16px] font-semibold text-ink">{ind.name}</p>
+            <p className="font-display text-[16px] font-semibold text-ink">
+              {ind.page ? (
+                <Link href={ind.page} className="hover:text-accent-text">
+                  {ind.name}
+                </Link>
+              ) : (
+                ind.name
+              )}
+            </p>
             <p className="mt-1.5 text-[14px] text-ink-3">
               {ind.href ? (
                 <Link href={ind.href} className="sp-inline-link">

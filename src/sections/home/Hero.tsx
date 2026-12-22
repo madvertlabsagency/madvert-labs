@@ -22,14 +22,14 @@ export function Hero() {
       <div className="container-x relative grid grid-cols-1 items-center gap-14 lg:grid-cols-12 lg:gap-8">
         <div className="lg:col-span-7 xl:col-span-6">
           <div data-reveal>
-            <Eyebrow>Digital Marketing &amp; Growth Systems</Eyebrow>
+            <Eyebrow>Digital Marketing Agency · Karachi, Pakistan</Eyebrow>
           </div>
           <h1 id="hero-title" data-reveal style={{ ["--reveal-delay" as string]: 80 }} className="t-display mt-7 !text-[clamp(38px,4.6vw,66px)]">
             Your Business Does Not Need More Marketing. <span className="t-grad">It Needs a Growth System That Actually Works.</span>
           </h1>
           <p data-reveal style={{ ["--reveal-delay" as string]: 160 }} className="t-lead measure mt-7">
-            Madvert Labs connects branding, customer acquisition, conversion, creative, automation and technology into one
-            intelligent growth system built around your business.
+            Madvert Labs is a digital marketing agency in Karachi, Pakistan. We connect branding, customer acquisition,
+            conversion, creative, automation and technology into one growth system built around your business.
           </p>
           <p data-reveal style={{ ["--reveal-delay" as string]: 220 }} className="measure mt-4 text-[15.5px] leading-relaxed text-ink-3">
             So your ads stop working alone. Your leads stop falling through cracks. And your marketing starts feeling like one

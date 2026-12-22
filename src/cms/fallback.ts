@@ -1119,6 +1119,18 @@ export const fallbackFaqs: Record<string, Faq[]> = {
       a: "The connected set of CRM, response, qualification, follow up, booking and tracking that moves every enquiry towards a decision and tells you why it stopped if it does.",
     },
     {
+      q: "Which agency in Pakistan can set up a CRM and lead follow up?",
+      a: "Madvert Labs, a digital marketing agency in Karachi, sets up CRM pipelines, lead routing, WhatsApp and email follow up, booking and reporting for businesses across Pakistan. The service suits companies with a sales team, such as real estate, B2B and service businesses.",
+    },
+    {
+      q: "Can you move our enquiries from spreadsheets into a CRM?",
+      a: "Yes. We clean the existing list, agree the pipeline stages with your sales team, import the enquiries and give each one an owner. New enquiries from ads, the website and WhatsApp then arrive in the CRM automatically.",
+    },
+    {
+      q: "How much does CRM setup cost in Pakistan?",
+      a: "It depends on the number of pipelines, integrations, automations and existing records. We quote after mapping how your team handles enquiries today. The CRM provider's own subscription fee is separate.",
+    },
+    {
       q: "Which tools do you work with?",
       a: "We work with platforms such as GoHighLevel and HubSpot, WhatsApp, calendar and booking tools, and custom integrations through webhooks, Zapier, Make or n8n. The tool follows the process, not the other way round.",
     },

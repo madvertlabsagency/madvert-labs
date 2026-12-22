@@ -18,9 +18,9 @@ import { SpecialistServices } from "@/components/service-page/SpecialistServices
 
 const path = "/services/automation-revenue-systems";
 const description =
-  "CRM, AI agents, WhatsApp automation, follow up, booking and revenue tracking. Madvert Labs builds revenue systems that keep every opportunity moving.";
+  "CRM setup and marketing automation in Pakistan by Madvert Labs: pipelines, lead routing, WhatsApp and email follow up, AI agents, booking and revenue tracking.";
 
-export const metadata: Metadata = pageMetadata({ title: "CRM and Marketing Automation", description, path });
+export const metadata: Metadata = pageMetadata({ title: "CRM Setup and Marketing Automation in Pakistan", description, path });
 
 export default async function AutomationPage() {
   const faqs = await getFaqs("automation-revenue-systems");

@@ -80,6 +80,7 @@ export type ServiceKey =
   | "client-acquisition"
   | "performance-marketing"
   | "b2b-lead-generation"
+  | "real-estate-lead-generation"
   | "meta-ads"
   | "google-ads"
   | "seo"
@@ -142,6 +143,15 @@ export const serviceEntities: ServiceEntity[] = [
     definition:
       "B2B Lead Generation at Madvert Labs finds and qualifies business buyers for companies that sell to other companies, using paid social, paid search, landing pages and CRM follow up, and measures success by qualified meetings and RFQs rather than form fills.",
     serviceType: "B2B lead generation",
+    parent: "client-acquisition",
+  },
+  {
+    key: "real-estate-lead-generation",
+    name: "Real Estate Lead Generation and CRM in Pakistan",
+    path: "/services/real-estate-lead-generation-pakistan",
+    definition:
+      "Real Estate Lead Generation and CRM from Madvert Labs is a service for property developers, agencies and agents in Pakistan that generates enquiries through Meta Ads and Google Ads, qualifies them, and sets up the CRM pipeline, lead routing and WhatsApp follow up that move them towards site visits and sales conversations.",
+    serviceType: "Real estate lead generation and CRM setup",
     parent: "client-acquisition",
   },
   {
@@ -264,6 +274,8 @@ export const serviceAliases: Record<string, string> = {
   "/qualified-lead-generation": "/services/client-acquisition",
   "/lead-generation": "/services/client-acquisition",
   "/b2b-lead-generation": "/services/b2b-lead-generation",
+  "/real-estate-lead-generation": "/services/real-estate-lead-generation-pakistan",
+  "/services/real-estate-lead-generation": "/services/real-estate-lead-generation-pakistan",
   "/performance-marketing": "/services/performance-marketing",
   "/paid-advertising": "/services/performance-marketing",
   "/meta-ads": "/services/meta-ads",

@@ -12,7 +12,7 @@ export const karachiPath = "/digital-marketing-agency-karachi";
 export const karachiMeta = {
   title: "Digital Marketing Agency in Karachi",
   description:
-    "Madvert Labs is a digital marketing agency in Bahria Town Karachi offering Meta Ads, Google Ads, SEO, AEO, branding and CRM for businesses across Pakistan.",
+    "Marketing agency in Bahria Town Karachi: Meta Ads, Google Ads, SEO, AI search, social media, branding and CRM. Visit the office, WhatsApp us or book a free call.",
 };
 
 /** Services available from the Karachi team, in the order buyers most often ask for them. */
@@ -23,6 +23,8 @@ export const karachiServices: { key: ServiceKey; note: string }[] = [
   { key: "seo", note: "Technical SEO, service and location content and authority building for Google and Bing." },
   { key: "ai-seo-aeo", note: "Clear, crawlable, evidence-backed pages that AI search experiences can understand and cite." },
   { key: "branding-marketing", note: "Brand strategy, identity and messaging so the business looks as established as it is." },
+  { key: "social-media-management", note: "Content planning, production and publishing in Urdu and English for the platforms your customers use." },
+  { key: "real-estate-lead-generation", note: "Property campaigns with buyer qualification, CRM pipeline and WhatsApp follow up for developers and agencies." },
   { key: "automation-revenue-systems", note: "CRM pipelines and WhatsApp and email follow up so enquiries are answered quickly." },
 ];
 
@@ -46,15 +48,15 @@ export const karachiSteps = [
 ];
 
 /** Industries backed by a real case study or a real video testimonial. */
-export const karachiIndustries: { name: string; source: string; href?: string }[] = [
-  { name: "Solar and renewable energy", source: "Cellsol Energy case study", href: "/case-studies/cellsol-energy" },
+export const karachiIndustries: { name: string; source: string; href?: string; page?: string }[] = [
+  { name: "Solar and renewable energy", source: "Cellsol Energy case study", href: "/case-studies/cellsol-energy", page: "/industries/solar-energy" },
   { name: "Fitness and wellness", source: "TAP Center case study", href: "/case-studies/tap-center-fitness" },
-  { name: "Health and wellness e-commerce", source: "Earthly Elementals PK case study", href: "/case-studies/earthly-elementals" },
+  { name: "Health and wellness e-commerce", source: "Earthly Elementals PK case study", href: "/case-studies/earthly-elementals", page: "/industries/ecommerce" },
   { name: "Events", source: "Video testimonial from The Event Planet" },
   { name: "Home chef and food business", source: "Video testimonial from DE Wooden Spoon" },
-  { name: "Real estate", source: "Dubai real estate case study", href: "/case-studies/dubai-real-estate-nigeria" },
+  { name: "Real estate", source: "Dubai real estate case study", href: "/case-studies/dubai-real-estate-nigeria", page: "/industries/real-estate" },
   { name: "Luxury interior design", source: "Dubai interior design case study", href: "/case-studies/dubai-interior-design" },
-  { name: "Home improvement", source: "UAE home improvement case study", href: "/case-studies/home-improvement-uae" },
+  { name: "Home improvement", source: "UAE home improvement case study", href: "/case-studies/home-improvement-uae", page: "/industries/home-services" },
   { name: "Bookkeeping and financial services", source: "Bookkeeping appointments case study", href: "/case-studies/bookkeeping-appointments" },
 ];
 
@@ -76,6 +78,10 @@ export const karachiFaqs: { q: string; a: string }[] = [
   {
     q: "Does Madvert Labs work with businesses outside Karachi?",
     a: "Yes. The office is in Karachi, but Madvert Labs works with businesses across Pakistan and internationally. Strategy calls, reporting and reviews can all happen online, and the published [case studies](/case-studies) include campaigns run in markets such as the UAE and the USA.",
+  },
+  {
+    q: "How do I choose between marketing agencies in Karachi?",
+    a: "Ask each agency for published results with the spend shown, who will own the ad accounts and data, how lead quality is measured and what happens after an enquiry arrives. The guide on [how to choose a digital marketing agency in Karachi](/insights/how-to-choose-digital-marketing-agency-karachi) has a full checklist to use on any agency, including Madvert Labs.",
   },
   {
     q: "Can we meet the team at the Karachi office?",

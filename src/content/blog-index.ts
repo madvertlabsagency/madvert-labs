@@ -22,4 +22,25 @@ export const blogEntries = articles
     updated: article.dateModified,
   }));
 
+/** Broad topic used to group guides, so one-off categories still sit next to related ones. */
+function topicOf(category: string) {
+  if (/seo/i.test(category)) return "search";
+  if (/advertising|performance|measurement/i.test(category)) return "paid";
+  if (/creative|branding/i.test(category)) return "creative";
+  if (/conversion|ecommerce/i.test(category)) return "ecommerce";
+  return category;
+}
+
+const guideRing = [...blogEntries].sort((a, b) => topicOf(a.category).localeCompare(topicOf(b.category)) || a.href.localeCompare(b.href));
+
+/**
+ * The next guides after `href` in a ring ordered by topic. Every guide links to `limit` others and
+ * is linked from about as many, so no article depends on the /insights index alone.
+ */
+export function moreGuides(href: string, exclude: string[] = [], limit = 4): BlogEntry[] {
+  const start = guideRing.findIndex((e) => e.href === href);
+  if (start < 0) return [];
+  return [...guideRing.slice(start + 1), ...guideRing.slice(0, start)].filter((e) => !exclude.includes(e.href)).slice(0, limit);
+}
+
 export type BlogEntry = (typeof blogEntries)[number];

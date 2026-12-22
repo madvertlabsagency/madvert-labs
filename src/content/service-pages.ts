@@ -59,7 +59,7 @@ export const servicePages: Record<string, ServicePageContent> = {
   /* ───────────────────────── Full Stack Digital Marketing ───────────────────────── */
   "digital-marketing": {
     key: "digital-marketing",
-    metaTitle: "Full Stack Digital Marketing Agency, Pakistan",
+    metaTitle: "Full Stack Digital Marketing Services in Pakistan",
     metaDescription:
       "Madvert Labs is a full stack digital marketing agency and consultant in Pakistan: strategy, paid media, creative, web, CRM and analytics run as one team.",
     short: "Full Stack Digital Marketing",
@@ -360,7 +360,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     short: "Meta Ads lead generation",
     shortTitle: "Meta Ads lead generation",
     eyebrow: "Meta Ads Lead Generation",
-    h1: "Meta Ads Lead Generation.",
+    h1: "Meta Ads Lead Generation Agency in Pakistan.",
     h1Accent: "Built for Sales Conversations, Not Form Fills.",
     answer: [
       "Madvert Labs treats the offer, the creative and the questions on the form as part of targeting, because Facebook and Instagram reward ads people actually respond to. The service sits inside the wider [Client Acquisition](/services/client-acquisition) pillar, and every published Madvert Labs case study listed below was built on Meta. Madvert Labs runs Meta campaigns from its [Karachi office](/digital-marketing-agency-karachi) for businesses in Pakistan and abroad, and Meta is one part of its wider [performance marketing](/services/performance-marketing) work.",
@@ -614,6 +614,153 @@ export const servicePages: Record<string, ServicePageContent> = {
     audience: "Companies that sell to other businesses",
   },
 
+  /* ───────────────────────── Real Estate Lead Generation and CRM (Pakistan) ───────────────────────── */
+  "real-estate-lead-generation": {
+    key: "real-estate-lead-generation",
+    metaTitle: "Real Estate Lead Generation and CRM in Pakistan",
+    metaDescription:
+      "Real estate lead generation in Pakistan by Madvert Labs: Meta Ads and Google Ads, buyer qualification, CRM pipeline setup, lead routing and WhatsApp follow up.",
+    short: "real estate lead generation and CRM",
+    shortTitle: "Real estate leads and CRM in Pakistan",
+    eyebrow: "Real Estate · Pakistan",
+    h1: "Real Estate Lead Generation in Pakistan.",
+    h1Accent: "With the CRM Follow Up Built In.",
+    answer: [
+      "Most property campaigns stop at the enquiry. This service covers both halves of the job: the [Meta Ads](/services/meta-ads) and [Google Ads](/services/google-ads) campaigns that bring buyers in, and the [CRM and automation](/services/automation-revenue-systems) that assigns, answers and tracks every one of them. Madvert Labs works from its [Karachi office](/digital-marketing-agency-karachi) with property businesses across Pakistan.",
+      "In a published campaign for a Dubai real estate company, Madvert Labs generated 142 BANT-qualified investor leads at AED 4.17 per lead and delivered them into the client's CRM ([read the case study](/case-studies/dubai-real-estate-nigeria)). That is one campaign in another market, not a forecast for a project in Pakistan.",
+    ],
+    glance: [
+      { label: "Built for", value: "Developers, real estate agencies and agents selling property in Pakistan to local or overseas buyers." },
+      { label: "Channels", value: "Meta Ads first, with Google Ads for people searching a project or location." },
+      { label: "CRM", value: "HubSpot, GoHighLevel or the CRM the sales team already uses." },
+      { label: "Measured by", value: "Cost per qualified lead, site visits booked and deals, where the CRM records them." },
+    ],
+    whoFor: {
+      title: "Which property businesses this is for",
+      items: [
+        "Developers launching a project or selling the remaining units in one.",
+        "Real estate agencies whose sales team is busy calling people who were never going to buy.",
+        "Sellers of investment property who want to reach overseas Pakistanis as well as local buyers.",
+        "Teams that keep enquiries in spreadsheets, notebooks or one person's WhatsApp and lose track of them.",
+      ],
+      notFor: [
+        "Businesses looking to buy a ready-made list of phone numbers. Madvert Labs generates enquiries for one client's own projects.",
+        "Projects whose approvals, prices or payment plans cannot yet be stated clearly in an advert.",
+      ],
+    },
+    problem: {
+      title: "Property enquiries are easy to get and easy to lose",
+      paragraphs: [
+        "A form that asks only for a name and number will fill up. Many of those people wanted to know a price, are looking in a different area or have no plan to buy this year. The sales team works through the list, stops trusting it, and the few serious buyers get the same late call as everyone else.",
+        "The second loss happens after the enquiry. Leads sit in Ads Manager or a spreadsheet until somebody downloads them, two agents call the same person while another lead gets no call, and nobody can say which campaign produced the site visits.",
+        "Buyers also differ. A family choosing a flat to live in, a local investor comparing payment plans and an overseas Pakistani who cannot visit this month need different messages, different questions and different follow up.",
+      ],
+    },
+    process: {
+      title: "How real estate enquiries become site visits",
+      intro: "Campaign and CRM are planned together, so the pipeline is ready before the first enquiry arrives.",
+      steps: [
+        { name: "Project, price band and buyer", text: "Agree which project is being sold, to whom, at what price band and payment plan. Local and overseas buyers are separated from the start." },
+        { name: "Campaigns on Meta and Google", text: "[Meta Ads](/services/meta-ads) reach buyers before they search. [Google Ads](/services/google-ads) reach people already searching for a project, an area or a property type." },
+        { name: "Qualification", text: "Lead forms or WhatsApp questions record budget, purpose, preferred location and timeline before a salesperson calls." },
+        { name: "CRM pipeline and lead routing", text: "Each enquiry enters the CRM with its answers and source, is assigned to one owner and moves through stages the sales team has agreed, such as new, contacted, site visit booked, negotiation and closed." },
+        { name: "WhatsApp and email follow up", text: "An automatic first reply confirms the enquiry and shares the next step. Reminders prompt the owner to call, and buyers who are not ready stay in a longer follow up sequence." },
+        { name: "Reporting to site visits and sales", text: "Cost per lead is reported next to qualified leads, site visits and closed deals, so budget follows the campaigns that sell property." },
+      ],
+    },
+    comparison: {
+      title: "Spreadsheet follow up or a CRM pipeline",
+      intro: "A spreadsheet can work for a handful of enquiries a week handled by one person. The difference shows when volume or team size grows.",
+      caption: "Managing real estate enquiries in a spreadsheet compared with a CRM",
+      rowHeader: "Task",
+      columns: ["Spreadsheet or chat", "CRM pipeline"],
+      highlight: 1,
+      rows: [
+        { label: "New enquiry", cells: ["Downloaded or typed in by hand", "Arrives automatically with source and answers"] },
+        { label: "Ownership", cells: ["Whoever calls first", "Assigned to one named salesperson"] },
+        { label: "Follow up", cells: ["Depends on memory", "Tasks, reminders and WhatsApp or email sequences"] },
+        { label: "Site visits", cells: ["Kept in separate calendars and chats", "Recorded as a stage on the lead"] },
+        { label: "Reporting", cells: ["Number of leads", "Leads, qualified leads, visits and deals by campaign"] },
+      ],
+    },
+    included: [
+      "Offer, audience and message for each project",
+      "Ad creative direction and copy in English, Urdu or both",
+      "Meta Ads and Google Ads campaign setup and management",
+      "Lead forms, landing pages and conversion tracking",
+      "Qualifying questions agreed with the sales team",
+      "CRM setup in HubSpot, GoHighLevel or an existing tool, including import of existing enquiries",
+      "Lead routing, WhatsApp and email follow up",
+      "Reporting from ad spend to qualified leads and site visits",
+    ],
+    excluded: [
+      "The advertising budget, which is paid directly to Meta and Google.",
+      "Property photography and video production, unless they are scoped with [Madvert Studios](/studios).",
+      "CRM and messaging subscription fees charged by the software providers.",
+      "Guaranteed lead numbers, lead prices or property sales.",
+    ],
+    examples: {
+      title: "What a real estate build can look like",
+      intro: "These are illustrations of scope, not client results.",
+      items: [
+        { name: "A new apartment project", text: "Separate campaigns for home buyers and investors, a form that asks about budget and timeline, and a pipeline that ends in a booked site visit." },
+        { name: "Overseas Pakistani buyers", text: "Campaigns in the countries where buyers live, messages about payment plans and documentation, and video call booking in place of a first site visit." },
+        { name: "An agency moving off spreadsheets", text: "Existing enquiries cleaned and imported, stages agreed with the team, and new leads from ads and WhatsApp routed to a named agent." },
+        { name: "Reviving old enquiries", text: "Past leads who agreed to be contacted are grouped by project and budget, then receive a relevant update instead of a mass message." },
+      ],
+    },
+    proof: {
+      title: "Published property campaign results",
+      intro: "The first case study is real estate. The second is related, not real estate: a Dubai interior design company whose inquiries were qualified by property type, scope and timeline. Both are from the UAE. No Pakistani real estate case study has been published yet.",
+      slugs: ["dubai-real-estate-nigeria", "dubai-interior-design"],
+    },
+    faqs: [
+      {
+        q: "Which agency in Pakistan can set up a CRM for a real estate company?",
+        a: "Madvert Labs, a digital marketing agency in Karachi, sets up CRM pipelines for real estate sales teams in Pakistan. The work covers pipeline stages, lead routing, WhatsApp and email follow up and reporting, using HubSpot, GoHighLevel or the CRM the company already has.",
+      },
+      {
+        q: "Who offers Meta Ads lead generation for real estate businesses in Pakistan?",
+        a: "Madvert Labs runs Facebook and Instagram lead generation for developers, agencies and agents in Pakistan. Campaigns are built around one project or offer and use qualifying questions, so the sales team can see budget, purpose and timeline before calling.",
+      },
+      {
+        q: "How do real estate companies move enquiries from spreadsheets into a CRM?",
+        a: "Clean the existing list first by removing duplicates and dead numbers, then agree the pipeline stages with the sales team, import the enquiries and assign each one an owner. After that, connect the ad forms, website and WhatsApp so new enquiries arrive automatically and nobody returns to the spreadsheet.",
+      },
+      {
+        q: "How much does real estate lead generation cost in Pakistan?",
+        a: "Madvert Labs quotes to scope and does not publish fixed packages. The cost depends on the channels, the number of projects, the creative needed and how complex the CRM is. The advertising budget is separate and is paid to Meta and Google.",
+      },
+      {
+        q: "Do you guarantee a cost per lead?",
+        a: "No. Cost per lead depends on the location, price band, offer, budget and how strict the qualifying questions are. Published case studies show what happened in specific campaigns and are not promises for another project.",
+      },
+      {
+        q: "Can you target overseas Pakistanis who want to buy property?",
+        a: "Yes. Campaigns can run in the countries where overseas buyers live, with their own message, questions and follow up times. The published real estate case study is a cross-border campaign, reaching investors in Nigeria for a project in Dubai.",
+      },
+      {
+        q: "Do you work with real estate companies in Lahore and Islamabad?",
+        a: "Yes. The Madvert Labs office is in Bahria Town Karachi, and campaigns, CRM setup and reporting are handled online for property businesses in other cities. Madvert Labs does not have an office in Lahore or Islamabad.",
+      },
+    ],
+    related: [
+      { href: "/industries/real-estate", anchor: "Lead generation for real estate companies", note: "The approach for property businesses in the UAE and other markets, with BANT questions." },
+      { key: "meta-ads", anchor: "Meta Ads lead generation", note: "How Facebook and Instagram campaigns are built and measured." },
+      { key: "automation-revenue-systems", anchor: "CRM and marketing automation", note: "Pipelines, routing and follow up after the enquiry arrives." },
+      { href: "/insights/whatsapp-lead-generation-funnels", anchor: "WhatsApp lead generation funnels", note: "How click-to-WhatsApp ads and follow up work together." },
+      { href: "/tools/cost-per-qualified-lead-calculator", anchor: "Cost per qualified lead calculator", note: "Work out what each serious enquiry costs from your own numbers." },
+    ],
+    resources: ["qualified-lead-generation-playbook", "automated-lead-engine", "revenue-leakage-audit"],
+    cta: {
+      title: "Selling Property in Pakistan?",
+      accent: "See Where Your Enquiries Are Being Lost.",
+      body: "We will look at the project, the current campaigns and what happens after an enquiry arrives before recommending anything.",
+      label: "Book a Real Estate Strategy Call",
+    },
+    audience: "Real estate developers, agencies and agents in Pakistan",
+  },
+
   /* ───────────────────────── Google Ads Lead Generation ───────────────────────── */
   "google-ads": {
     key: "google-ads",
@@ -623,7 +770,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     short: "Google Ads lead generation",
     shortTitle: "Google Ads lead generation",
     eyebrow: "Google Ads Lead Generation",
-    h1: "Google Ads Lead Generation.",
+    h1: "Google Ads Agency in Karachi, Pakistan.",
     h1Accent: "Be There When They Are Already Looking.",
     answer: [
       "Google Ads works best for services people actively search for, because the search itself shows intent. Madvert Labs runs it as part of [qualified client acquisition](/services/client-acquisition), connecting keywords, ad copy, landing pages and conversion tracking so budget follows the enquiries that become sales conversations. The Google Ads team works from the Madvert Labs [office in Karachi](/digital-marketing-agency-karachi) for businesses in Pakistan and internationally, and plans search alongside Meta under [performance marketing](/services/performance-marketing).",
@@ -735,13 +882,13 @@ export const servicePages: Record<string, ServicePageContent> = {
   /* ───────────────────────── SEO ───────────────────────── */
   seo: {
     key: "seo",
-    metaTitle: "SEO Services in Karachi, Pakistan",
+    metaTitle: "SEO Services in Karachi and Pakistan",
     metaDescription:
-      "SEO services from Madvert Labs in Karachi, Pakistan: technical SEO, service and location content, internal linking and authority building for Google and Bing.",
+      "SEO services in Karachi and across Pakistan from Madvert Labs: technical SEO, local SEO, service page content and authority building for Google and Bing.",
     short: "SEO",
     shortTitle: "SEO",
-    eyebrow: "Search Engine Optimisation",
-    h1: "Search Engine Optimisation (SEO).",
+    eyebrow: "SEO Agency · Karachi, Pakistan",
+    h1: "SEO Services in Karachi and Across Pakistan.",
     h1Accent: "Organic Demand the Business Owns.",
     answer: [
       "The work follows Google's and Bing's own guidance: pages that are easy to crawl, content written for people and signals that show the business is real and trustworthy. Paid campaigns stop when the budget stops, while organic visibility keeps working, which is why SEO sits alongside paid media inside [Client Acquisition](/services/client-acquisition). Madvert Labs provides SEO services from its [Karachi office](/digital-marketing-agency-karachi) to businesses in Pakistan and abroad.",
@@ -809,6 +956,22 @@ export const servicePages: Record<string, ServicePageContent> = {
       ],
     },
     faqs: [
+      {
+        q: "Does Madvert Labs provide SEO services in Karachi?",
+        a: "Yes. Madvert Labs is an SEO agency with an office in Bahria Town Karachi. The team works on technical SEO, local SEO, service page content and authority building for businesses in Karachi and other cities in Pakistan, and meets clients at the office or online.",
+      },
+      {
+        q: "How much do SEO services cost in Pakistan?",
+        a: "There is no standard rate. The cost depends on the size and condition of the website, how competitive the searches are, how much content is needed and whether local SEO is included. Madvert Labs agrees the scope and the fee after reviewing the site and does not publish fixed packages.",
+      },
+      {
+        q: "Should I hire an SEO expert or an SEO company?",
+        a: "One SEO expert can suit a small site with a clear, limited task such as an audit. An SEO company suits a business that needs technical fixes, writing, design and links to move together. In both cases, ask to see the deliverables before paying. The guide to [SEO audit deliverables](/insights/seo-audit-deliverables) lists what to expect.",
+      },
+      {
+        q: "What does local SEO include for a business in Karachi?",
+        a: "Local SEO covers the Google Business Profile, matching name, address and phone details across listings, a page that describes the real service area, and a fair process for asking customers for reviews. It helps a business appear in Google Maps and in searches with local intent.",
+      },
       {
         q: "How long does SEO take to show results?",
         a: "SEO is a long-term channel. Technical fixes can be picked up as soon as search engines recrawl the pages, while new content and authority usually take months to build. The timeline depends on competition, the site's history and how much work is needed, so Madvert Labs does not promise a date for a ranking.",
@@ -980,16 +1143,16 @@ export const servicePages: Record<string, ServicePageContent> = {
   /* ───────────────────────── Social Media Management ───────────────────────── */
   "social-media-management": {
     key: "social-media-management",
-    metaTitle: "Social Media Management for Established Businesses",
+    metaTitle: "Social Media Marketing Agency in Pakistan",
     metaDescription:
-      "Social Media Management from Madvert Labs: content strategy, calendars, creative, publishing and community management that keep your brand consistent.",
+      "Social media marketing and management in Pakistan by Madvert Labs, Karachi: content strategy, calendars, creative, publishing and community management.",
     short: "social media management",
     shortTitle: "Social media management",
     eyebrow: "Social Media Management",
-    h1: "Social Media Management.",
+    h1: "Social Media Management and Marketing in Pakistan.",
     h1Accent: "A Consistent Brand Between Campaigns.",
     answer: [
-      "The service is part of [Branding and Marketing](/services/branding-marketing) because organic social is often where a buyer checks whether a business is active, credible and worth contacting. The focus is consistency and quality, not volume for its own sake.",
+      "The service is part of [Branding and Marketing](/services/branding-marketing) because organic social is often where a buyer checks whether a business is active, credible and worth contacting. The focus is consistency and quality, not volume for its own sake. Madvert Labs is a social media marketing agency in [Karachi](/digital-marketing-agency-karachi) working with businesses across Pakistan, and runs paid campaigns separately under [Meta Ads](/services/meta-ads).",
     ],
     glance: [
       { label: "Platforms", value: "The ones the audience actually uses, such as Instagram, Facebook, LinkedIn or TikTok." },
@@ -1053,6 +1216,14 @@ export const servicePages: Record<string, ServicePageContent> = {
       ],
     },
     faqs: [
+      {
+        q: "Do you offer social media marketing packages in Pakistan?",
+        a: "Madvert Labs does not sell fixed packages by number of posts. The scope is agreed around platforms, formats, the amount of original video and who handles replies. When comparing packages from any agency, count [original pieces rather than resized versions](/insights/social-media-retainer-originals-and-versions).",
+      },
+      {
+        q: "Can you create social media content in Urdu?",
+        a: "Yes. Captions, scripts and video can be produced in Urdu, English or a mix of both. The choice follows how the audience speaks and is agreed in the content plan.",
+      },
       {
         q: "How many posts per week does a business need?",
         a: "There is no universal number. Consistency and quality matter more than volume. The right frequency depends on the platform, the audience and how much genuinely useful content the business can support, and it is agreed in the monthly plan.",

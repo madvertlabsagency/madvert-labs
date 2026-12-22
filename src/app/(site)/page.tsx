@@ -22,12 +22,13 @@ import { HireDepartment } from "@/sections/home/HireDepartment";
 import { IntroVideo } from "@/sections/home/IntroVideo";
 import { INTRO_TRANSCRIPT, INTRO_VIDEO } from "@/content/intro-video";
 
+const title = `Digital Marketing Agency in Pakistan | ${site.name}`;
 const description =
-  "Madvert Labs is your external growth department: paid acquisition, SEO and AEO, branding, conversion, CRM, automation and technology connected in one growth system.";
+  "Madvert Labs is a digital marketing agency in Karachi, Pakistan. Meta Ads, Google Ads, SEO, AI search, branding, CRM and automation run as one growth system.";
 
 export const metadata: Metadata = {
-  ...pageMetadata({ title: `${site.descriptor} | ${site.name}`, description, path: "/" }),
-  title: { absolute: `${site.descriptor} | ${site.name}` },
+  ...pageMetadata({ title, description, path: "/" }),
+  title: { absolute: title },
 };
 
 export default async function HomePage() {

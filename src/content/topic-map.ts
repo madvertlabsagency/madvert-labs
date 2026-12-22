@@ -42,11 +42,12 @@ export const topicClusters: TopicCluster[] = [
   {
     id: "qualified-leads",
     name: "Qualified lead generation",
-    topics: ["qualified lead generation", "B2B lead generation", "what is a qualified lead", "cost per qualified lead", "qualified RFQ", "lead qualification", "why facebook leads don't convert"],
+    topics: ["qualified lead generation", "B2B lead generation", "what is a qualified lead", "real estate lead generation pakistan", "real estate crm pakistan", "cost per qualified lead", "qualified RFQ", "lead qualification", "why facebook leads don't convert"],
     intent: "Commercial and informational: businesses tired of cheap leads that never buy.",
     pages: [
       { href: "/services/client-acquisition", anchor: "Qualified lead generation and client acquisition", role: "primary" },
       { href: "/services/b2b-lead-generation", anchor: "B2B lead generation", role: "primary" },
+      { href: "/services/real-estate-lead-generation-pakistan", anchor: "Real estate lead generation and CRM in Pakistan", role: "primary" },
       { href: "/insights/why-facebook-leads-dont-convert", anchor: "Why Facebook leads don't convert", role: "article" },
       { href: "/glossary/qualified-lead", anchor: "What is a qualified lead?", role: "definition" },
       { href: "/glossary/qualified-rfq", anchor: "What is a qualified RFQ?", role: "definition" },
@@ -88,7 +89,7 @@ export const topicClusters: TopicCluster[] = [
   {
     id: "seo-aeo",
     name: "SEO, AI SEO and answer engine optimisation",
-    topics: ["seo services", "ai seo", "answer engine optimisation", "aeo", "generative engine optimisation", "geo", "seo vs aeo vs geo", "aeo vs geo", "chatgpt visibility", "ai overviews", "ai for seo"],
+    topics: ["seo services", "seo services in karachi", "seo company in pakistan", "local seo", "ai seo", "answer engine optimisation", "aeo", "generative engine optimisation", "geo", "seo vs aeo vs geo", "aeo vs geo", "chatgpt visibility", "ai overviews", "ai for seo"],
     intent: "Commercial and informational: being found on Google, Bing and AI answers.",
     pages: [
       { href: "/services/ai-seo-aeo", anchor: "AI SEO and AEO services", role: "primary" },
@@ -111,6 +112,7 @@ export const topicClusters: TopicCluster[] = [
     pages: [
       { href: "/services/automation-revenue-systems", anchor: "CRM and marketing automation", role: "primary" },
       { href: "/services/ai-agents", anchor: "AI lead response agents", role: "primary" },
+      { href: "/services/real-estate-lead-generation-pakistan", anchor: "CRM and lead generation for real estate in Pakistan", role: "industry" },
       { href: "/insights/how-to-automate-lead-follow-up", anchor: "How to automate lead follow-up", role: "article" },
       { href: "/insights/whatsapp-lead-generation-funnels", anchor: "WhatsApp lead generation funnels", role: "article" },
       { href: "/glossary/revenue-response-system", anchor: "What is a revenue response system?", role: "definition" },
@@ -122,7 +124,7 @@ export const topicClusters: TopicCluster[] = [
   {
     id: "creative-brand",
     name: "Branding, creative and performance creative",
-    topics: ["branding agency", "ad creative production", "video ads", "social media management"],
+    topics: ["branding agency", "ad creative production", "video ads", "social media management", "social media marketing agency in pakistan"],
     intent: "Commercial: businesses that look smaller online than they are, or need ads that earn attention.",
     pages: [
       { href: "/services/branding-marketing", anchor: "Branding, creative and brand strategy", role: "primary" },
