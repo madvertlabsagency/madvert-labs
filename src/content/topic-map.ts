@@ -89,7 +89,7 @@ export const topicClusters: TopicCluster[] = [
   {
     id: "seo-aeo",
     name: "SEO, AI SEO and answer engine optimisation",
-    topics: ["seo services", "seo services in karachi", "seo company in pakistan", "local seo", "ai seo", "answer engine optimisation", "aeo", "generative engine optimisation", "geo", "seo vs aeo vs geo", "aeo vs geo", "chatgpt visibility", "ai overviews", "ai for seo"],
+    topics: ["seo services", "seo services in karachi", "seo company in pakistan", "local seo", "ai seo", "answer engine optimisation", "aeo", "generative engine optimisation", "geo", "seo vs aeo vs geo", "aeo vs geo", "chatgpt visibility", "ai overviews", "ai for seo", "seo audit", "free seo audit tool"],
     intent: "Commercial and informational: being found on Google, Bing and AI answers.",
     pages: [
       { href: "/services/ai-seo-aeo", anchor: "AI SEO and AEO services", role: "primary" },
@@ -102,6 +102,7 @@ export const topicClusters: TopicCluster[] = [
       { href: "/glossary/aeo", anchor: "What is AEO?", role: "definition" },
       { href: "/insights/what-is-aeo", anchor: "AEO explained for businesses in Pakistan", role: "article" },
       { href: "/resources/seo-ai-search-playbook", anchor: "SEO and AI Search Playbook", role: "resource" },
+      { href: "/tools/free-seo-audit", anchor: "Free SEO audit tool", role: "tool" },
     ],
   },
   {
