@@ -1,13 +1,12 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { CalendlyEmbed } from "@/components/booking/CalendlyEmbed";
 import { Btn, Confetti, Field, GlowMark, Icon, StatusPill } from "./kit";
 import { MissingPanel, type View } from "./PortalApp";
 import { Art3D } from "./art3d";
 import { StepHeader } from "./StepLayout";
 import { usePortal } from "./store";
-
-const BOOKED = /(booking|appointment|event)[\s_-]*(complete|completed|success|confirmed|booked|created|scheduled)/i;
 
 const REVIEW = ["Your business", "Your access", "Your current marketing", "Your assets", "Your offer", "Your customer journey", "Your tracking", "Your biggest growth opportunities"];
 
@@ -26,34 +25,6 @@ function BookKickoff({ go }: { go: (v: View) => void }) {
   const tz = typeof Intl !== "undefined" ? Intl.DateTimeFormat().resolvedOptions().timeZone : "";
   const businessDone = progress.byKey.business.status === "completed";
   const url = state.integrations.bookingUrl;
-
-  useEffect(() => {
-    if (!showCal) return;
-    const s = document.createElement("script");
-    s.src = "https://link.msgsndr.com/js/form_embed.js";
-    s.async = true;
-    document.body.appendChild(s);
-    let host = "";
-    try {
-      host = new URL(url).hostname;
-    } catch {}
-    const onMessage = (e: MessageEvent) => {
-      let origin = "";
-      try {
-        origin = new URL(e.origin).hostname;
-      } catch {
-        return;
-      }
-      if (origin !== host && !/(msgsndr|leadconnectorhq|gohighlevel)\.com$/.test(origin)) return;
-      const text = typeof e.data === "string" ? e.data : JSON.stringify(e.data ?? "");
-      if (BOOKED.test(text)) void call("kickoff", { source: "widget", timezone: tz });
-    };
-    window.addEventListener("message", onMessage);
-    return () => {
-      window.removeEventListener("message", onMessage);
-      s.remove();
-    };
-  }, [showCal, url, call, tz]);
 
   const checklist: { label: string; key: "business" | "access" | "assets" | "offer"; view: View }[] = [
     { label: "Business Information", key: "business", view: "business" },
@@ -140,13 +111,8 @@ function BookKickoff({ go }: { go: (v: View) => void }) {
           </div>
           {showCal ? (
             <div className="relative mt-6">
-              <iframe src={url} title="Book your Madvert kickoff call" className="block min-h-[900px] w-full rounded-[18px] border-0 bg-white sm:min-h-[760px]" style={{ overflow: "hidden" }} />
-              <p className="mt-3 text-center text-[13.5px] text-[#9fb0c6]">
-                Calendar not loading?{" "}
-                <a href={url} target="_blank" rel="noopener noreferrer" className="font-semibold text-[#7fdcff] underline underline-offset-2">
-                  Open the kickoff calendar in a new tab
-                </a>
-              </p>
+              <CalendlyEmbed url={url} title="Book your Madvert kickoff call"
+                onBooked={() => { void call("kickoff", { source: "widget", timezone: tz }); }} />
               <div className="mt-4 rounded-2xl bg-white/[0.06] p-4">
                 {!manual ? (
                   <button type="button" className="text-[14px] font-semibold text-[#7fdcff]" onClick={() => setManual(true)}>

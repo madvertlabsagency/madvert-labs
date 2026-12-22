@@ -92,10 +92,10 @@ Founder photography is included (`public/images/usama-abbas-dahri*`) and used in
 
 ## Booking calendar
 
-All booking CTAs lead to one calendar: the Madvert LeadConnector widget
-(`https://api.madvertlabs.com/widget/booking/pvk8u6OhzYeIizvLDelx`, override with `NEXT_PUBLIC_BOOKING_URL`).
+Website appointments use the Madvert Labs 30-minute Calendly event at
+https://calendly.com/madvertlabsagency/30min.
 
-* `<MadvertBookingCalendar />` is the only component that embeds it (lazy loaded near the viewport, auto resized by the widget's `form_embed.js`).
+* `<MadvertBookingCalendar />` loads the official inline widget near the viewport and offers a direct link.
 * `<BookingSection />` ("Partner Up with MADVERT Labs") sits before the footer on the home, service, Studios, What We Do, case studies, resources, about, contact and every lead magnet page, with contextual copy.
 * Any link to `#book` (header, mobile sticky CTA, service and final CTAs) smooth scrolls to that section, or opens the calendar in a modal (full screen sheet on mobile) on pages without one.
 * `calendar_open` fires when the calendar loads; `calendar_booking_complete` fires when the widget reports a completed booking through `postMessage` (best effort; treat the CRM's own appointment record as the source of truth).

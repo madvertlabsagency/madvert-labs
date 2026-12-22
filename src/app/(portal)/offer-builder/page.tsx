@@ -9,5 +9,5 @@ export const metadata: Metadata = {
 };
 
 export default function OfferBuilderPage() {
-  return <OfferBuilder bookingUrl={process.env.ONBOARDING_BOOKING_URL ?? booking.url} />;
+  return <OfferBuilder bookingUrl={booking.url} />;
 }
