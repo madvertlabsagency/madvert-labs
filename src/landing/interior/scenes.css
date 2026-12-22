@@ -1,0 +1,121 @@
+/*
+ * Small looping scenes for /interior-design. The base styles draw the finished picture, so with
+ * reduced motion (animations off in landing.css) every scene still reads as a still image.
+ */
+.sc {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 18rem;
+}
+.sc-blue { background: linear-gradient(145deg, #13c4ff, #0077f0 55%, #0046c8); color: #fff; }
+.sc-navy { background: radial-gradient(120% 120% at 85% 0%, #0b5fae, transparent 60%), linear-gradient(160deg, #0a1a31, #061021); color: #f2f6fa; }
+.sc-ice { background: linear-gradient(150deg, #c9eaff, #eef7ff 55%, #b9dcff); color: #0a101c; }
+.sc-gold { background: radial-gradient(110% 110% at 90% 0%, #8a5a18, transparent 62%), linear-gradient(160deg, #241a0c, #0d0a06); color: #fff6e4; }
+
+.sc-paper { background: #fff; color: #0a101c; border-radius: 1rem; box-shadow: 0 18px 40px -16px rgba(3, 18, 45, 0.5); }
+.sc-pill { display: inline-block; white-space: nowrap; border-radius: 999px; padding: 0.4rem 0.85rem; font-size: 0.85rem; font-weight: 700; background: #fff; color: #0a101c; box-shadow: 0 8px 22px -8px rgba(3, 18, 45, 0.5); }
+
+/* Appear, hold, leave. --d staggers items, --t is the length of the loop. */
+.sc-pop { animation: sc-pop var(--t, 7s) cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--d, 0) * 1s) infinite both; }
+@keyframes sc-pop {
+  0% { opacity: 0; transform: translateY(12px) scale(0.92); }
+  7%, 80% { opacity: 1; transform: none; }
+  88%, 100% { opacity: 0; transform: translateY(-6px) scale(0.98); }
+}
+
+.sc-float { animation: sc-float 4.5s ease-in-out calc(var(--d, 0) * 1s) infinite alternate; }
+@keyframes sc-float {
+  from { transform: translateY(-4px) rotate(-2deg); }
+  to { transform: translateY(6px) rotate(2deg); }
+}
+
+/* Finger tap */
+.sc-tap { position: absolute; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: rgba(10, 16, 28, 0.28); border: 2px solid #fff; animation: sc-tap 7s ease-in-out infinite; }
+@keyframes sc-tap {
+  0% { opacity: 0; transform: translate(60px, 50px); }
+  12%, 18% { opacity: 1; transform: none; }
+  21% { transform: scale(0.7); }
+  25%, 80% { opacity: 1; transform: none; }
+  90%, 100% { opacity: 0; transform: translate(60px, 50px); }
+}
+
+/* People pulled into the ad */
+.sc-fly { position: absolute; left: 50%; top: 50%; translate: -50% -50%; transform: translate(var(--x), var(--y)); animation: sc-fly 6s ease-in calc(var(--d, 0) * -1s) infinite; }
+@keyframes sc-fly {
+  0% { opacity: 0; transform: translate(calc(var(--x) * 1.25), calc(var(--y) * 1.25)); }
+  15%, 60% { opacity: 1; transform: translate(var(--x), var(--y)); }
+  92%, 100% { opacity: 0; transform: translate(0, 0) scale(0.4); }
+}
+
+/* Bars */
+.sc-bar { transform-origin: left; animation: sc-bar 6s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--d, 0) * 1s) infinite both; }
+@keyframes sc-bar {
+  0% { transform: scaleX(0); }
+  25%, 92% { transform: none; opacity: 1; }
+  100% { transform: none; opacity: 0; }
+}
+/* Real figures: the bar grows once when it scrolls into view, then stays. */
+.js [data-revealed] .sc-once { transform-origin: left; animation: sc-once 1.4s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--d, 0) * 1s + 0.2s) both; }
+@keyframes sc-once { from { transform: scaleX(0); } }
+.sc-rise { transform-origin: bottom; animation: sc-rise 5s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--d, 0) * 1s) infinite both; }
+@keyframes sc-rise {
+  0% { transform: scaleY(0.15); }
+  35%, 100% { transform: none; }
+}
+
+/* Test: the four ads take turns. Cut: weak ads go grey. Scale: the winner grows. */
+.sc-turn { animation: sc-turn 4s ease-in-out calc(var(--d, 0) * 1s) infinite; }
+@keyframes sc-turn {
+  0%, 30%, 100% { transform: none; }
+  12% { transform: translateY(-9px); }
+}
+.sc-cut { opacity: 0.32; filter: grayscale(1); animation: sc-cut 5s ease calc(var(--d, 0) * 1s) infinite; }
+@keyframes sc-cut {
+  0%, 22% { opacity: 1; filter: none; transform: none; }
+  34%, 92% { opacity: 0.32; filter: grayscale(1); transform: translateY(8px) rotate(5deg); }
+  100% { opacity: 1; filter: none; transform: none; }
+}
+.sc-x { animation: sc-x 5s ease calc(var(--d, 0) * 1s) infinite; }
+@keyframes sc-x {
+  0%, 24% { opacity: 0; transform: scale(2); }
+  32%, 92% { opacity: 1; transform: none; }
+  100% { opacity: 0; }
+}
+.sc-grow { transform: scale(1.35); animation: sc-grow 5s cubic-bezier(0.2, 0.8, 0.2, 1) infinite; }
+@keyframes sc-grow {
+  0%, 12% { transform: none; }
+  45%, 92% { transform: scale(1.35); }
+  100% { transform: none; }
+}
+.sc-orbit { animation: sc-orbit 5s linear infinite; }
+@keyframes sc-orbit { to { transform: rotate(360deg); } }
+
+/* The journey: a dot travels the line and each stop lights up as it passes. */
+.jr-line { position: absolute; background: rgba(120, 200, 255, 0.25); left: 2.5rem; top: 2.5rem; bottom: 2.5rem; width: 3px; border-radius: 3px; }
+.jr-run { position: absolute; inset: 0; animation: jr-y 8s linear infinite; }
+.jr-run::before { content: ""; position: absolute; top: -9px; left: -7.5px; width: 18px; height: 18px; border-radius: 50%; background: #ffd27a; box-shadow: 0 0 0 6px rgba(255, 210, 122, 0.25), 0 0 26px 6px rgba(255, 190, 80, 0.7); }
+@keyframes jr-y { from { transform: translateY(0); } to { transform: translateY(100%); } }
+@keyframes jr-x { from { transform: translateX(0); } to { transform: translateX(100%); } }
+.jr-stop { animation: jr-stop 8s ease-in-out calc(var(--i) * 2s - 0.5s) infinite; }
+@keyframes jr-stop {
+  0%, 20%, 100% { transform: none; }
+  7% { transform: scale(1.16) translateY(-4px); }
+}
+@media (min-width: 1024px) {
+  .jr-line { left: 10%; right: 10%; top: 3.75rem; bottom: auto; width: auto; height: 3px; }
+  .jr-run { animation-name: jr-x; }
+  .jr-run::before { top: -7.5px; left: -9px; }
+}
+
+.sc-strike { position: relative; }
+.sc-strike::after { content: ""; position: absolute; left: -2%; right: -2%; top: 52%; height: 4px; border-radius: 4px; background: #ff5a5f; transform-origin: left; animation: sc-bar 6s ease infinite both; }
+
+.sc-pulse { animation: sc-pulse 2.2s ease-in-out infinite; }
+@keyframes sc-pulse { 50% { transform: scale(1.05); } }
+
+/* Full stack section */
+.stack-grad { background: radial-gradient(70% 90% at 100% 0%, #00b4ff, transparent 60%), radial-gradient(60% 80% at 0% 100%, #0057e0, transparent 65%), linear-gradient(140deg, #04121f, #062c5e 60%, #0069c9); }
+.stack-card { background: linear-gradient(160deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.05)); border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 1.25rem; transition: transform 260ms, background-color 260ms; }
+.stack-card:hover { transform: translateY(-4px); background-color: rgba(255, 255, 255, 0.08); }

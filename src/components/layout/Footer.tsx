@@ -4,7 +4,7 @@ import { Cta } from "@/components/ui/Button";
 import { NewsletterForm } from "@/components/layout/NewsletterForm";
 import { klaviyoPublic } from "@/lib/klaviyo";
 import { GrowthRibbon } from "@/components/visuals/GrowthRibbon";
-import { footerNav, legalNav, office, officeLines, partnerNav, services, site, socialProfiles, whatsapp } from "@/lib/site";
+import { footerNav, industryNav, legalNav, office, officeLines, partnerNav, services, site, socialProfiles, whatsapp } from "@/lib/site";
 
 export function Footer() {
   return (
@@ -69,14 +69,24 @@ export function Footer() {
                 </li>
               ))}
             </ul>
+            <p className="t-label mt-10">Industries</p>
+            <ul className="mt-5 grid gap-3">
+              {industryNav.map((l) => (
+                <li key={l.href}>
+                  {/* A plain anchor: some of these are standalone landing pages (no client navigation). */}
+                  <a href={l.href} className="text-[15px] text-ink-2 transition-colors hover:text-ink">
+                    {l.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
             <p className="t-label mt-10">Partnerships</p>
             <ul className="mt-5 grid gap-3">
               {partnerNav.map((l) => (
                 <li key={l.href}>
-                  {/* /custom-patches is a separate static page, so a plain anchor (no client navigation). */}
-                  <a href={l.href} className="text-[15px] text-ink-2 transition-colors hover:text-ink">
+                  <Link href={l.href} className="text-[15px] text-ink-2 transition-colors hover:text-ink">
                     {l.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>

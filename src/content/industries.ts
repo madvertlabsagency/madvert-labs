@@ -701,3 +701,19 @@ export const industriesFaqs: { q: string; a: string }[] = [
 export function getIndustryPage(slug: string) {
   return industryPages.find((p) => p.slug === slug);
 }
+
+/** Industries with their own landing page outside the site layout. Shown first on /industries. */
+export const landingIndustries = [
+  {
+    name: "Interior Design",
+    path: "/interior-design",
+    title: "Interior design leads that come with a brief",
+    summary: "Video ads, a qualification funnel, retargeting and email for interior design and fit-out firms.",
+  },
+  {
+    name: "Custom Patches",
+    path: "/custom-patches",
+    title: "Qualified RFQs for custom patch businesses",
+    summary: "Buyers with a quantity, a design and a deadline, delivered to patch and embroidery businesses.",
+  },
+];

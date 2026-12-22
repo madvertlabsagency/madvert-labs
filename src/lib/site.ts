@@ -154,6 +154,19 @@ export const footerNav = [
   { label: "Contact Us", href: "/contact" },
 ];
 
+/**
+ * Industry pages, shown as a column in the main menu. /interior-design and /custom-patches are
+ * standalone landing pages outside the site layout, so they need a plain anchor (`standalone`).
+ */
+export const industryNav: { label: string; href: string; standalone?: boolean }[] = [
+  { label: "Interior Design", href: "/interior-design", standalone: true },
+  { label: "Custom Patches", href: "/custom-patches", standalone: true },
+  { label: "Real Estate", href: "/industries/real-estate" },
+  { label: "Solar Energy", href: "/industries/solar-energy" },
+  { label: "Home Services", href: "/industries/home-services" },
+  { label: "E-commerce", href: "/industries/ecommerce" },
+];
+
 /** Official company profiles, linked in the footer (the same URLs are in Organization sameAs). */
 export const socialProfiles = [
   { label: "LinkedIn", href: "https://www.linkedin.com/company/madvert-labs/" },
@@ -163,8 +176,6 @@ export const socialProfiles = [
 /** Offers for specific audiences, kept separate from the core services. */
 export const partnerNav = [
   { label: "White Label for Agencies", href: "/white-label-partnership" },
-  { label: "Custom Patch RFQs", href: "/custom-patches" },
-  { label: "Interior Design Leads", href: "/interior-design" },
 ];
 
 /** Small reference links in the footer's bottom bar. */
