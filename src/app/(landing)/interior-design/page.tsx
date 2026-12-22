@@ -351,7 +351,7 @@ export default function InteriorDesignPage() {
               </div>
               <div>
                 <p className="text-lg leading-relaxed">
-                  Each inquiry came with the property type, area, bedrooms and bathrooms, drawings, scope, finish level and start date.
+                  All 111 came through the website funnel. Each one arrived with the property type, area, bedrooms and bathrooms, drawings, scope, finish level and start date.
                 </p>
                 <p className="mt-4 text-[0.95rem] leading-relaxed text-muted">The case study counts inquiries. It does not report how many became signed projects, so we do not claim a number.</p>
                 <a href={CASE} className="btn btn-secondary mt-6" data-track="case_study_open" data-track-label="interior-design">
@@ -365,15 +365,15 @@ export default function InteriorDesignPage() {
         {/* Instant forms */}
         <section aria-labelledby="forms-title" className="section-y">
           <div className="container-x">
-            <Heading id="forms-title" title="Why we do not recommend Meta’s default lead form on its own">
-              <p>Meta is a great place to find homeowners. Its default form is a poor place to qualify them. It is made to be quick, and a project worth six figures is not a quick decision.</p>
+            <Heading id="forms-title" title="Why we do not recommend Meta lead forms">
+              <p>Meta is a great place to find homeowners. Its built-in form is a poor place to qualify them. It is made to be quick, and a project worth six figures is not a quick decision.</p>
             </Heading>
             <div className="mt-10 overflow-hidden rounded-[1.25rem] border border-line-strong bg-surface" data-reveal>
               <table className="block w-full text-left md:table">
                 <thead className="block md:table-header-group">
                   <tr className="grid grid-cols-2 border-b border-line-strong md:table-row">
                     <th scope="col" className="hidden md:table-cell md:w-[24%] md:p-5"><span className="sr-only">Compared on</span></th>
-                    <th scope="col" className="p-4 font-semibold md:w-[36%] md:p-5 text-muted">Default instant form</th>
+                    <th scope="col" className="p-4 font-semibold md:w-[36%] md:p-5 text-muted">Meta instant form</th>
                     <th scope="col" className="bg-accent-soft p-4 font-extrabold md:p-5">Your own funnel</th>
                   </tr>
                 </thead>
@@ -381,7 +381,7 @@ export default function InteriorDesignPage() {
                   {[
                     ["First thing they do", "Confirm a pre-filled name and number", "Answer a question about their property"],
                     ["What they see of you", "One ad and a form", "Your work, your prices, your team"],
-                    ["What you learn", "Contact details", "Size, scope, finish, start date, drawings"],
+                    ["What you learn", "Contact details, unless you add questions", "Size, scope, finish, start date, drawings"],
                     ["If they stop halfway", "You can show them the ad again", "You know which step they left, and answer that doubt"],
                     ["What happens next", "Someone has to call them", "They pick a consultation time themselves"],
                   ].map(([k, a, b]) => (
@@ -395,8 +395,7 @@ export default function InteriorDesignPage() {
               </table>
             </div>
             <p className="mt-5 max-w-3xl text-muted">
-              There are times when a Meta form makes sense, for example for people who already know you. When we use one, we add the project questions and the review step, so it is never just a name and a number.
-              <Cite k="metaForms" />
+              Casa Elegance is the proof. <b className="text-fg">All 111 inquiries came through the website funnel</b>, not a Meta form. The ad did its job on Instagram, and the qualifying happened on the page.
             </p>
           </div>
         </section>
