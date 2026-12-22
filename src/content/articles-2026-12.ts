@@ -4,7 +4,7 @@ export const december2026Articles: Article[] = [
   {
     "slug": "second-location-google-business-profile",
     "title": "Should Your Local SEO Agency Create a Second Google Business Profile?",
-    "metaTitle": "When a Second Business Location Qualifies for Google Maps",
+    "metaTitle": "When a Second Location Qualifies for Google Maps",
     "description": "Check a proposed branch against real staffing, customer access and service operations before paying an SEO agency to create or manage another Maps listing.",
     "category": "SEO & AI search",
     "eyebrow": "Buyer’s guide",
@@ -119,7 +119,7 @@ export const december2026Articles: Article[] = [
   {
     "slug": "after-hours-search-ads-call-schedule",
     "title": "Should Your Google Ads Agency Turn Off Search Ads After Hours?",
-    "metaTitle": "After-Hours Search Ads: Check Calls, Callbacks and Bookings",
+    "metaTitle": "After-Hours Search Ads: Calls and Callbacks",
     "description": "Compare after-hours bookings and callback costs before changing your Search ad schedule. Separate call-asset hours from the hours your campaign can run.",
     "category": "Paid advertising",
     "eyebrow": "Buyer’s guide",
@@ -3181,7 +3181,7 @@ export const december2026Articles: Article[] = [
   {
     "slug": "product-variant-url-seo-scope",
     "title": "Should You Pay an SEO Agency for a Page per Product Variant?",
-    "metaTitle": "Product Variant URLs: How to Scope an Ecommerce SEO Quote",
+    "metaTitle": "Product Variant URLs: Scoping an SEO Quote",
     "description": "Price a variant template, test a shared product link and check the selected SKU before commissioning dozens of colour and size pages.",
     "category": "SEO",
     "eyebrow": "Buyer’s guide",
@@ -3470,7 +3470,7 @@ export const december2026Articles: Article[] = [
   {
     "slug": "guest-checkout-redesign-pilot",
     "title": "Should You Pay for a Guest Checkout Redesign?",
-    "metaTitle": "Guest Checkout Redesign: A Buyer’s Pilot and Break-Even Test",
+    "metaTitle": "Guest Checkout Redesign: Pilot and Break-Even",
     "description": "Compare a guest checkout pilot with a full redesign using completed orders, contribution and support workload. Set a threshold before approving the quote.",
     "eyebrow": "Buyer’s guide",
     "category": "Ecommerce",
@@ -3569,7 +3569,7 @@ export const december2026Articles: Article[] = [
   {
     "slug": "creator-promo-code-commission-rules",
     "title": "Which Promo-Code Orders Should Earn a Creator Commission?",
-    "metaTitle": "Creator Promo Codes: Decide Which Orders Earn Commission",
+    "metaTitle": "Creator Promo Codes: Which Orders Earn?",
     "description": "Settle link and code conflicts, cancellations and coupon-site leakage before launch. Use an order-level example to calculate a defensible creator payout.",
     "eyebrow": "Buyer’s guide",
     "category": "Performance marketing",
@@ -3876,7 +3876,7 @@ export const december2026Articles: Article[] = [
   {
     "slug": "payment-gateway-ga4-referral-audit",
     "title": "Why Is Your Payment Gateway Getting Credit for Sales in GA4?",
-    "metaTitle": "GA4 Payment Gateway Referrals: What to Ask an Agency to Fix",
+    "metaTitle": "GA4 Payment Gateway Referrals: What to Fix",
     "description": "Trace a hosted checkout return, reconcile a test purchase and agree what evidence an analytics agency must deliver before reallocating marketing spend.",
     "eyebrow": "Buyer’s guide",
     "category": "Measurement",
@@ -3975,7 +3975,7 @@ export const december2026Articles: Article[] = [
   {
     "slug": "product-photography-shot-list-quote",
     "title": "How Many Product Photos Should You Buy per SKU?",
-    "metaTitle": "Product Photography Quotes: Count Views, Variants and Sets",
+    "metaTitle": "Product Photography Quotes: What to Count",
     "description": "Build a shot list from buyer questions, compare per-image and per-day quotes, and approve one difficult product before committing the full catalogue.",
     "eyebrow": "Buyer’s guide",
     "category": "Creative production",
@@ -4079,7 +4079,7 @@ export const december2026Articles: Article[] = [
   {
     "slug": "landing-page-ab-test-traffic-budget",
     "title": "Do You Have Enough Traffic to Buy a Landing-Page A/B Test?",
-    "metaTitle": "How to Check the Traffic Budget for a Landing-Page A/B Test",
+    "metaTitle": "Landing Page A/B Test: Check Your Traffic",
     "description": "Estimate how long a proposed split test can run using eligible visitors, baseline conversion and the smallest lift worth buying. Compare it with your deadline.",
     "eyebrow": "Buyer’s guide",
     "category": "Conversion optimisation",
@@ -4282,7 +4282,7 @@ export const december2026Articles: Article[] = [
   {
     "slug": "google-review-request-agency-scope",
     "title": "What Should a Local SEO Agency Deliver for Google Review Requests?",
-    "metaTitle": "Buying a Google Review Request Programme for a Local Business",
+    "metaTitle": "Google Review Requests: What to Buy",
     "description": "Agree who receives an invitation, test the branch link and measure delivery. Evaluate an agency proposal without relying on a promised number of five-star reviews.",
     "eyebrow": "Buyer’s guide",
     "category": "Local SEO",

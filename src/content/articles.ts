@@ -641,6 +641,7 @@ const allArticles: Article[] = [
     ],
     related: [
       { href: "/services/meta-ads", anchor: "Meta Ads Lead Generation", note: "Facebook and Instagram campaigns built to produce sales conversations, not just form fills." },
+      { href: "/services/real-estate-lead-generation-pakistan", anchor: "Real estate lead generation in Pakistan", note: "Property campaigns with qualification and CRM follow up built in." },
       { href: "/insights/meta-ads-cost-pakistan", anchor: "How much do Meta Ads cost in Pakistan?", note: "What drives CPM and cost per lead, and how to set a test budget." },
       { href: "/tools/cost-per-qualified-lead-calculator", anchor: "Cost Per Qualified Lead Calculator", note: "Turn spend, leads and qualification rate into CPQL and cost per closed deal." },
       { href: "/resources/meta-ads-pre-launch-checklist", anchor: "Meta Ads Pre-Launch Checklist", note: "The setup checks to run before a Meta campaign spends its first rupee." },

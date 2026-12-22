@@ -5,6 +5,7 @@ One search intent, one primary URL. The live version is `src/content/topic-map.t
 | Cluster | Topic / search intent | Primary URL | Supporting pages |
 |---|---|---|---|
 | A. Full stack / external growth department | full stack digital marketing agency; outsourced marketing department; external growth department | `/services/digital-marketing` | `/glossary/external-growth-department`, `/glossary/full-stack-digital-marketing`, `/growth-systems`, `/glossary/growth-system`, `/insights/performance-marketing-vs-digital-marketing`, `/insights/how-to-choose-digital-marketing-agency-karachi`, `/digital-marketing-agency-karachi`, Earthly Elementals and Dubai interior design case studies |
+| A | digital marketing agency Pakistan (320/mo, KD 8); best digital marketing agency in Pakistan (480/mo, KD 45) | `/` | `/services/digital-marketing` (services, outsourced department), `/about/facts` |
 | A | what is a growth system | `/growth-systems` | `/glossary/growth-system` (short definition), `/resources/growth-systems-audit` |
 | A | digital marketing agency Karachi | `/digital-marketing-agency-karachi` | `/insights/how-to-choose-digital-marketing-agency-karachi` |
 | B. Qualified lead generation | B2B lead generation; B2B lead generation agency | `/services/b2b-lead-generation` | B2B case studies, `/glossary/qualified-rfq`, `/custom-patches` |
@@ -12,13 +13,14 @@ One search intent, one primary URL. The live version is `src/content/topic-map.t
 | B | what is a qualified lead | `/glossary/qualified-lead` | `/services/client-acquisition` |
 | B | CPL vs CPQL; cost per qualified lead | `/tools/cost-per-qualified-lead-calculator` | `/glossary#cost-per-qualified-lead`, `/insights/lead-generation-vs-qualified-lead-generation` |
 | B | qualified RFQ; custom patch leads; patch business lead generation | `/custom-patches` (offer), `/glossary/qualified-rfq` (definition) | |
+| B | real estate lead generation Pakistan; real estate CRM Pakistan | `/services/real-estate-lead-generation-pakistan` | `/industries/real-estate` (UAE and other markets), Dubai real estate case study |
 | B | real estate / solar / home improvement lead generation | `/industries/real-estate`, `/industries/solar-energy`, `/industries/home-services` | matching case studies |
 | C. Paid acquisition | Meta Ads agency; Facebook ads lead generation | `/services/meta-ads` | `/insights/meta-ads-lead-generation-pakistan`, `/insights/meta-ads-cost-pakistan`, Meta Ads pre-launch checklist, solar and fitness case studies |
 | C | Google Ads agency | `/services/google-ads` | Texas solar case study |
 | C | performance marketing agency; paid advertising | `/services/performance-marketing` | `/insights/performance-marketing-vs-digital-marketing` |
 | C | Meta Ads for e-commerce | `/industries/ecommerce` | Earthly Elementals case study |
 | D. SEO / AI SEO / AEO | AI SEO services; AEO services; ChatGPT visibility | `/services/ai-seo-aeo` | `/glossary/ai-seo`, `/glossary/aeo`, `/insights/what-is-aeo`, SEO and AI Search Playbook |
-| D | SEO services Karachi / Pakistan | `/services/seo` | `/services/ai-seo-aeo` |
+| D | SEO services in Karachi (590/mo, KD 11); SEO expert in Karachi (590/mo, KD 13); SEO services in Pakistan (1,600/mo, KD 33) | `/services/seo` | `/services/ai-seo-aeo` |
 | D | what is AEO (long guide) | `/insights/what-is-aeo` | `/glossary/aeo` (short definition, links to the guide) |
 | D | SEO vs AEO vs GEO; what is GEO | `/insights/seo-vs-aeo-vs-geo` | `/services/ai-seo-aeo` |
 | C | Meta Ads vs Google Ads; lead forms vs landing pages; why Facebook leads don't convert | `/insights/meta-ads-vs-google-ads-lead-generation`, `/insights/facebook-lead-forms-vs-landing-pages`, `/insights/why-facebook-leads-dont-convert` | `/services/meta-ads`, `/services/google-ads` |
@@ -27,11 +29,13 @@ One search intent, one primary URL. The live version is `src/content/topic-map.t
 | E | AI lead response agent | `/services/ai-agents` | `/glossary/revenue-response-system` |
 | F. Creative / branding | branding agency; brand strategy | `/services/branding-marketing` | Brand Perception Checklist, Build That Offer |
 | F | ad creative and video production | `/studios` | Steal These Hooks, Stop the Scroll |
-| F | social media management | `/services/social-media-management` | |
+| F | social media marketing agency Pakistan (170/mo); social media management | `/services/social-media-management` | |
 | G. Technology | custom software; AI systems | `/services/tech-product-development` | Tech Opportunity Audit, AI Content Automation Playbook |
 | G | app development | `/services/app-development` | |
 | G | web development; landing pages; CRO | `/services/web-development` (build), `/services/conversion` (CRO and funnels) | Landing Pages That Sell, Conversion Leak Checklist |
 | White label | white label digital marketing; agency fulfillment partner; white label Meta Ads and lead generation | `/white-label-partnership` | Agency lead generation case study, `/services/digital-marketing` |
+
+Volumes and difficulty: Semrush, Pakistan, 1 December 2026.
 
 ## Cannibalisation rules
 

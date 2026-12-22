@@ -186,7 +186,7 @@ export const industryPages: IndustryPage[] = [
       },
       {
         q: "Does Madvert Labs work with real estate businesses in Pakistan?",
-        a: "Yes. Madvert Labs is based in [Karachi](/digital-marketing-agency-karachi) and can build the same offer, qualification and CRM system for developers, brokerages and agents in Pakistan. The published real estate case study is from Dubai, so Pakistani campaigns are planned and measured on their own numbers.",
+        a: "Yes. Madvert Labs is based in [Karachi](/digital-marketing-agency-karachi) and builds the same offer, qualification and CRM system for developers, brokerages and agents in Pakistan. See [real estate lead generation and CRM in Pakistan](/services/real-estate-lead-generation-pakistan). The published real estate case study is from Dubai, so Pakistani campaigns are planned and measured on their own numbers.",
       },
       {
         q: "How much does a real estate lead cost?",
@@ -199,6 +199,7 @@ export const industryPages: IndustryPage[] = [
     ],
     related: [
       { key: "meta-ads", anchor: "Meta Ads lead generation", note: "How Facebook and Instagram campaigns are built for sales conversations." },
+      { key: "real-estate-lead-generation", anchor: "Real estate lead generation in Pakistan", note: "Campaigns and CRM setup for developers, agencies and agents in Pakistan." },
       { key: "automation-revenue-systems", anchor: "CRM and follow up for property leads", note: "Pipelines, lead routing and WhatsApp follow up for sales teams." },
       { href: "/case-studies/dubai-real-estate-nigeria", anchor: "Dubai real estate investor case study", note: "The full write-up, with the BANT criteria and the PDF." },
       { href: "/tools/cost-per-qualified-lead-calculator", anchor: "Cost per qualified lead calculator", note: "Work out what each qualified enquiry really costs from your own numbers." },

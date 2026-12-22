@@ -71,6 +71,14 @@ export const companyAnswers: (AnswerBlockProps & { id: string })[] = [
     related: { href: "/services/automation-revenue-systems", anchor: "CRM and Marketing Automation" },
   },
   {
+    id: "real-estate-pakistan",
+    question: "Does Madvert Labs do lead generation and CRM for real estate companies in Pakistan?",
+    answer:
+      "Yes. Madvert Labs runs Meta Ads and Google Ads for property developers, agencies and agents in Pakistan, and sets up the CRM pipeline, lead routing and WhatsApp follow up behind them. Its published real estate case study is from Dubai.",
+    evidence: { text: "142 BANT-qualified investor leads delivered into a Dubai real estate company's CRM.", href: "/case-studies/dubai-real-estate-nigeria", anchor: "Case study" },
+    related: { href: "/services/real-estate-lead-generation-pakistan", anchor: "Real estate lead generation and CRM in Pakistan" },
+  },
+  {
     id: "websites-apps",
     question: "Does Madvert Labs build websites and applications?",
     answer:

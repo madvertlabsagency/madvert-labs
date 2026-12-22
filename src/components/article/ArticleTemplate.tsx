@@ -19,6 +19,7 @@ import { Arrow, Cta } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Section";
 import { GrowthRibbon } from "@/components/visuals/GrowthRibbon";
 import { articlePath, type Article, type ArticleBlock } from "@/content/articles";
+import { moreGuides } from "@/content/blog-index";
 import { founder, organization } from "@/lib/entities";
 import { absoluteUrl, site } from "@/lib/site";
 import { plainText, RichText } from "./RichText";
@@ -115,6 +116,7 @@ export function ArticleTemplate({
     { name: "Insights", path: "/insights" },
     { name: a.title, path },
   ];
+  const guides = moreGuides(path, a.related.map((r) => r.href));
   const proofStudies = (a.proof?.items ?? [])
     .map((it) => ({ it, study: fallbackCaseStudies.find((s) => s.slug === it.slug && !s.placeholder) }))
     .filter((x) => x.study);
@@ -294,6 +296,23 @@ export function ArticleTemplate({
                   ))}
                 </ul>
               </section>
+            ) : null}
+
+            {guides.length ? (
+              <nav className="mt-16 border-t border-line pt-14" aria-labelledby="more-guides-title">
+                <h2 id="more-guides-title" className="t-h3">
+                  More guides
+                </h2>
+                <ul className="mt-6 space-y-3 text-[16px] leading-relaxed">
+                  {guides.map((g) => (
+                    <li key={g.href}>
+                      <Link href={g.href} className="sp-inline-link">
+                        {g.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
             ) : null}
 
             <aside className="panel mt-16 p-7 sm:p-10" aria-labelledby="article-cta-title">
