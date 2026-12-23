@@ -68,6 +68,16 @@ Published in batch 1 (27 October 2026): `/services/b2b-lead-generation`, `/insig
 
 `/interior-design` is the primary URL for "interior design leads" and "interior design lead generation" (UAE, US and others). `/interior-design/demo` is a noindex, shareable funnel demo; `?studio=Name` shows it under a prospect's name. Code: `src/app/(landing)`, `src/landing/interior`, `src/app/api/interior-lead`. Leads are tagged `interior-design-application` or `interior-design-popup` in GoHighLevel.
 
+Guides that support it (`src/content/articles-interior-design.ts`, topic cluster `interior-design`), one question each. Their buttons, body links and related cards lead to `/interior-design` through the article's `landing` field:
+
+| Question | URL |
+|---|---|
+| How to get interior design clients | `/insights/how-to-get-interior-design-clients` |
+| Facebook and Instagram ads for interior designers | `/insights/facebook-ads-for-interior-designers` |
+| Questions to ask an interior design client | `/insights/interior-design-client-questions` |
+| Should interior designers show prices online | `/insights/should-interior-designers-show-prices` |
+| SEO for interior designers | `/insights/seo-for-interior-designers` |
+
 ## Guides published on 23 December 2026
 
 `src/content/articles-2026-12-guides.ts` holds the rest of the December plan. One buyer question per URL: `docs/seo/december-2026-campaign.csv` lists each question, its URL, the service page it supports and its status, including the three rows not written because a live page already answers them. Check that file before adding an article.

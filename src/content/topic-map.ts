@@ -109,6 +109,21 @@ export const topicClusters: TopicCluster[] = [
     ],
   },
   {
+    id: "interior-design",
+    name: "Interior design and fit-out marketing",
+    topics: ["interior design leads", "how to get interior design clients", "facebook ads for interior designers", "interior design client questionnaire", "interior design pricing on website", "seo for interior designers", "fit-out leads"],
+    intent: "Commercial and informational: owners and marketing heads of interior design and fit-out firms who want better inquiries.",
+    pages: [
+      { href: "/interior-design", anchor: "Interior design leads for studios and fit-out firms", role: "primary" },
+      { href: "/case-studies/dubai-interior-design", anchor: "111 interior design inquiries in Dubai", role: "proof" },
+      { href: "/insights/how-to-get-interior-design-clients", anchor: "How to get interior design clients", role: "article" },
+      { href: "/insights/facebook-ads-for-interior-designers", anchor: "Facebook and Instagram ads for interior designers", role: "article" },
+      { href: "/insights/interior-design-client-questions", anchor: "Questions to ask an interior design client", role: "article" },
+      { href: "/insights/should-interior-designers-show-prices", anchor: "Should interior designers show prices online?", role: "article" },
+      { href: "/insights/seo-for-interior-designers", anchor: "SEO for interior designers", role: "article" },
+    ],
+  },
+  {
     id: "crm-automation",
     name: "CRM, revenue response and automation",
     topics: ["crm automation", "crm implementation", "marketing automation", "whatsapp lead follow up", "how to automate lead follow up", "lead response time", "ai lead response agent", "revenue response system", "email marketing for service businesses", "real estate email marketing", "leads who did not book"],
