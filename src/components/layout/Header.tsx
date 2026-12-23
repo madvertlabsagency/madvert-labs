@@ -272,7 +272,7 @@ export function Header() {
                   <p className="t-label mb-3">Industries</p>
                   <ul className="grid grid-cols-2 gap-x-4">
                     {industryNav.map((l) => (
-                      <li key={l.href}>
+                      <li key={l.href} className={l.icon ? "col-span-2" : undefined}>
                         <IndustryLink item={l} className="flex items-center gap-2.5 py-2.5 font-display text-[16px] font-medium">
                           {l.icon ? <Image src={l.icon} alt="" width={240} height={240} sizes="36px" className="h-9 w-9" /> : null}
                           {l.label}
