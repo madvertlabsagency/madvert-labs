@@ -1,22 +1,25 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useCallback, useEffect, useId, useRef, useState } from "react";
+import { type ReactNode, useCallback, useEffect, useId, useRef, useState } from "react";
 import { Logo } from "@/components/ui/Logo";
 import { Cta, Arrow } from "@/components/ui/Button";
 import { Icon3D } from "@/components/ui/Icon3D";
-import { industryNav, mainNav, services, site, pillars } from "@/lib/site";
+import { type IndustryNavItem, industryNav, mainNav, services, site, pillars } from "@/lib/site";
 import { ThemeToggle } from "./ThemeToggle";
+
+type Mega = "services" | "industries";
 
 export function Header() {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
-  const [megaOpen, setMegaOpen] = useState(false);
+  const [megaOpen, setMegaOpen] = useState<Mega | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const megaId = useId();
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const megaTrigger = useRef<HTMLButtonElement>(null);
+  const megaTriggers = useRef<Partial<Record<Mega, HTMLButtonElement | null>>>({});
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -29,7 +32,7 @@ export function Header() {
   const [lastPath, setLastPath] = useState(pathname);
   if (lastPath !== pathname) {
     setLastPath(pathname);
-    setMegaOpen(false);
+    setMegaOpen(null);
     setMobileOpen(false);
   }
 
@@ -37,8 +40,8 @@ export function Header() {
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== "Escape") return;
       if (megaOpen) {
-        setMegaOpen(false);
-        megaTrigger.current?.focus();
+        setMegaOpen(null);
+        megaTriggers.current[megaOpen]?.focus();
       }
       setMobileOpen(false);
     };
@@ -56,23 +59,26 @@ export function Header() {
   useEffect(() => {
     if (!megaOpen) return;
     const onDown = (e: PointerEvent) => {
-      if (!(e.target as HTMLElement).closest("header")) setMegaOpen(false);
+      if (!(e.target as HTMLElement).closest("header")) setMegaOpen(null);
     };
     document.addEventListener("pointerdown", onDown);
     return () => document.removeEventListener("pointerdown", onDown);
   }, [megaOpen]);
 
-  const openMega = useCallback(() => {
+  const keepMega = useCallback(() => {
     if (closeTimer.current) clearTimeout(closeTimer.current);
-    setMegaOpen(true);
+  }, []);
+  const openMega = useCallback((m: Mega) => {
+    if (closeTimer.current) clearTimeout(closeTimer.current);
+    setMegaOpen(m);
   }, []);
   const scheduleClose = useCallback(() => {
     if (closeTimer.current) clearTimeout(closeTimer.current);
-    closeTimer.current = setTimeout(() => setMegaOpen(false), 140);
+    closeTimer.current = setTimeout(() => setMegaOpen(null), 140);
   }, []);
 
   const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname.startsWith(href));
-  const solid = scrolled || megaOpen;
+  const solid = scrolled || megaOpen !== null;
 
   return (
     <>
@@ -100,23 +106,25 @@ export function Header() {
           <nav aria-label="Main" className="hidden min-[56.25rem]:block">
             <ul className="flex items-center gap-0.5">
               {mainNav.map((item) =>
-                "mega" in item && item.mega ? (
-                  <li key={item.href} onMouseEnter={openMega}>
+                "mega" in item ? (
+                  <li key={item.href} onMouseEnter={() => openMega(item.mega)}>
                     <button
-                      ref={megaTrigger}
+                      ref={(el) => {
+                        megaTriggers.current[item.mega] = el;
+                      }}
                       type="button"
-                      aria-expanded={megaOpen}
+                      aria-expanded={megaOpen === item.mega}
                       aria-controls={megaId}
-                      onClick={(e) => setMegaOpen((v) => (e.detail === 0 ? !v : true))}
+                      onClick={(e) => setMegaOpen((v) => (e.detail === 0 && v === item.mega ? null : item.mega))}
                       className={`relative flex h-10 items-center gap-1.5 whitespace-nowrap rounded-full px-1.5 text-[13.5px] font-medium transition-colors xl:px-2.5 xl:text-[14px] 2xl:px-3.5 2xl:text-[14.5px] ${
-                        isActive("/services") || megaOpen ? "text-ink" : "text-ink-2 hover:text-ink"
+                        isActive(item.href) || megaOpen === item.mega ? "text-ink" : "text-ink-2 hover:text-ink"
                       }`}
                     >
                       {item.label}
-                      <svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" className={`transition-transform duration-200 ${megaOpen ? "rotate-180" : ""}`}>
+                      <svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" className={`transition-transform duration-200 ${megaOpen === item.mega ? "rotate-180" : ""}`}>
                         <path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
                       </svg>
-                      {isActive("/services") ? <ActiveDot /> : null}
+                      {isActive(item.href) ? <ActiveDot /> : null}
                     </button>
                   </li>
                 ) : (
@@ -171,7 +179,7 @@ export function Header() {
         {megaOpen ? (
             <div
               id={megaId}
-              onMouseEnter={openMega}
+              onMouseEnter={keepMega}
               className="anim-menu absolute inset-x-0 top-full z-[var(--z-menu)] hidden max-h-[calc(100dvh-64px)] overflow-y-auto border-b min-[56.25rem]:block"
               style={{
                 background: "var(--menu-bg)",
@@ -181,6 +189,7 @@ export function Header() {
                 WebkitBackdropFilter: "blur(18px)",
               }}
             >
+              {megaOpen === "industries" ? <IndustriesPanel /> : (
               <div className="container-x grid grid-cols-12 gap-8 py-6 xl:py-9">
                 <div className="hidden border-r border-line pr-8 xl:col-span-3 xl:block">
                   <p className="t-label">What we do</p>
@@ -189,7 +198,7 @@ export function Header() {
                     See how Madvert works <Arrow />
                   </Link>
                 </div>
-                <ul className="col-span-9 grid grid-cols-2 content-start gap-x-3 gap-y-1 xl:col-span-6 xl:gap-y-2">
+                <ul className="col-span-12 grid grid-cols-3 gap-x-3 gap-y-1 xl:col-span-9 xl:gap-x-6 xl:gap-y-2">
                   {services.map((s) => (
                     <li key={s.href}>
                       <Link
@@ -222,20 +231,8 @@ export function Header() {
                     </Link>
                   </li>
                 </ul>
-                <div className="col-span-3 border-l border-line pl-6 xl:pl-8">
-                  <p className="t-label">Industries</p>
-                  <ul className="mt-3 grid">
-                    {industryNav.map((l) => (
-                      <li key={l.href}>
-                        <IndustryLink {...l} className="group/btn flex items-center justify-between gap-2 rounded-xl px-3 py-2.5 font-display text-[15px] font-semibold text-ink transition-colors hover:bg-glass-strong" />
-                      </li>
-                    ))}
-                  </ul>
-                  <Link href="/industries" className="group/btn mt-3 inline-flex items-center gap-2 px-3 text-[14px] font-semibold text-accent-text">
-                    All industries <Arrow />
-                  </Link>
-                </div>
               </div>
+              )}
             </div>
           ) : null}
       </header>
@@ -276,7 +273,10 @@ export function Header() {
                   <ul className="grid grid-cols-2 gap-x-4">
                     {industryNav.map((l) => (
                       <li key={l.href}>
-                        <IndustryLink {...l} className="block py-2.5 font-display text-[16px] font-medium" />
+                        <IndustryLink item={l} className="flex items-center gap-2.5 py-2.5 font-display text-[16px] font-medium">
+                          {l.icon ? <Image src={l.icon} alt="" width={240} height={240} sizes="36px" className="h-9 w-9" /> : null}
+                          {l.label}
+                        </IndustryLink>
                       </li>
                     ))}
                   </ul>
@@ -301,16 +301,46 @@ export function Header() {
   );
 }
 
-function IndustryLink({ label, href, standalone, className }: (typeof industryNav)[number] & { className: string }) {
-  const track = { "data-track": "industry_card_click", "data-track-label": `menu ${label}` };
-  return standalone ? (
-    <a href={href} className={className} {...track}>
-      {label}
-    </a>
-  ) : (
-    <Link href={href} className={className} {...track}>
-      {label}
-    </Link>
+function IndustryLink({ item, className, children }: { item: IndustryNavItem; className: string; children?: ReactNode }) {
+  const props = { href: item.href, className, "data-track": "industry_card_click", "data-track-label": `menu ${item.label}` };
+  const body = children ?? item.label;
+  return item.standalone ? <a {...props}>{body}</a> : <Link {...props}>{body}</Link>;
+}
+
+function IndustriesPanel() {
+  return (
+    <div className="container-x grid grid-cols-12 gap-6 py-6 xl:py-9">
+      <ul className="col-span-9 grid grid-cols-3 gap-3 xl:gap-5">
+        {industryNav
+          .filter((l) => l.icon)
+          .map((l) => (
+            <li key={l.href}>
+              <IndustryLink item={l} className="group/btn flex h-full flex-col rounded-2xl border border-line bg-glass p-5 transition-colors hover:border-line-strong hover:bg-glass-strong">
+                <Image src={l.icon!} alt="" width={240} height={240} sizes="96px" className="h-20 w-20 xl:h-24 xl:w-24" />
+                <span className="mt-3 flex items-center gap-2 font-display text-[17px] font-semibold text-ink">
+                  {l.label} <Arrow />
+                </span>
+                <span className="mt-1.5 text-[13.5px] leading-snug text-ink-3">{l.summary}</span>
+              </IndustryLink>
+            </li>
+          ))}
+      </ul>
+      <div className="col-span-3 border-l border-line pl-5 xl:pl-8">
+        <p className="t-label px-3">More industries</p>
+        <ul className="mt-3 grid">
+          {industryNav
+            .filter((l) => !l.icon)
+            .map((l) => (
+              <li key={l.href}>
+                <IndustryLink item={l} className="block rounded-xl px-3 py-2.5 font-display text-[15px] font-semibold text-ink transition-colors hover:bg-glass-strong" />
+              </li>
+            ))}
+        </ul>
+        <Link href="/industries" className="group/btn mt-3 inline-flex items-center gap-2 px-3 text-[14px] font-semibold text-accent-text">
+          All industries <Arrow />
+        </Link>
+      </div>
+    </div>
   );
 }
 

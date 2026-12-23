@@ -15,6 +15,7 @@ import {
   primaryCategory,
   verifiedMetrics,
 } from "@/components/case-studies/utils";
+import { caseLandings } from "@/content/industries";
 import { Arrow } from "@/components/ui/Button";
 import { CaseStudyResult } from "@/components/facts/CaseStudyResult";
 import { VerifiedMetric } from "@/components/facts/VerifiedMetric";
@@ -66,6 +67,7 @@ export default async function CaseStudyPage({
   const real = (v?: string | null) =>
     s.placeholder ? v || undefined : isReal(v) ? v : undefined;
   const metrics = verifiedMetrics(s);
+  const landing = caseLandings[s.slug];
   const outcome = !s.placeholder
     ? [s.outcome, s.result].find(isReal)
     : undefined;
@@ -239,6 +241,16 @@ export default async function CaseStudyPage({
               >
                 Book a Free Strategy Call <Arrow />
               </a>
+              {landing ? (
+                <a
+                  href={landing.href}
+                  className="cs-btn cs-btn--ghost group/btn !h-12 !px-6"
+                  data-track="industry_card_click"
+                  data-track-label={`case_hero_${s.slug}`}
+                >
+                  {landing.heroLabel} <Arrow />
+                </a>
+              ) : null}
               {s.pdfUrl ? (
                 <a
                   href={s.pdfUrl}
@@ -424,6 +436,47 @@ export default async function CaseStudyPage({
             outcomeNumber={stepNo("outcome")}
             limitationsNumber={stepNo("limitations")}
           />
+
+          {landing ? (
+            <aside
+              className="cs-cta-panel my-6 flex flex-col gap-6 p-7 sm:flex-row sm:items-center md:p-9"
+              aria-labelledby="landing-title"
+            >
+              <Image
+                src={landing.image}
+                alt=""
+                width={240}
+                height={240}
+                className="h-28 w-28 shrink-0"
+              />
+              <div>
+                <h2 id="landing-title" className="t-h3">
+                  {landing.title}
+                </h2>
+                <p className="mt-2 text-[15.5px] leading-relaxed text-ink-2">
+                  {landing.text}
+                </p>
+                <div className="mt-5 flex flex-wrap gap-3">
+                  <a
+                    href={landing.href}
+                    className="cs-btn cs-btn--primary group/btn !h-12 !px-6"
+                    data-track="industry_card_click"
+                    data-track-label={`case_panel_${s.slug}`}
+                  >
+                    {landing.cta} <Arrow />
+                  </a>
+                  <a
+                    href={landing.bookHref}
+                    className="cs-btn cs-btn--ghost !h-12 !px-6"
+                    data-track="strategy_call_click"
+                    data-track-label={`case_panel_${s.slug}`}
+                  >
+                    Book a Consultation
+                  </a>
+                </div>
+              </div>
+            </aside>
+          ) : null}
 
           {services.length ? (
             <section

@@ -1,4 +1,4 @@
 :HL["/custom-patches/_next/static/chunks/0ttp2m__q6h1u.css","style"]
 :HL["/custom-patches/_next/static/media/Geist_Variable-s.p.0mrjj4bg00-he.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"TXmFD7DjBzd3swA6ln2i6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+1:[["children",{"s":"__PAGE__","h":128}]]
+0:{"b":"sX0y6FIBBIx68Jh5lv8A0","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
