@@ -67,10 +67,23 @@ async function wonOpportunities(cfg: GhlConfig) {
   return res.opportunities ?? [];
 }
 
+/**
+ * Klaviyo creates a metric the first time this site's own key sends it, and a flow can only listen to a
+ * metric that exists. One event of each kind on an internal test profile keeps them all available.
+ * The fixed uniqueId means Klaviyo records it once. "Became Client" goes first, so no flow writes to it.
+ */
+async function ensureMetrics() {
+  const { client, ...rest } = KLAVIYO_METRICS;
+  for (const metric of [client, ...Object.values(rest)]) {
+    await trackKlaviyo({ metric, uniqueId: `setup-${metric}`, email: "info+klaviyotest@madvertlabs.com", industry: "Interior design", properties: { setup: "true" } });
+  }
+}
+
 export async function syncCrmToKlaviyo({ days = CONTACT_DAYS }: { days?: number } = {}) {
+  if (!klaviyoReady()) return { ok: false as const, reason: "KLAVIYO_PRIVATE_KEY is not configured" };
+  await ensureMetrics().catch((err) => console.error("[klaviyo-sync]", err instanceof Error ? err.message : err));
   const cfg = ghlConfig();
   if (!cfg.ok) return { ok: false as const, reason: `CRM is not configured: ${cfg.missing.join(", ")}` };
-  if (!klaviyoReady()) return { ok: false as const, reason: "KLAVIYO_PRIVATE_KEY is not configured" };
 
   const now = Date.now();
   const [contacts, won] = await Promise.all([recentContacts(cfg.config, now - days * DAY), wonOpportunities(cfg.config)]);
