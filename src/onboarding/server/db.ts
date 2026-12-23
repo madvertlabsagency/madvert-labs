@@ -48,6 +48,8 @@ export const COLLECTIONS = [
   "seo_audits",
   // Product feedback surveys (public form, read in Operations).
   "survey_responses",
+  // Every website lead (forms, guides, free tools; read in Operations).
+  "leads",
 ] as const;
 export type Collection = (typeof COLLECTIONS)[number];
 

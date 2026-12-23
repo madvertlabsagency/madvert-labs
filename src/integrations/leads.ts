@@ -5,6 +5,7 @@ import { sendKlaviyoLead } from "./klaviyo";
 import { emailShell, esc, sendEmail } from "./email";
 import { clientIp } from "./rate-limit";
 import type { LeadPayload } from "./types";
+import { saveLead } from "@/leads/store";
 
 export function requestContext(req: Request): LeadPayload["request"] {
   const cookies = Object.fromEntries(
@@ -33,13 +34,13 @@ const conversionName: Record<LeadPayload["kind"], { meta: "Lead" | "Schedule" | 
 };
 
 /**
- * Everything that happens after a valid lead: CRM and automation webhooks, internal notification,
+ * Everything that happens after a valid lead: our own copy (Operations → Leads), CRM and automation webhooks, internal notification,
  * server side conversions. Runs after the response is sent so the visitor never waits on third parties.
  */
 export function processLead(lead: LeadPayload, opts: { alreadyDispatched?: boolean } = {}) {
   after(async () => {
     const conv = conversionName[lead.kind];
-    const tasks: Promise<unknown>[] = [sendMetaCapi(lead, conv.meta), sendGa4(lead, conv.ga), sendKlaviyoLead(lead)];
+    const tasks: Promise<unknown>[] = [saveLead(lead), sendMetaCapi(lead, conv.meta), sendGa4(lead, conv.ga), sendKlaviyoLead(lead)];
     // Routes that must confirm CRM delivery before answering call dispatchLead themselves.
     if (!opts.alreadyDispatched) tasks.unshift(dispatchLead(lead));
     const notify = process.env.LEAD_NOTIFICATION_EMAIL;

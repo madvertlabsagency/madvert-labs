@@ -12,6 +12,7 @@ export async function opsCall<T = Record<string, unknown>>(action: string, body?
 }
 
 const NAV = [
+  { href: "/ops/leads", label: "Leads", icon: "user", admin: false },
   { href: "/ops/onboarding", label: "Onboarding", icon: "grid", admin: false },
   { href: "/ops/onboarding/new", label: "New onboarding", icon: "plus", admin: false },
   { href: "/ops/guides", label: "Guides", icon: "eye", admin: true },
@@ -40,7 +41,7 @@ export function OpsShell({ user, children }: { user: OpsUser; children: ReactNod
               OPERATIONS
             </span>
           </Link>
-          <nav className="ml-4 hidden gap-1 lg:flex">
+          <nav className="ml-4 hidden gap-1 2xl:flex">
             {nav.map((n) => {
               const active = n.href === "/ops/onboarding" ? path === n.href || (path.startsWith("/ops/onboarding/") && !path.endsWith("/new")) : path.startsWith(n.href);
               return (
@@ -72,7 +73,7 @@ export function OpsShell({ user, children }: { user: OpsUser; children: ReactNod
             </Btn>
           </div>
         </div>
-        <nav className="ob-wrap flex gap-1 overflow-x-auto pb-2 lg:hidden">
+        <nav className="ob-wrap flex gap-1 overflow-x-auto pb-2 2xl:hidden">
           {nav.map((n) => (
             <Link key={n.href} href={n.href} className="flex-none rounded-full px-3 py-1.5 text-[13px] font-semibold text-[var(--ob-ink-2)]">
               {n.label}

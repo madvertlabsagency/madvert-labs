@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { GhlError, addNote, addTags, ghlConfig, upsertContact } from "@/integrations/ghl";
 import { processLead, requestContext } from "@/integrations/leads";
+import { saveLead } from "@/leads/store";
 import { clientIp, rateLimit } from "@/integrations/rate-limit";
 import type { LeadPayload } from "@/integrations/types";
 import { dispatchLead } from "@/integrations/webhooks";
@@ -119,7 +120,9 @@ export function createLeadRoute<A extends Contact, P extends Contact>(page: Lead
     };
 
     // Webhooks are only the fallback: one may feed the same CRM and would duplicate the contact.
-    if (!(await saveToGhl(page, d, answers)) && (await dispatchLead(lead)).delivered === 0) return reply(502, FAIL);
+    // Our own database is the last resort: a lead saved there is safe, so the visitor can go on.
+    const reachedCrm = (await saveToGhl(page, d, answers)) || (await dispatchLead(lead)).delivered > 0;
+    if (!reachedCrm && !(await saveLead(lead))) return reply(502, FAIL);
     processLead(lead, { alreadyDispatched: true });
     return reply(200);
   };

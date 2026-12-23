@@ -15,6 +15,7 @@ import {
   type GhlConfig,
 } from "@/integrations/ghl";
 import { processLead, requestContext } from "@/integrations/leads";
+import { saveLead } from "@/leads/store";
 import { clientIp, rateLimit } from "@/integrations/rate-limit";
 import type { LeadPayload } from "@/integrations/types";
 
@@ -152,14 +153,45 @@ const normalisePhone = (p: string) => {
   return t.startsWith("+") ? `+${t.slice(1).replace(/\D/g, "")}` : t.replace(/[^\d]/g, "");
 };
 
+/** The application in the shape shared by our own lead store, conversions (Meta CAPI, GA4), Klaviyo and the internal email. */
+function toLead(a: Answers, attr: z.infer<typeof schema>["attribution"], req: Request, submissionId: string): LeadPayload {
+  const t = { ...(attr?.first ?? {}), ...(attr?.last ?? {}) };
+  return {
+    kind: "growth_brief",
+    // Same id the page sends with its Pixel "Lead", so Meta deduplicates the browser + CAPI events.
+    eventId: submissionId,
+    submittedAt: new Date().toISOString(),
+    contact: { name: a.fullName.trim(), email: a.email.trim(), phone: a.phone.trim(), business: a.businessName.trim(), website: a.website.trim() },
+    answers: {
+      monthly_revenue: a.monthlyRevenue,
+      customer_channels: list(a.customerChannels),
+      rfqs_per_month: a.rfqsPerMonth,
+      markets: list(a.markets.map((m) => MARKET_LABEL[m])),
+      manufacturing: a.manufacturing,
+    },
+    service: "custom-patches",
+    intent: "custom-patches-application",
+    attribution: {
+      utm_source: clean(t.utm_source) || undefined,
+      utm_medium: clean(t.utm_medium) || undefined,
+      utm_campaign: clean(t.utm_campaign) || undefined,
+      utm_content: clean(t.utm_content) || undefined,
+      utm_term: clean(t.utm_term) || undefined,
+      fbclid: clean(t.fbclid) || undefined,
+      gclid: clean(t.gclid) || undefined,
+      landing_page: clean(t.landing_page) || undefined,
+      referrer: clean(t.referrer) || undefined,
+    },
+    request: { ...requestContext(req), fbp: attr?.fbp ?? requestContext(req).fbp, fbc: attr?.fbc ?? requestContext(req).fbc },
+  };
+}
+
 async function submit(
   cfg: GhlConfig,
   a: Answers,
   attr: z.infer<typeof schema>["attribution"],
-  req: Request,
   pageUrl: string | undefined,
-  submissionId: string,
-): Promise<Result> {
+): Promise<void> {
   const [firstName, ...rest] = a.fullName.trim().split(/\s+/);
   const markets = a.markets.map((m) => MARKET_LABEL[m]);
 
@@ -258,40 +290,6 @@ async function submit(
   await addNote(cfg, contact.id, note);
 
   console.info("[apply] saved", { contact: contact.id, newContact: contact.isNew, opportunity: opportunity.id, reusedOpportunity: reused });
-
-  // Existing server-side conversions (Meta CAPI, GA4) and internal email; no webhook fan-out,
-  // so a configured GHL inbound webhook can't create a second contact.
-  const lead: LeadPayload = {
-    kind: "growth_brief",
-    // Same id the page sends with its Pixel "Lead", so Meta deduplicates the browser + CAPI events.
-    eventId: submissionId,
-    submittedAt: new Date().toISOString(),
-    contact: { name: a.fullName.trim(), email: a.email.trim(), phone: a.phone.trim(), business: a.businessName.trim(), website: a.website.trim() },
-    answers: {
-      monthly_revenue: a.monthlyRevenue,
-      customer_channels: list(a.customerChannels),
-      rfqs_per_month: a.rfqsPerMonth,
-      markets: list(markets),
-      manufacturing: a.manufacturing,
-    },
-    service: "custom-patches",
-    intent: "custom-patches-application",
-    attribution: {
-      utm_source: clean(t.utm_source) || undefined,
-      utm_medium: clean(t.utm_medium) || undefined,
-      utm_campaign: clean(t.utm_campaign) || undefined,
-      utm_content: clean(t.utm_content) || undefined,
-      utm_term: clean(t.utm_term) || undefined,
-      fbclid: clean(t.fbclid) || undefined,
-      gclid: clean(t.gclid) || undefined,
-      landing_page: clean(t.landing_page) || undefined,
-      referrer: clean(t.referrer) || undefined,
-    },
-    request: { ...requestContext(req), fbp: attr?.fbp ?? requestContext(req).fbp, fbc: attr?.fbc ?? requestContext(req).fbc },
-  };
-  processLead(lead, { alreadyDispatched: true });
-
-  return { status: 200, body: { ok: true } };
 }
 
 export async function POST(req: Request) {
@@ -317,21 +315,27 @@ export async function POST(req: Request) {
     return NextResponse.json({ ok: true });
   }
 
+  const lead = toLead(data.answers, data.attribution, req, data.submissionId);
   const cfg = ghlConfig();
-  if (!cfg.ok) {
-    console.error("[apply] GHL is not configured; missing:", cfg.missing.join(", "));
-    return NextResponse.json({ ok: false, error: FAIL_MESSAGE }, { status: 503 });
-  }
+  if (!cfg.ok) console.error("[apply] GHL is not configured; missing:", cfg.missing.join(", "));
 
   const key = `${data.submissionId}:${data.answers.email.toLowerCase()}`;
   const result = await remember(key, async () => {
-    try {
-      return await submit(cfg.config, data.answers, data.attribution, req, data.page_url, data.submissionId);
-    } catch (e) {
-      if (e instanceof GhlError) console.error(`[apply] ${e.step} failed: HTTP ${e.status} ${e.detail}`);
-      else console.error("[apply] unexpected error:", e instanceof Error ? e.message : e);
-      return { status: 502, body: { ok: false, error: FAIL_MESSAGE } };
+    let reachedCrm = false;
+    if (cfg.ok) {
+      try {
+        await submit(cfg.config, data.answers, data.attribution, data.page_url);
+        reachedCrm = true;
+      } catch (e) {
+        if (e instanceof GhlError) console.error(`[apply] ${e.step} failed: HTTP ${e.status} ${e.detail}`);
+        else console.error("[apply] unexpected error:", e instanceof Error ? e.message : e);
+      }
     }
+    // Without the CRM the application still counts once it is in our own database (Operations → Leads).
+    if (!reachedCrm && !(await saveLead(lead))) return { status: 502, body: { ok: false, error: FAIL_MESSAGE } };
+    // No webhook fan-out, so a configured GHL inbound webhook can't create a second contact.
+    processLead(lead, { alreadyDispatched: true });
+    return { status: 200, body: { ok: true } };
   });
   return NextResponse.json(result.body, { status: result.status });
 }
