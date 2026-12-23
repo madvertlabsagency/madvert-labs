@@ -14,6 +14,7 @@
 
 import { october2026Articles } from "./articles-2026-10";
 import { december2026Articles } from "./articles-2026-12";
+import { december2026Guides } from "./articles-2026-12-guides";
 import { november2026Articles } from "./articles-2026-11";
 
 export type ArticleBlock =
@@ -1462,7 +1463,7 @@ const allArticles: Article[] = [
 ];
 
 /** Published articles only. Every route, list, sitemap and feed reads from this. */
-export const articles: Article[] = [...allArticles, ...october2026Articles, ...november2026Articles, ...december2026Articles].filter((a) => a.status !== "draft");
+export const articles: Article[] = [...allArticles, ...october2026Articles, ...november2026Articles, ...december2026Articles, ...december2026Guides].filter((a) => a.status !== "draft");
 
 export function getArticle(slug: string) {
   return articles.find((a) => a.slug === slug);

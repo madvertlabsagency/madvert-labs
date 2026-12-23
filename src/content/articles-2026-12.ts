@@ -1121,6 +1121,308 @@ export const december2026Articles: Article[] = [
     }
   },
   {
+    "slug": "email-migration-suppression-sign-off",
+    "title": "How Do You Check an Email Agency Has Preserved Unsubscribes?",
+    "metaTitle": "Email Platform Migration: Suppression and Audience Sign-Off",
+    "description": "Reconcile eligible subscribers, unsubscribes and unknown records before approving a platform switch. Test the migration without mailing real customers.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Email marketing",
+    "author": "organization",
+    "datePublished": "2026-12-13",
+    "dateModified": "2026-12-13",
+    "cover": {
+      "src": "/images/insights/email-migration-suppression-sign-off.webp",
+      "alt": "Envelopes sorted into two trays with one envelope set aside."
+    },
+    "answer": [
+      "Before an agency activates campaigns on a new platform, ask for a reconciliation of who can receive marketing email. A successful file import tells you how many rows arrived. The audience preview and suppression records tell you who could actually be sent the next campaign."
+    ],
+    "sections": [
+      {
+        "id": "scope",
+        "label": "Migration brief",
+        "title": "Ask for the records the subscriber export leaves out",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A retailer may have a newsletter list, a separate purchaser file and a suppression export. The same address can appear in all three. Have the agency map the source, timestamp, channel and reason for each status. A sale in the shop does not, by itself, explain whether the customer requested the newsletter."
+          },
+          {
+            "type": "p",
+            "text": "Keep the old sending configuration available for inspection while the new platform is being tested. Agree which platform sends each live flow during the overlap. Record the cutover time and capture unsubscribes received after the first export so nobody falls through the gap."
+          }
+        ]
+      },
+      {
+        "id": "example",
+        "label": "Worked example",
+        "title": "Reconcile unique addresses before judging the agency’s totals",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose 5,200 exported rows collapse to 5,000 unique addresses. After resolving overlaps and checking dates, the team documents 3,900 currently opted-in addresses, 650 unsubscribed, 150 undeliverable and 300 with unknown status. These are mutually exclusive groups in this example. The largest eligible marketing audience is 3,900 before campaign-specific exclusions."
+          },
+          {
+            "type": "p",
+            "text": "If a draft campaign shows 4,200 recipients, the 300-address difference is a lead to investigate. Compare the underlying sets: a matching count can still hide different people. Require a redacted exception report and keep unresolved records outside the active marketing audience. Klaviyo documents separate handling for existing subscribers and unsubscribes."
+          }
+        ]
+      },
+      {
+        "id": "acceptance",
+        "label": "Acceptance test",
+        "title": "Try a late unsubscribe before the first send",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Use client-controlled test addresses for an active subscriber, an unsubscribed customer and an address with unknown status. After the initial import, unsubscribe another test subscriber in the old system. Run the final update. Inspect a draft campaign audience and relevant flow eligibility without sending it to customers."
+          },
+          {
+            "type": "p",
+            "text": "Accept the transfer when the intended active record is eligible, the excluded test records remain excluded, and the late change has arrived. Keep source exports private, return a summary with counts and reasons, and assign one owner to disable overlapping sends at cutover."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should we delete excluded profiles to make the totals match?",
+        "a": "Keep the exclusion evidence needed for the migration. Deleting a profile and then importing it again can obscure the reason it was excluded."
+      },
+      {
+        "q": "What if two systems disagree about an address?",
+        "a": "Ask for the underlying events, channel and timestamps. Keep it out of marketing sends until the owner can establish its current status."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/digital-marketing",
+        "anchor": "Digital marketing services",
+        "note": "Scope an email platform handover."
+      },
+      {
+        "href": "/insights/seo-audit-deliverables",
+        "anchor": "Audit deliverables",
+        "note": "Use repeatable acceptance tests when commissioning agency work."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Migrate existing email subscribers and unsubscribes",
+        "publisher": "Klaviyo Help Center",
+        "url": "https://help.klaviyo.com/hc/en-us/articles/115005078487"
+      },
+      {
+        "title": "Migrate from another email service provider",
+        "publisher": "Klaviyo Help Center",
+        "url": "https://help.klaviyo.com/hc/en-us/articles/115005082767"
+      }
+    ],
+    "cta": {
+      "title": "Review an email migration brief",
+      "body": "Bring aggregate source counts, the proposed status mapping and the cutover plan.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "free-shipping-threshold-margin-pilot",
+    "title": "Should You Lower Your Store’s Free Shipping Threshold?",
+    "metaTitle": "Free Shipping Thresholds: Calculate the Cost Before a Pilot",
+    "description": "Model the subsidy on existing baskets and the contribution needed from extra orders. Check zones, discounts and delivered orders before approving a test.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Ecommerce",
+    "author": "organization",
+    "datePublished": "2026-12-13",
+    "dateModified": "2026-12-13",
+    "cover": {
+      "src": "/images/insights/free-shipping-threshold-margin-pilot.webp",
+      "alt": "A kraft box of folded linen on a parcel scale."
+    },
+    "answer": [
+      "Start with orders that already land between the old and proposed thresholds. Those buyers may receive a shipping discount even if their behaviour stays exactly the same. Ask your performance agency to price that cost before presenting an expected lift in conversion."
+    ],
+    "sections": [
+      {
+        "id": "inputs",
+        "label": "Baseline",
+        "title": "Find the baskets that will change price at checkout",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For a proposed reduction from PKR 5,000 to PKR 4,000, group delivered orders below PKR 4,000, from PKR 4,000 up to but excluding PKR 5,000, and at or above PKR 5,000. Calculate merchandise value on the same basis the checkout uses. Mark discounted baskets and any regions with different delivery fees."
+          },
+          {
+            "type": "p",
+            "text": "Separate what the customer pays from what the courier charges. On an existing order, waiving a PKR 250 customer fee costs PKR 250 in foregone revenue if everything else stays constant. On a genuinely additional order the store must also cover fulfilment, payment costs and courier charges."
+          }
+        ]
+      },
+      {
+        "id": "example",
+        "label": "Worked example",
+        "title": "Count the extra delivered orders needed to break even",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Imagine 80 existing monthly orders in the affected band, each paying PKR 250 shipping. Giving those orders free delivery would forgo PKR 20,000. Suppose an additional delivered order contributes PKR 800 after merchandise cost, courier, fulfilment, payment costs and any added advertising. The pilot needs 25 additional delivered orders just to offset that PKR 20,000."
+          },
+          {
+            "type": "p",
+            "text": "There is a second risk. Some shoppers who previously added an item to reach PKR 5,000 may now stop at PKR 4,200. If ten baskets each lose PKR 300 of contribution, the hurdle rises to PKR 23,000, or 29 extra orders at PKR 800 each when rounded up. Both figures are planning scenarios. Record what customers actually do."
+          }
+        ]
+      },
+      {
+        "id": "decision",
+        "label": "Pilot",
+        "title": "Test the checkout boundary before buying more traffic",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In each relevant shipping zone, test a basket just below the threshold, at the threshold, and one that changes band after a discount. Check the cart message, final rate and order record. A banner that promises free delivery while checkout adds a charge invalidates the offer test."
+          },
+          {
+            "type": "p",
+            "text": "Keep media spend and promotions comparable where possible. Report contribution per eligible visitor alongside order count, basket mix and delivery outcomes. For cash on delivery, allow refusals and returns to mature. Decide whether to continue from the change in total contribution after the fulfilment window."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can average order value set the threshold on its own?",
+        "a": "Two stores can share the same average with very different numbers of baskets near the threshold. Inspect the distribution and contribution."
+      },
+      {
+        "q": "Should all delivery zones share the pilot?",
+        "a": "Include only zones where the courier economics and checkout configuration match the proposal. Cost out remote areas separately."
+      }
+    ],
+    "related": [
+      {
+        "href": "/industries/ecommerce",
+        "anchor": "Ecommerce growth systems",
+        "note": "Review checkout and delivery economics."
+      },
+      {
+        "href": "/insights/cod-performance-marketing-delivered-order-roas",
+        "anchor": "Delivered-order ROAS",
+        "note": "Reconcile cash-on-delivery outcomes."
+      }
+    ],
+    "sources": [
+      {
+        "title": "How to calculate shipping costs for your online store",
+        "publisher": "Shopify",
+        "url": "https://www.shopify.com/pk/blog/common-shipping-questions"
+      }
+    ],
+    "cta": {
+      "title": "Check a free shipping proposal",
+      "body": "Bring basket-value bands, current customer fees and delivered-order costs by zone.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "quote-form-error-recovery-acceptance",
+    "title": "Can a Buyer Correct a Quote Form Without Starting Again?",
+    "metaTitle": "Quote Form Error Recovery: A Buyer’s Acceptance Test",
+    "description": "Use keyboard and screen-reader checks to test a rejected quote request. Agree how an agency will preserve valid entries and confirm a successful retry.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Conversion optimisation",
+    "author": "organization",
+    "datePublished": "2026-12-13",
+    "dateModified": "2026-12-13",
+    "cover": {
+      "src": "/images/insights/quote-form-error-recovery-acceptance.webp",
+      "alt": "Keyboard and a blank form on a blue work surface."
+    },
+    "answer": [
+      "Before signing off a new enquiry form, deliberately submit a near-complete request with one mistake. The buyer should be able to identify the field, understand the correction, keep their valid entries and finish the request using a keyboard. Test the rejected submission as carefully as the successful one."
+    ],
+    "sections": [
+      {
+        "id": "script",
+        "label": "Test case",
+        "title": "Give two reviewers the same believable request",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Use staging with a test destination. Fill in company, quantity, delivery city and project description. Enter a malformed email address and submit. Record which field receives focus, what message is visible and what a screen reader announces. Then correct the address without using a mouse. The buyer needs the error identified in words; a red outline alone gives too little information."
+          },
+          {
+            "type": "p",
+            "text": "Repeat with an error returned by the server after the browser accepts the inputs, such as a quantity outside the quoting range. Check that the supplier names the constraint and preserves unrelated fields. Where a browser requires an attachment to be selected again, explain the next action and retain the rest of the request."
+          }
+        ]
+      },
+      {
+        "id": "example",
+        "label": "Worked example",
+        "title": "Measure time lost before calling it a lead loss",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose 45 of 300 monthly starts encounter an error. Watching five representative staging tests shows retyping takes about two minutes when the form resets. If all 45 real error encounters had that same cost and each represented one visitor, the burden would be about 90 visitor-minutes. This is a workload estimate. It cannot establish that 45 leads were lost."
+          },
+          {
+            "type": "p",
+            "text": "To value a fix, count unique starts, encounters, successful corrections and accepted requests under one definition. For example, 27 accepted requests after 45 distinct visitors hit an error gives a 60% observed recovery rate. Investigate the other 18 without assigning each one the value of a sale. Keep personal form contents out of the analytics events."
+          }
+        ]
+      },
+      {
+        "id": "handover",
+        "label": "Sign-off",
+        "title": "Require a recorded retry and one downstream receipt",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Have the agency return a short recording or written test log for keyboard-only and screen-reader paths on the supported devices. For each error, include the trigger, notification, retained values and final result. W3C’s forms guidance covers both communicating errors and confirming successful completion."
+          },
+          {
+            "type": "p",
+            "text": "After the correction, verify one test reference reaches the designated test endpoint and exactly one success message is presented. A failed first attempt should not count as a successful enquiry. Give the owner the same test script to rerun when validation rules or field labels change."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does an automated accessibility score complete this test?",
+        "a": "Use it to find possible defects. A person still needs to attempt the correction and verify the question, message and focus order make sense together."
+      },
+      {
+        "q": "Should every validation error be counted as abandonment?",
+        "a": "An error followed by a successful submission is a recovered journey. Compare unique starts with accepted submissions before estimating abandonment."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/b2b-lead-generation",
+        "anchor": "B2B lead generation",
+        "note": "Scope the buyer’s request journey."
+      },
+      {
+        "href": "/insights/white-label-lead-generation-handoff",
+        "anchor": "Lead handoff",
+        "note": "Agree what qualifies as an accepted request."
+      }
+    ],
+    "sources": [
+      {
+        "title": "User notification in forms",
+        "publisher": "W3C Web Accessibility Initiative",
+        "url": "https://www.w3.org/WAI/tutorials/forms/notifications/"
+      }
+    ],
+    "cta": {
+      "title": "Test a quote form before launch",
+      "body": "Bring a staging link, the required fields and an example of a request sales would accept.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
     "slug": "website-migration-seo-sign-off",
     "title": "What should your SEO agency sign off before a website migration?",
     "metaTitle": "Website Migration SEO Sign-Off Checklist",
@@ -1800,6 +2102,303 @@ export const december2026Articles: Article[] = [
     "cta": {
       "title": "Review a COD campaign before scaling",
       "body": "Bring a completed order cohort, anonymised courier dispositions and the corresponding campaign spend.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "store-search-zero-results-pilot",
+    "title": "Should You Buy a Site Search Upgrade When Shoppers Find Nothing?",
+    "metaTitle": "Price a Store Search Repair Before Buying a New Search App",
+    "description": "Classify empty searches by stock, language and product data. Price a small repair against a search subscription and test it with actual buyer queries.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Ecommerce",
+    "author": "organization",
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "cover": {
+      "src": "/images/insights/store-search-zero-results-pilot.webp",
+      "alt": "A magnifying lens over cotton swatches and an empty slot in a sample drawer."
+    },
+    "answer": [
+      "Give the agency a sample of searches that returned no products and your catalogue for the same period. Pay first to establish which shoppers could have found something you actually sold. A new search engine cannot supply missing inventory."
+    ],
+    "sections": [
+      {
+        "id": "sample",
+        "label": "Diagnosis",
+        "title": "Use the exact words shoppers typed",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A Karachi textile shop might sell a throw under the title cotton blanket. A shopper typing sofa throw may be describing an existing item. Someone searching for an electric blanket wants a different product. Put the two searches in separate rows before discussing an app or rewriting hundreds of titles."
+          },
+          {
+            "type": "p",
+            "text": "Ask the merchandiser to name an acceptable result for each query, including material, size and stock constraints. Reproduce it on the actual storefront in the original language and market. Check whether an active filter, an unpublished variant or incomplete product data caused the empty page. Shopify’s Search & Discovery reports can help identify queries worth replaying."
+          }
+        ]
+      },
+      {
+        "id": "numbers",
+        "label": "Worked example",
+        "title": "Calculate what a fix could reasonably cover",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose 1,000 recorded search occurrences include 180 empty results. A manual review finds 70 wording mismatches for stocked products, 50 missing catalogue attributes, 40 requests for products the shop does not carry and 20 unresolved cases. At most 120 of these occurrences have a known merchandising or matching fix. They are searches, not 120 lost orders."
+          },
+          {
+            "type": "p",
+            "text": "If a rules-and-data pilot costs PKR 30,000 and each additional delivered order contributes PKR 1,500, the pilot needs 20 incremental orders to pay back. Compare that with a PKR 8,000 monthly subscription plus PKR 12,000 setup: PKR 36,000 over three months, before any ongoing editing. Compare both options over the same period and include staff time."
+          }
+        ]
+      },
+      {
+        "id": "acceptance",
+        "label": "Pilot",
+        "title": "Keep a control list of searches already working",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Agree ten missed queries and ten existing successes with the store owner. In staging, run them on a phone and capture the first visible results, current availability and whether an appropriate product is reachable. A rule mapping every throw query to blankets could make throw pillow searches worse."
+          },
+          {
+            "type": "p",
+            "text": "After release, compare empty-result rates with the query mix and catalogue availability. Check clicks on appropriate products and delivered orders over an agreed window. Record who maintains the product attributes as stock changes. If the problem is mostly absent inventory, send the evidence to buying rather than commissioning search software."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should we hide all empty-result pages?",
+        "a": "Suggest genuinely relevant alternatives and preserve the shopper’s query. A list of unrelated products can disguise an empty result without helping the buyer."
+      },
+      {
+        "q": "Do repeated searches represent separate customers?",
+        "a": "A shopper can reformulate a query several times. Report search occurrences and unique searching sessions separately when available."
+      }
+    ],
+    "related": [
+      {
+        "href": "/industries/ecommerce",
+        "anchor": "Ecommerce growth systems",
+        "note": "Review the path from search to product."
+      },
+      {
+        "href": "/insights/ecommerce-seo-agency-category-page-pilot",
+        "anchor": "Category-page pilot",
+        "note": "Evaluate catalogue navigation alongside search."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Shopify Search & Discovery reports and analytics",
+        "publisher": "Shopify Help Center",
+        "url": "https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-analytics"
+      }
+    ],
+    "cta": {
+      "title": "Review a store search proposal",
+      "body": "Bring your empty-query export, a current product list and the agency’s proposed fee.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "ga4-refund-tracking-acceptance",
+    "title": "How Can You Tell Whether Your GA4 Setup Handles Partial Refunds?",
+    "metaTitle": "GA4 Refund Tracking: A Buyer’s Acceptance Test",
+    "description": "Match full and partial refunds to original transactions, check item quantities and prevent a retry from inflating refunds before approving a tracking project.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Measurement",
+    "author": "organization",
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "cover": {
+      "src": "/images/insights/ga4-refund-tracking-acceptance.webp",
+      "alt": "A folded shirt and a receipt in an open returns parcel."
+    },
+    "answer": [
+      "Ask the agency to trace an order with two different items from purchase through a partial refund. Match the event to the original transaction and check the refunded amount, currency and item quantity against the store record. Seeing a purchase in GA4 does not establish that returns reach it."
+    ],
+    "sections": [
+      {
+        "id": "scope",
+        "label": "Scope",
+        "title": "Define the event that releases a refund",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A customer opening a return request, a warehouse receiving a parcel and a merchant issuing a refund are three different moments. Choose the authoritative store status for money actually refunded. Document how exchanges, store credit, shipping adjustments and rejected requests enter your own reconciliation."
+          },
+          {
+            "type": "p",
+            "text": "Google’s ecommerce guidance uses a refund event with the transaction ID of the original purchase. For item-level reporting, supply the refunded item details. Ask the agency where that event originates if staff issue a refund days later while the customer is offline. A confirmation-page tag alone cannot observe an action taken later in the merchant’s back office."
+          }
+        ]
+      },
+      {
+        "id": "ledger",
+        "label": "Worked example",
+        "title": "Give finance a transaction it can calculate by hand",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In a test environment, order A contains two shirts at PKR 3,000 each and one belt at PKR 2,000. Assume no tax, delivery charge or discount. Purchase merchandise value is PKR 8,000. Returning one shirt yields a PKR 3,000 refund, quantity one, under order A. Retained merchandise value is PKR 5,000."
+          },
+          {
+            "type": "p",
+            "text": "If the belt is refunded a week later, the second adjustment is PKR 2,000 under the same purchase ID. Cumulative refunds become PKR 5,000. Retained value becomes PKR 3,000. Replaying the first store notification should leave those amounts unchanged. The implementation needs to distinguish a retry of one refund from a second legitimate refund on the same order."
+          }
+        ]
+      },
+      {
+        "id": "handover",
+        "label": "Acceptance",
+        "title": "Inspect both the event and the processed report",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Require a test record for a full refund, partial refund, second partial refund and retry. Record the store adjustment reference, time, original order ID, item, currency and amount without including customer details. Verify in a test property, then inspect the processed report after it becomes available."
+          },
+          {
+            "type": "p",
+            "text": "Reconcile using the same date basis. December refunds for November purchases belong in a refund-date report for December but change the retained value of the November order cohort. State which question the dashboard answers before using it to judge agency performance."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should a return request trigger a refund event?",
+        "a": "Use the merchant’s documented refund decision or money movement. Pending requests may be denied or exchanged."
+      },
+      {
+        "q": "Can an order ID alone prevent duplicate refunds?",
+        "a": "Multiple legitimate refunds can refer to one order. The sending system needs to recognise each adjustment and its retries."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/performance-marketing",
+        "anchor": "Performance marketing",
+        "note": "Define revenue used in campaign decisions."
+      },
+      {
+        "href": "/insights/cod-performance-marketing-delivered-order-roas",
+        "anchor": "Delivered-order ROAS",
+        "note": "Reconcile order outcomes before comparing returns."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Measure ecommerce, including refunds",
+        "publisher": "Google Analytics for Developers",
+        "url": "https://developers.google.com/analytics/devguides/collection/ga4/ecommerce"
+      }
+    ],
+    "cta": {
+      "title": "Check a refund tracking proposal",
+      "body": "Bring a redacted example with two adjustments, the store’s status definitions and a sample report.",
+      "label": "Book a Business Strategy Call"
+    }
+  },
+  {
+    "slug": "google-ads-sitelink-destination-audit",
+    "title": "Which Sitelinks Should Your Google Ads Agency Run for Each Service?",
+    "metaTitle": "Google Ads Sitelinks: Audit Destinations Before Launch",
+    "description": "Check account-wide and service-specific sitelinks against real buyer tasks. Separate clicks on a sitelink from clicks elsewhere on the same ad.",
+    "eyebrow": "Buyer’s guide",
+    "category": "Paid advertising",
+    "author": "organization",
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "cover": {
+      "src": "/images/insights/google-ads-sitelink-destination-audit.webp",
+      "alt": "Three brass arrows point toward separate teal doors in an architectural model."
+    },
+    "answer": [
+      "Ask the agency to match each sitelink to a task a buyer can complete on its destination page. Open the final URL on a phone. Check the service, location and promise in the link text against what the visitor actually finds."
+    ],
+    "sections": [
+      {
+        "id": "map",
+        "label": "Buying brief",
+        "title": "Map the promise all the way to the destination",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For a commercial interiors firm, Completed offices could open a relevant project gallery, Request a site survey could open its survey form, and Fit-out process could lead to a real delivery timeline. Three links to the homepage leave the buyer to repeat the navigation the ad appeared to offer."
+          },
+          {
+            "type": "p",
+            "text": "Check the scope of each association. Google supports sitelinks at several account levels. An account-wide residential portfolio may be a poor fit for a commercial-only campaign. Ask to see the eligible manual and automatically created assets where applicable. Record the actual association and destination rather than relying on an ad mock-up."
+          }
+        ]
+      },
+      {
+        "id": "sample",
+        "label": "Worked example",
+        "title": "Read the clicks against the correct denominator",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose ads showing a Site survey sitelink record 400 total clicks during a period. In this illustrative breakdown, 60 were on that link and 340 were elsewhere on the ads. Dividing six verified survey requests from those 60 link visits by 400 gives 1.5%, which answers a different question from the link-visit completion rate of 6 ÷ 60 = 10%."
+          },
+          {
+            "type": "p",
+            "text": "Ask the agency how it identified the 60 clicks and matched the six requests. A count of ad clicks when an asset appeared cannot establish the link’s individual traffic. A change in click rate also cannot establish incremental demand: the buyer might have used the headline in the absence of that sitelink."
+          }
+        ]
+      },
+      {
+        "id": "test",
+        "label": "Release check",
+        "title": "Test a temporary offer and a permanent service link separately",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For each destination, record the final page after redirects, mobile heading, expected action and owner. Follow the exact tracking URL with a test browser and confirm parameters survive any redirects. Check a form or phone destination in an approved test context. A successful page load alone will miss a gallery for the wrong service."
+          },
+          {
+            "type": "p",
+            "text": "If a seasonal survey offer expires Friday, agree the asset end date and what happens to its landing page afterwards. Keep evergreen service links independently maintained. In the monthly review, check destinations again whenever the client changes navigation, opens a branch or removes a service."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Will all approved sitelinks appear on every impression?",
+        "a": "Google determines which eligible assets to show. Agree to inspect eligibility, delivery and actual clicks separately."
+      },
+      {
+        "q": "Can we reuse a sitelink across campaigns?",
+        "a": "Yes, where the promise and destination fit the buyers in each campaign. Keep a named owner for shared content."
+      }
+    ],
+    "related": [
+      {
+        "href": "/services/google-ads",
+        "anchor": "Google Ads management",
+        "note": "Review Search campaign assets and destinations."
+      },
+      {
+        "href": "/insights/compare-google-ads-management-proposals",
+        "anchor": "Compare agency proposals",
+        "note": "Scope the work included in paid search management."
+      }
+    ],
+    "sources": [
+      {
+        "title": "About sitelink assets",
+        "publisher": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/2375416"
+      }
+    ],
+    "cta": {
+      "title": "Review your Search sitelinks",
+      "body": "Bring a campaign export, your service list and the pages intended for each buyer task.",
       "label": "Book a Business Strategy Call"
     }
   },

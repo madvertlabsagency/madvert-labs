@@ -77,6 +77,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     related: [
       { href: "/services/client-acquisition", anchor: "Client Acquisition" },
       { href: "/services/google-ads", anchor: "Google Ads Lead Generation" },
+      { href: "/insights/b2b-exporter-accepted-rfq-criteria", anchor: "Accepted RFQ criteria for exporters" },
     ],
   },
   {
@@ -98,7 +99,10 @@ export const glossaryTerms: GlossaryTerm[] = [
       "Speed-to-lead is the time between an enquiry arriving and the first useful response to it from a person or an automated message.",
     context:
       "Interest cools and buyers often contact more than one supplier, so a fast response usually helps, but only if the response moves the conversation forward. Madvert Labs does not apply a universal response-time rule; the honest approach is to record response times in the CRM and compare close rates across response-time bands. Automated WhatsApp or email replies can cover the gap outside working hours.",
-    related: [{ href: "/services/automation-revenue-systems", anchor: "CRM and Automation" }],
+    related: [
+      { href: "/services/automation-revenue-systems", anchor: "CRM and Automation" },
+      { href: "/insights/missed-call-audit-before-lead-spend", anchor: "Audit missed calls before raising lead spend" },
+    ],
   },
   {
     id: "lead-scoring",

@@ -67,3 +67,11 @@ Published in batch 1 (27 October 2026): `/services/b2b-lead-generation`, `/insig
 ## Landing page: interior design leads
 
 `/interior-design` is the primary URL for "interior design leads" and "interior design lead generation" (UAE, US and others). `/interior-design/demo` is a noindex, shareable funnel demo; `?studio=Name` shows it under a prospect's name. Code: `src/app/(landing)`, `src/landing/interior`, `src/app/api/interior-lead`. Leads are tagged `interior-design-application` or `interior-design-popup` in GoHighLevel.
+
+## Guides published on 23 December 2026
+
+`src/content/articles-2026-12-guides.ts` holds the rest of the December plan. One buyer question per URL: `docs/seo/december-2026-campaign.csv` lists each question, its URL, the service page it supports and its status, including the three rows not written because a live page already answers them. Check that file before adding an article.
+
+Service, industry and studio pages list the guides that name them in `related` (`guidesFor` in `src/content/blog-index.ts`), so a new article is linked from its service page automatically.
+
+Still not written, and why: Meta Ads management pricing (needs our own price list), Arabic pages (need an Arabic reviewer), founder opinion pieces (need the founder's own words).
