@@ -7,7 +7,9 @@ export function Footer() {
       <div className="container-x py-14">
         <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
           <div>
-            <Logo forceDark className="h-8 w-auto" />
+            <a href="/" aria-label="Madvert Labs home page" className="inline-block">
+              <Logo forceDark className="h-8 w-auto" />
+            </a>
             <p className="mt-4 text-[0.72rem] font-semibold uppercase tracking-[0.28em] text-subtle">Digital Marketing &amp; Growth Systems</p>
           </div>
           <nav aria-label="Footer">

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { fallbackTestimonials } from "@/cms/fallback";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { DemoFunnel } from "@/landing/interior/DemoFunnel";
@@ -71,9 +72,9 @@ export default function InteriorDesignPage() {
     <FunnelProvider>
       <header className="sticky top-0 z-30 border-b border-line bg-[var(--nav-bg)] backdrop-blur-xl">
         <div className="container-x flex h-[68px] items-center justify-between gap-4">
-          <a href="#top" aria-label="Madvert Labs, back to top" className="shrink-0">
+          <Link href="/" aria-label="Madvert Labs home page" className="shrink-0">
             <Image src="/custom-patches/brand/logo-on-light-nav.webp" alt="Madvert Labs" width={1217} height={258} priority className="h-[26px] w-auto sm:h-7" />
-          </a>
+          </Link>
           <nav aria-label="On this page" className="hidden lg:block">
             <ul className="flex gap-1">
               {NAV.map(([href, label]) => (
@@ -109,8 +110,8 @@ export default function InteriorDesignPage() {
               </div>
               <p className="mt-6 text-[0.95rem] text-muted">
                 <b className="text-fg">111 qualified inquiries at AED 93 each</b> for Casa Elegance Interiors, Dubai.{" "}
-                <a href="#case-study" className="font-semibold text-accent underline underline-offset-4">
-                  See how
+                <a href={CASE} className="font-semibold text-accent underline underline-offset-4" data-track="case_study_open" data-track-label="interior-design hero">
+                  Read the case study
                 </a>
               </p>
             </div>
@@ -355,7 +356,10 @@ export default function InteriorDesignPage() {
               </tbody>
             </table>
             <p className="mt-6 text-lg">
-              <b>All 111 Casa Elegance inquiries came through the website funnel</b>, not a Meta form.
+              <b>All 111 Casa Elegance inquiries came through the website funnel</b>, not a Meta form.{" "}
+              <a href={CASE} className="font-semibold text-accent underline underline-offset-4" data-track="case_study_open" data-track-label="interior-design forms">
+                See the interior design case study
+              </a>
             </p>
           </div>
         </section>
@@ -555,7 +559,9 @@ export default function InteriorDesignPage() {
 
       <footer className="theme-dark border-t border-line pb-28 pt-12 md:pb-12">
         <div className="container-x flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-          <Image src="/custom-patches/brand/logo-on-dark.webp" alt="Madvert Labs" width={1161} height={282} className="h-8 w-auto self-start md:self-auto" />
+          <Link href="/" aria-label="Madvert Labs home page" className="self-start md:self-auto">
+            <Image src="/custom-patches/brand/logo-on-dark.webp" alt="Madvert Labs" width={1161} height={282} className="h-8 w-auto" />
+          </Link>
           <ul className="flex flex-wrap gap-x-6 gap-y-3 text-muted">
             {[["/", "Main website"], [CASE, "Case study"], ["/services/meta-ads", "Meta Ads"], ["/privacy", "Privacy"]].map(([href, label]) => (
               <li key={href}>
