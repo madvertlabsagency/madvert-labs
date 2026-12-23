@@ -717,3 +717,19 @@ export const landingIndustries = [
     summary: "Buyers with a quantity, a design and a deadline, delivered to patch and embroidery businesses.",
   },
 ];
+
+/**
+ * Case studies that belong to an industry landing page. The case study shows a panel that leads to
+ * the landing page and to its booking form; the landing page links back to the case study.
+ */
+export const caseLandings: Record<string, { href: string; bookHref: string; heroLabel: string; title: string; text: string; cta: string; image: string }> = {
+  "dubai-interior-design": {
+    href: "/interior-design",
+    bookHref: "/interior-design#book-call",
+    heroLabel: "See How It Works for Interior Design",
+    title: "Run an Interior Design or Fit-Out Firm?",
+    text: "See the full system behind these 111 inquiries, and try the live funnel yourself.",
+    cta: "Get Interior Design Leads",
+    image: "/industries/house.webp",
+  },
+};
