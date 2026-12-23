@@ -13,6 +13,7 @@ export function AppointmentCta({
   title = "Want This Built for Your Business?",
   body = "Book a free strategy call. We will look at your offer, channels, website and follow up, and tell you honestly what we would fix first.",
   secondaryHref = "/contact",
+  secondaryLabel = "Discuss Your Growth Strategy",
   variant = "panel",
 }: {
   /** Where the CTA sits, sent as the tracking label (e.g. "article_meta-ads-vs-google-ads"). */
@@ -20,6 +21,7 @@ export function AppointmentCta({
   title?: string;
   body?: string;
   secondaryHref?: string;
+  secondaryLabel?: string;
   variant?: "panel" | "inline";
 }) {
   const buttons = (
@@ -28,7 +30,7 @@ export function AppointmentCta({
         Book a Free Strategy Call
       </Cta>
       <Cta href={secondaryHref} variant="secondary" size="lg" arrow={false} track="service_cta_click" trackLabel={`${context}_discuss`}>
-        Discuss Your Growth Strategy
+        {secondaryLabel}
       </Cta>
     </div>
   );

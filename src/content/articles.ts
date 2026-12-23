@@ -16,6 +16,7 @@ import { october2026Articles } from "./articles-2026-10";
 import { december2026Articles } from "./articles-2026-12";
 import { december2026Guides } from "./articles-2026-12-guides";
 import { november2026Articles } from "./articles-2026-11";
+import { interiorDesignArticles } from "./articles-interior-design";
 
 export type ArticleBlock =
   | { type: "p"; text: string }
@@ -75,6 +76,8 @@ export type Article = {
   sources?: { title: string; publisher: string; url: string }[];
   related: { href: string; anchor: string; note: string }[];
   cta: { title: string; accent?: string; body: string; label: string };
+  /** Industry landing page this guide leads to: the closing button and the mid-article prompt point there. */
+  landing?: { href: string; label: string; title: string; body: string };
 };
 
 export const CPQL_CALCULATOR_PATH = "/tools/cost-per-qualified-lead-calculator";
@@ -1463,7 +1466,7 @@ const allArticles: Article[] = [
 ];
 
 /** Published articles only. Every route, list, sitemap and feed reads from this. */
-export const articles: Article[] = [...allArticles, ...october2026Articles, ...november2026Articles, ...december2026Articles, ...december2026Guides].filter((a) => a.status !== "draft");
+export const articles: Article[] = [...allArticles, ...october2026Articles, ...november2026Articles, ...december2026Articles, ...december2026Guides, ...interiorDesignArticles].filter((a) => a.status !== "draft");
 
 export function getArticle(slug: string) {
   return articles.find((a) => a.slug === slug);

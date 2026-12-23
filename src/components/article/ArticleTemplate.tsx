@@ -234,7 +234,12 @@ export function ArticleTemplate({
                   ))}
                 </div>
                 {/* One contextual booking prompt mid-article (after the second section, or the first in short articles). */}
-                {a.sections.length > 1 && i === Math.min(1, a.sections.length - 2) ? <AppointmentCta context={`article_${a.slug}`} /> : null}
+                {a.sections.length > 1 && i === Math.min(1, a.sections.length - 2) ? (
+                  <AppointmentCta
+                    context={`article_${a.slug}`}
+                    {...(a.landing && { title: a.landing.title, body: a.landing.body, secondaryHref: a.landing.href, secondaryLabel: a.landing.label })}
+                  />
+                ) : null}
               </section>
             ))}
 
@@ -337,7 +342,7 @@ export function ArticleTemplate({
               </h2>
               <p className="mt-4 max-w-[640px] text-[17px] leading-relaxed text-ink-2">{a.cta.body}</p>
               <div className="mt-8">
-                <Cta href="#book" size="lg" track="strategy_call_click" trackLabel={`article_${a.slug}`} className="!whitespace-normal">
+                <Cta href={a.landing?.href ?? "#book"} size="lg" track={a.landing ? "service_cta_click" : "strategy_call_click"} trackLabel={`article_${a.slug}`} className="!whitespace-normal">
                   {a.cta.label}
                 </Cta>
               </div>
