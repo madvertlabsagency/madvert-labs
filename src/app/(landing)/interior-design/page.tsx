@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { fallbackTestimonials } from "@/cms/fallback";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { DemoFunnel } from "@/landing/interior/DemoFunnel";
 import { Emails } from "@/landing/interior/Emails";
-import { BookingPanel, FunnelProvider, LeadPopup, StickyCta } from "@/landing/interior/Funnel";
+import { FunnelProvider, StickyCta } from "@/landing/Funnel";
+import { BookingPanel, LeadPopup } from "@/landing/interior/Funnel";
 import {
   CreativeBars,
   EasyFormScene,
@@ -22,8 +22,9 @@ import {
   RetargetAds,
   Stack,
 } from "@/landing/interior/Scenes";
-import { FAQS, SOURCE_KEYS, SOURCES, sourceNumber } from "@/landing/interior/sources";
+import { FAQS, SOURCE_KEYS, SOURCES } from "@/landing/interior/sources";
 import { BookButton, Cite, delay, Heading, Icon } from "@/landing/interior/ui";
+import { Faq, Fit, Sources, Voices } from "@/landing/sections";
 import { pageMetadata } from "@/lib/seo";
 import { absoluteUrl, site, whatsapp } from "@/lib/site";
 
@@ -67,9 +68,8 @@ const FUNNEL_SHOTS = [
 ];
 
 export default function InteriorDesignPage() {
-  const voices = fallbackTestimonials.filter((t) => !t.placeholder);
   return (
-    <FunnelProvider>
+    <FunnelProvider niche="interior-design" api="interior-lead">
       <header className="sticky top-0 z-30 border-b border-line bg-[var(--nav-bg)] backdrop-blur-xl">
         <div className="container-x flex h-[68px] items-center justify-between gap-4">
           <Link href="/" aria-label="Madvert Labs home page" className="shrink-0">
@@ -451,53 +451,13 @@ export default function InteriorDesignPage() {
           </div>
         </section>
 
-        {/* Clients */}
-        <section aria-labelledby="clients-title" className="section-y">
-          <div className="container-x">
-            <Heading id="clients-title" title="What clients say about working with us">
-              <p>These three run other kinds of businesses, in events, manufacturing and food. We show them because they are real people on camera.</p>
-            </Heading>
-            <ul className="mt-10 grid gap-6 md:grid-cols-3">
-              {voices.map((t, i) => (
-                <li key={t.id} data-reveal style={delay(i * 70)}>
-                  <figure>
-                    <video controls preload="none" playsInline poster={t.posterUrl} className="aspect-[4/5] w-full rounded-2xl bg-[#05080e] object-cover" aria-label={`Video testimonial from ${t.name}, ${t.business}`}>
-                      <source src={t.videoUrl} type="video/mp4" />
-                    </video>
-                    <blockquote className="mt-4 text-lg font-semibold leading-snug">“{t.quote}”</blockquote>
-                    <figcaption className="mt-2 text-muted">
-                      {t.name}, {t.business}
-                    </figcaption>
-                  </figure>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
+        <Voices />
 
-        {/* Fit */}
-        <section aria-labelledby="fit-title" className="section-y border-t border-line bg-bg-2">
-          <div className="container-x">
-            <Heading id="fit-title" title="We are not right for every studio" />
-            <div className="mt-10 grid gap-5 md:grid-cols-2">
-              {[
-                { t: "Let’s talk if", icon: "check" as const, c: "text-accent", l: ["You have finished projects you are proud to show", "Someone on your team can take a consultation this week", "You want bigger or better projects, not only more messages", "You will tell us which inquiries were good and which were not"] },
-                { t: "Please do not book if", icon: "x" as const, c: "text-red-600", l: ["You want the cheapest cost per lead, whatever the quality", "Nobody can answer the phone or attend the meeting", "You need a signed project by next week", "You want a guarantee on how many projects you will sign"] },
-              ].map((g) => (
-                <div key={g.t} className="card p-6 sm:p-8" data-reveal>
-                  <h3 className="text-xl font-extrabold">{g.t}</h3>
-                  <ul className="mt-5 space-y-3.5">
-                    {g.l.map((x) => (
-                      <li key={x} className="flex gap-3 leading-snug">
-                        <Icon name={g.icon} className={`mt-0.5 h-4 w-4 ${g.c}`} stroke={3} /> {x}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        <Fit
+          title="We are not right for every studio"
+          yes={["You have finished projects you are proud to show", "Someone on your team can take a consultation this week", "You want bigger or better projects, not only more messages", "You will tell us which inquiries were good and which were not"]}
+          no={["You want the cheapest cost per lead, whatever the quality", "Nobody can answer the phone or attend the meeting", "You need a signed project by next week", "You want a guarantee on how many projects you will sign"]}
+        />
 
         {/* Booking */}
         <section id="book-call" aria-labelledby="book-title" className="section-y scroll-mt-10 border-t border-line">
@@ -517,44 +477,8 @@ export default function InteriorDesignPage() {
           </div>
         </section>
 
-        {/* FAQ */}
-        <section id="faq" aria-labelledby="faq-title" className="section-y border-t border-line bg-bg-2">
-          <div className="container-x grid gap-10 lg:grid-cols-[1fr_1.7fr]">
-            <Heading id="faq-title" title="Questions founders ask us" />
-            <div className="divide-y divide-line-strong border-y border-line-strong">
-              {FAQS.map((f) => (
-                <details key={f.q} className="group">
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-5 text-lg font-bold [&::-webkit-details-marker]:hidden">
-                    {f.q}
-                    <span aria-hidden className="text-2xl font-normal text-accent transition-transform group-open:rotate-45">+</span>
-                  </summary>
-                  <p className="max-w-2xl pb-6 leading-relaxed text-muted">{f.a}</p>
-                </details>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Sources */}
-        <section aria-labelledby="sources-title" className="border-t border-line py-14">
-          <div className="container-x">
-            <h2 id="sources-title" className="text-xl font-extrabold">Where the numbers come from</h2>
-            <ol className="mt-6 grid gap-x-10 gap-y-5 text-[0.92rem] md:grid-cols-2">
-              {SOURCE_KEYS.map((k) => (
-                <li key={k} id={`source-${sourceNumber(k)}`} className="flex scroll-mt-28 gap-3 target:bg-accent-soft">
-                  <span className="font-bold text-accent">{sourceNumber(k)}</span>
-                  <span className="text-muted">
-                    <a href={SOURCES[k].url} target="_blank" rel="noopener noreferrer" className="font-semibold text-fg underline underline-offset-4">
-                      {SOURCES[k].label}
-                    </a>
-                    <br />
-                    {SOURCES[k].note}
-                  </span>
-                </li>
-              ))}
-            </ol>
-          </div>
-        </section>
+        <Faq title="Questions founders ask us" items={FAQS} />
+        <Sources items={SOURCE_KEYS.map((k) => SOURCES[k])} />
       </main>
 
       <footer className="theme-dark border-t border-line pb-28 pt-12 md:pb-12">

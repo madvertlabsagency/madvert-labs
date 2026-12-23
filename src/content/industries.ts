@@ -345,6 +345,7 @@ export const industryPages: IndustryPage[] = [
     related: [
       { key: "meta-ads", anchor: "Meta Ads lead generation", note: "Offer, creative, targeting and lead forms for Facebook and Instagram." },
       { key: "performance-marketing", anchor: "Performance marketing", note: "Paid channels planned together and judged by qualified leads." },
+      { href: "/solar-leads", anchor: "Exclusive solar leads for installers", note: "The ads, live funnel and follow-up we run for solar companies." },
       { href: "/case-studies/cellsol-energy", anchor: "Cellsol Energy solar case study", note: "Direct lead ads, the offer and the full figures." },
       { href: "/case-studies/texas-solar", anchor: "Texas solar case study", note: "Funnel form and lead form campaigns from July 2025." },
     ],
@@ -716,6 +717,12 @@ export const landingIndustries = [
     title: "Qualified RFQs for custom patch businesses",
     summary: "Buyers with a quantity, a design and a deadline, delivered to patch and embroidery businesses.",
   },
+  {
+    name: "Solar",
+    path: "/solar-leads",
+    title: "Exclusive solar leads with a roof, a bill and a date",
+    summary: "Video ads, a homeowner funnel, retargeting and email for solar installers and solar brands.",
+  },
 ];
 
 /**
@@ -731,5 +738,23 @@ export const caseLandings: Record<string, { href: string; bookHref: string; hero
     text: "See the full system behind these 111 inquiries, and try the live funnel yourself.",
     cta: "Get Interior Design Leads",
     image: "/industries/house.webp",
+  },
+  "texas-solar": {
+    href: "/solar-leads",
+    bookHref: "/solar-leads#book-call",
+    heroLabel: "See How It Works for Solar",
+    title: "Run a Solar Company?",
+    text: "See the full system behind these 136 applications, and try the live funnel yourself.",
+    cta: "Get Exclusive Solar Leads",
+    image: "/industries/solar.webp",
+  },
+  "cellsol-energy": {
+    href: "/solar-leads",
+    bookHref: "/solar-leads#book-call",
+    heroLabel: "See How It Works for Solar",
+    title: "Run a Solar Company?",
+    text: "See how we build ads and funnels for solar companies, and try the live funnel yourself.",
+    cta: "Get Exclusive Solar Leads",
+    image: "/industries/solar.webp",
   },
 };

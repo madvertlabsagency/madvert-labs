@@ -15,6 +15,7 @@ One search intent, one primary URL. The live version is `src/content/topic-map.t
 | B | qualified RFQ; custom patch leads; patch business lead generation | `/custom-patches` (offer), `/glossary/qualified-rfq` (definition) | |
 | B | real estate lead generation Pakistan; real estate CRM Pakistan | `/services/real-estate-lead-generation-pakistan` | `/industries/real-estate` (UAE and other markets), Dubai real estate case study |
 | B | real estate / solar / home improvement lead generation | `/industries/real-estate`, `/industries/solar-energy`, `/industries/home-services` | matching case studies |
+| B | exclusive solar leads, solar leads for installers | `/solar-leads` | `/industries/solar-energy`, Texas and Cellsol case studies, solar guides |
 | C. Paid acquisition | Meta Ads agency; Facebook ads lead generation | `/services/meta-ads` | `/insights/meta-ads-lead-generation-pakistan`, `/insights/meta-ads-cost-pakistan`, Meta Ads pre-launch checklist, solar and fitness case studies |
 | C | Google Ads agency | `/services/google-ads` | Texas solar case study |
 | C | performance marketing agency; paid advertising | `/services/performance-marketing` | `/insights/performance-marketing-vs-digital-marketing` |

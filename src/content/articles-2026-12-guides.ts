@@ -6241,6 +6241,7 @@ export const december2026Guides: Article[] = [
       },
     ],
     related: [
+      { href: "/solar-leads", anchor: "Exclusive solar leads for installers", note: "The ads, live funnel and follow-up we run for solar companies." },
       { href: "/industries/solar-energy", anchor: "Solar lead generation", note: "Lead generation for solar companies." },
       { href: "/insights/solar-quote-follow-up-emails", anchor: "Solar Quote Follow-Up Emails: What to Send", note: "What to send after the quote." },
       { href: "/insights/lead-scoring-simple-model", anchor: "Simple Lead Scoring You Can Run in a Spreadsheet", note: "Turning answers into a score." },
@@ -9822,6 +9823,7 @@ export const december2026Guides: Article[] = [
       },
     ],
     related: [
+      { href: "/solar-leads", anchor: "Exclusive solar leads for installers", note: "The ads, live funnel and follow-up we run for solar companies." },
       { href: "/industries/solar-energy", anchor: "Solar lead generation", note: "Lead generation for solar companies." },
       {
         href: "/insights/solar-lead-qualification-questions",
