@@ -164,7 +164,7 @@ export type IndustryNavItem = { label: string; href: string; standalone?: boolea
 export const industryNav: IndustryNavItem[] = [
   { label: "Interior Design", href: "/interior-design", standalone: true, icon: "/industries/house.webp", summary: "Leads that come with a brief, for studios and fit-out firms." },
   { label: "Custom Patches", href: "/custom-patches", standalone: true, icon: "/industries/patch.webp", summary: "Qualified RFQs for patch and embroidery businesses." },
-  { label: "Solar Energy", href: "/industries/solar-energy", icon: "/industries/solar.webp", summary: "Homeowners who want a solar quote, not just a price." },
+  { label: "Solar", href: "/solar-leads", standalone: true, icon: "/industries/solar.webp", summary: "Homeowners who want a solar quote, not just a price." },
   { label: "Real Estate", href: "/industries/real-estate" },
   { label: "Home Services", href: "/industries/home-services" },
   { label: "E-commerce", href: "/industries/ecommerce" },

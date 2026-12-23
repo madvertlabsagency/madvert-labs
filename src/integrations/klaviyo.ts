@@ -22,10 +22,12 @@ const industryByTag: [prefix: string, industry: Industry][] = [
   ["custom-patches", "Custom patches"],
   ["patches", "Custom patches"],
   ["interior-design", "Interior design"],
+  ["solar", "Solar"],
 ];
 const industryByPath: [path: string, industry: Industry][] = [
   ["/custom-patches", "Custom patches"],
   ["/interior-design", "Interior design"],
+  ["/solar-leads", "Solar"],
   ["/industries/solar-energy", "Solar"],
   ["/industries/real-estate", "Real estate"],
 ];

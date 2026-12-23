@@ -158,12 +158,12 @@ const Ad = ({ g, className = "", style, children }: { g: string; className?: str
 );
 const G = ["linear-gradient(150deg,#13c4ff,#0057e0)", "linear-gradient(150deg,#ffd98a,#c98a2b)", "linear-gradient(150deg,#b7c9de,#5c7694)", "linear-gradient(150deg,#7fe3d0,#0a8f86)"];
 
-export function MediaBuying() {
+export function MediaBuying({ cut = "Names but no projects? Off.", feedback = "Signed projects teach Meta who to find next.", goal = <I3D name="house" className="absolute -right-1 top-6 h-20 w-20" /> }: { cut?: string; feedback?: string; goal?: ReactNode }) {
   const tiles: { t: string; d: string; bg: string; s: ReactNode }[] = [
     { t: "Test", d: "Four ads, small budget.", bg: "sc-navy", s: <span className="flex gap-2.5">{G.map((g, i) => <Ad key={g} g={g} className="sc-turn" style={v({ "--d": i * 0.5 })} />)}</span> },
     {
       t: "Cut",
-      d: "Names but no projects? Off.",
+      d: cut,
       bg: "sc-navy",
       s: (
         <span className="flex gap-2.5">
@@ -195,14 +195,14 @@ export function MediaBuying() {
     },
     {
       t: "Feed back",
-      d: "Signed projects teach Meta who to find next.",
+      d: feedback,
       bg: "sc-blue",
       s: (
         <span className="relative block h-32 w-52">
           <span className="absolute left-1/2 top-1/2 h-28 w-28 -translate-x-1/2 -translate-y-1/2 rounded-full border-[3px] border-dashed border-white/50" />
           <span className="sc-orbit absolute left-1/2 top-1/2 -ml-14 -mt-14 h-28 w-28"><span className="absolute -top-2 left-1/2 h-4 w-4 -translate-x-1/2 rounded-full bg-[#ffd27a] shadow-[0_0_18px_4px_rgba(255,210,122,.8)]" /></span>
           <I3D name="ads" className="absolute -left-1 top-6 h-20 w-20" />
-          <I3D name="house" className="absolute -right-1 top-6 h-20 w-20" />
+          {goal}
         </span>
       ),
     },
@@ -238,7 +238,7 @@ export function CreativeBars() {
 
 /* ── Meta form against funnel ── */
 
-export function FormVsFunnel({ brief }: { brief: string[][] }) {
+export function FormVsFunnel({ brief, unknown = ["Property", "Scope", "Finish", "Start"], person = ["Ahmed K.", "+971 50 123…"] }: { brief: string[][]; unknown?: string[]; person?: [name: string, phone: string] }) {
   return (
     <div className="mt-10 grid gap-5 lg:grid-cols-2" data-reveal>
       <div className="sc rounded-[1.25rem] bg-gradient-to-br from-[#dfe6ee] to-[#b9c6d5] p-6 text-[#0a101c] sm:p-8">
@@ -247,9 +247,9 @@ export function FormVsFunnel({ brief }: { brief: string[][] }) {
           <h3 className="text-2xl font-extrabold leading-tight tracking-tight">Meta form gives you</h3>
         </div>
         <dl className="sc-paper mt-5 divide-y divide-[#e3eaf2] px-5">
-          <div className="flex justify-between gap-4 py-3"><dt className="text-[#5f6b7d]">Name</dt><dd className="font-bold">Ahmed K.</dd></div>
-          <div className="flex justify-between gap-4 py-3"><dt className="text-[#5f6b7d]">Phone</dt><dd className="font-bold">+971 50 123…</dd></div>
-          {["Property", "Scope", "Finish", "Start"].map((k, i) => (
+          <div className="flex justify-between gap-4 py-3"><dt className="text-[#5f6b7d]">Name</dt><dd className="font-bold">{person[0]}</dd></div>
+          <div className="flex justify-between gap-4 py-3"><dt className="text-[#5f6b7d]">Phone</dt><dd className="font-bold">{person[1]}</dd></div>
+          {unknown.map((k, i) => (
             <div key={k} className="flex items-center justify-between gap-4 py-2.5">
               <dt className="text-[#5f6b7d]">{k}</dt>
               <dd className="sc-turn grid h-7 w-7 place-items-center rounded-full bg-[#e5484d] font-extrabold text-white" style={v({ "--d": i * 0.3 })}><span className="sr-only">Not known</span><span aria-hidden>?</span></dd>

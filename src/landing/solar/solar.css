@@ -1,0 +1,48 @@
+/* Extra scenes for /solar-leads, on top of ../interior/scenes.css. Base styles draw the finished picture. */
+.sun-sky { background: linear-gradient(180deg, #2f9dff, #9bd8ff 62%, #dff3ff); }
+.night-sky { background: radial-gradient(90% 80% at 75% 10%, #1d4a9c, transparent 65%), linear-gradient(180deg, #071026, #0f2450 70%, #1b3c73); }
+
+/* Hero: one day and one night every 16 seconds. */
+.dn { position: relative; overflow: hidden; isolation: isolate; }
+.dn-night { opacity: 0; animation: dn-night 16s ease-in-out infinite; }
+@keyframes dn-night { 0%, 42% { opacity: 0; } 52%, 90% { opacity: 1; } 100% { opacity: 0; } }
+.dn-day { animation: dn-day 16s ease-in-out infinite; }
+@keyframes dn-day { 0%, 42% { opacity: 1; } 47%, 95% { opacity: 0; } 100% { opacity: 1; } }
+.dn-label-night { opacity: 0; animation: dn-label 16s ease-in-out infinite; }
+@keyframes dn-label { 0%, 47% { opacity: 0; } 52%, 90% { opacity: 1; } 95%, 100% { opacity: 0; } }
+.dn-arm { position: absolute; left: 50%; bottom: -12%; height: 104%; width: 0; transform-origin: bottom; transform: rotate(24deg); animation: dn-arm 16s linear infinite; }
+@keyframes dn-arm { 0% { transform: rotate(-62deg); } 50% { transform: rotate(66deg); } 50.01%, 97% { transform: rotate(100deg); } 97.01%, 100% { transform: rotate(-70deg); } }
+.dn-stars { background-image: radial-gradient(circle, #fff 1px, transparent 1.6px), radial-gradient(circle, #cfe4ff 1px, transparent 1.5px); background-size: 83px 71px, 57px 97px; background-position: 12px 8px, 40px 30px; mask-image: linear-gradient(#000, transparent 60%); }
+
+/* One name copied to four phones */
+.sl-copy { animation: sl-copy 6s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--d, 0) * 1s) infinite both; }
+@keyframes sl-copy { 0% { opacity: 0; transform: translateX(-70px) scale(0.6); } 14%, 88% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+
+/* Ringing phone */
+.sl-ring { animation: sl-ring 2.4s ease-in-out infinite; }
+@keyframes sl-ring { 0%, 40%, 100% { transform: rotate(0); } 5%, 15%, 25% { transform: rotate(-9deg); } 10%, 20%, 30% { transform: rotate(9deg); } }
+
+/* Video ad captions take turns. The last one is the still. */
+.sl-cap { position: absolute; inset-inline: 0; bottom: 0; opacity: 0; animation: sl-cap 9s ease calc(var(--i) * 3s) infinite both; }
+.sl-cap:last-child { opacity: 1; }
+@keyframes sl-cap { 0% { opacity: 0; transform: translateY(14px); } 5%, 30% { opacity: 1; transform: none; } 34%, 100% { opacity: 0; transform: none; } }
+.sl-play { transform-origin: left; animation: sl-play 9s linear infinite; }
+@keyframes sl-play { from { transform: scaleX(0); } }
+.sl-zoom { animation: sl-zoom 18s ease-in-out infinite alternate; }
+@keyframes sl-zoom { from { transform: scale(1.02); } to { transform: scale(1.16); } }
+
+/* Each dot is one real application or lead. They appear in order once on screen. */
+.js [data-revealed] .sl-dot { animation: sl-dot 420ms cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--i) * 11ms + 200ms) both; }
+@keyframes sl-dot { from { opacity: 0; transform: scale(0); } }
+
+.sl-spin { animation: sl-spin 24s linear infinite; }
+@keyframes sl-spin { to { transform: rotate(360deg); } }
+.sl-gone { animation: sl-gone 6s ease infinite; opacity: 0.28; filter: grayscale(1); }
+@keyframes sl-gone { 0%, 25% { opacity: 1; filter: none; transform: none; } 45%, 90% { opacity: 0.28; filter: grayscale(1); transform: translateY(6px) rotate(-4deg); } 100% { opacity: 1; filter: none; } }
+
+/* Demo funnel in blue and sun yellow */
+.demo.demo-solar { --gold: #ffc545; background: linear-gradient(160deg, #0a1c3a, #061126); }
+.demo-solar .demo-opt { background: #0f2547; border-color: rgba(120, 190, 255, 0.22); }
+.demo-solar .demo-opt:hover { border-color: rgba(255, 197, 69, 0.7); }
+.demo-solar .demo-opt[aria-checked="true"], .demo-solar .demo-btn { background: linear-gradient(120deg, #ffd873, #f7a928); }
+.demo-solar .demo-range { accent-color: #ffc545; }

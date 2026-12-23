@@ -43,7 +43,7 @@ export const topicClusters: TopicCluster[] = [
   {
     id: "qualified-leads",
     name: "Qualified lead generation",
-    topics: ["qualified lead generation", "B2B lead generation", "what is a qualified lead", "real estate lead generation pakistan", "real estate crm pakistan", "cost per qualified lead", "qualified RFQ", "lead qualification", "why facebook leads don't convert"],
+    topics: ["qualified lead generation", "B2B lead generation", "what is a qualified lead", "real estate lead generation pakistan", "real estate crm pakistan", "cost per qualified lead", "exclusive solar leads", "solar leads for installers", "qualified RFQ", "lead qualification", "why facebook leads don't convert"],
     intent: "Commercial and informational: businesses tired of cheap leads that never buy.",
     pages: [
       { href: "/services/client-acquisition", anchor: "Qualified lead generation and client acquisition", role: "primary" },
@@ -60,6 +60,7 @@ export const topicClusters: TopicCluster[] = [
       { href: "/industries/real-estate", anchor: "Real estate lead generation", role: "industry" },
       { href: "/industries/home-services", anchor: "Home improvement lead generation", role: "industry" },
       { href: "/interior-design", anchor: "Interior design leads for studios and fit-out firms", role: "industry" },
+      { href: "/solar-leads", anchor: "Exclusive solar leads for installers", role: "industry" },
       { href: "/custom-patches", anchor: "Qualified custom patch RFQs", role: "primary" },
       { href: "/resources/qualified-lead-generation-playbook", anchor: "Qualified Lead Generation Playbook", role: "resource" },
     ],
@@ -82,6 +83,7 @@ export const topicClusters: TopicCluster[] = [
       { href: "/resources/meta-ads-pre-launch-checklist", anchor: "Meta Ads pre-launch checklist", role: "resource" },
       { href: "/case-studies/cellsol-energy", anchor: "Solar brand: 200+ qualified leads a day", role: "proof" },
       { href: "/case-studies/texas-solar", anchor: "Texas solar campaign", role: "proof" },
+      { href: "/solar-leads", anchor: "Exclusive solar leads for installers", role: "industry" },
       { href: "/industries/solar-energy", anchor: "Solar lead generation", role: "industry" },
       { href: "/case-studies/home-improvement-uae", anchor: "Home improvement leads in the UAE at $3.10", role: "proof" },
       { href: "/case-studies/tap-center-fitness", anchor: "Fitness Meta Ads at 8-9% CTR", role: "proof" },
