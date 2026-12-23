@@ -91,6 +91,25 @@ function Block({ b }: { b: ArticleBlock }) {
   }
 }
 
+const RELATED_CARD =
+  "panel group/btn flex h-full flex-col p-6 transition-[border-color,transform] duration-300 hover:-translate-y-0.5 hover:border-line-strong";
+
+/** /custom-patches is a separate static document, so it gets a plain anchor instead of a client-side link. */
+function RelatedLink({ href, children }: { href: string; children: React.ReactNode }) {
+  if (href === "/custom-patches") {
+    return (
+      <a href={href} className={RELATED_CARD}>
+        {children}
+      </a>
+    );
+  }
+  return (
+    <Link href={href} className={RELATED_CARD}>
+      {children}
+    </Link>
+  );
+}
+
 /**
  * Article / resource template. Order: breadcrumbs → H1 → byline with dates → direct answer →
  * optional tool slot → body sections (why it matters, framework, example, mistakes, decision
@@ -283,15 +302,12 @@ export function ArticleTemplate({
                 <ul className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2">
                   {a.related.map((r) => (
                     <li key={r.href}>
-                      <Link
-                        href={r.href}
-                        className="panel group/btn flex h-full flex-col p-6 transition-[border-color,transform] duration-300 hover:-translate-y-0.5 hover:border-line-strong"
-                      >
+                      <RelatedLink href={r.href}>
                         <span className="inline-flex items-center gap-2 font-display text-[17px] font-semibold text-ink">
                           {r.anchor} <Arrow />
                         </span>
                         <span className="mt-2 text-[15px] leading-relaxed text-ink-2">{r.note}</span>
-                      </Link>
+                      </RelatedLink>
                     </li>
                   ))}
                 </ul>

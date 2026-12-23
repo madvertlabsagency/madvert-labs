@@ -31,6 +31,7 @@ export const topicClusters: TopicCluster[] = [
       { href: "/glossary/external-growth-department", anchor: "What is an external growth department?", role: "definition" },
       { href: "/glossary/full-stack-digital-marketing", anchor: "What is full stack digital marketing?", role: "definition" },
       { href: "/glossary/growth-system", anchor: "Growth system definition", role: "definition" },
+      { href: "/insights/full-funnel-marketing-one-team", anchor: "Why a service business needs the full funnel", role: "article" },
       { href: "/insights/performance-marketing-vs-digital-marketing", anchor: "Performance marketing vs digital marketing", role: "comparison" },
       { href: "/insights/how-to-choose-digital-marketing-agency-karachi", anchor: "How to choose a digital marketing agency in Karachi", role: "article" },
       { href: "/digital-marketing-agency-karachi", anchor: "Digital marketing agency in Karachi", role: "location" },
@@ -110,7 +111,7 @@ export const topicClusters: TopicCluster[] = [
   {
     id: "crm-automation",
     name: "CRM, revenue response and automation",
-    topics: ["crm automation", "crm implementation", "marketing automation", "whatsapp lead follow up", "how to automate lead follow up", "lead response time", "ai lead response agent", "revenue response system"],
+    topics: ["crm automation", "crm implementation", "marketing automation", "whatsapp lead follow up", "how to automate lead follow up", "lead response time", "ai lead response agent", "revenue response system", "email marketing for service businesses", "real estate email marketing", "leads who did not book"],
     intent: "Commercial: businesses losing leads after they arrive.",
     pages: [
       { href: "/services/automation-revenue-systems", anchor: "CRM and marketing automation", role: "primary" },
@@ -118,6 +119,9 @@ export const topicClusters: TopicCluster[] = [
       { href: "/services/real-estate-lead-generation-pakistan", anchor: "CRM and lead generation for real estate in Pakistan", role: "industry" },
       { href: "/insights/how-to-automate-lead-follow-up", anchor: "How to automate lead follow-up", role: "article" },
       { href: "/insights/whatsapp-lead-generation-funnels", anchor: "WhatsApp lead generation funnels", role: "article" },
+      { href: "/insights/email-marketing-for-service-businesses", anchor: "Email marketing for service businesses", role: "article" },
+      { href: "/insights/leads-who-did-not-book-follow-up", anchor: "Following up leads who did not book", role: "article" },
+      { href: "/insights/gohighlevel-vs-hubspot-lead-generation", anchor: "GoHighLevel vs HubSpot", role: "comparison" },
       { href: "/glossary/revenue-response-system", anchor: "What is a revenue response system?", role: "definition" },
       { href: "/glossary/lead-qualification-system", anchor: "What is a lead qualification system?", role: "definition" },
       { href: "/resources/revenue-leakage-audit", anchor: "Revenue Leakage Audit", role: "resource" },

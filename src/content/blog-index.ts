@@ -43,4 +43,10 @@ export function moreGuides(href: string, exclude: string[] = [], limit = 4): Blo
   return [...guideRing.slice(start + 1), ...guideRing.slice(0, start)].filter((e) => !exclude.includes(e.href)).slice(0, limit);
 }
 
+/** Guides that link to `path` as a related page, newest first: the reading list for a service or industry page. */
+export function guidesFor(path: string, exclude: string[] = [], limit = 8): BlogEntry[] {
+  const linking = new Set(articles.filter((a) => a.related.some((r) => r.href === path)).map(articlePath));
+  return blogEntries.filter((e) => linking.has(e.href) && !exclude.includes(e.href)).slice(0, limit);
+}
+
 export type BlogEntry = (typeof blogEntries)[number];

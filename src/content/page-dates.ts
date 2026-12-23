@@ -36,7 +36,7 @@ export const pageDates: Record<string, string> = {
   "/press": "2026-10-23",
   "/growth-systems": "2026-10-18",
   "/glossary": "2026-10-27",
-  "/insights": "2026-10-18",
+  "/insights": "2026-12-23",
   "/tools/cost-per-qualified-lead-calculator": "2026-10-18",
   "/tools/profit-margin-roas-calculator": "2026-12-22",
   "/tools/free-seo-audit": "2026-12-22",

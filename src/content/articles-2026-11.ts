@@ -13,6 +13,8 @@ const GOOGLE_HELPFUL = { title: "Creating helpful, reliable, people-first conten
 const GOOGLE_GEN_AI_CONTENT = { title: "Google Search's guidance on using generative AI content on your website", publisher: "Google Search Central", url: "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content" };
 const OPENAI_PUBLISHERS = { title: "Publishers and developers FAQ (ChatGPT search)", publisher: "OpenAI Help Center", url: "https://help.openai.com/en/articles/12627856-publishers-and-developers-faq" };
 const OPENAI_BOTS = { title: "Overview of OpenAI crawlers", publisher: "OpenAI", url: "https://developers.openai.com/docs/bots" };
+const GOOGLE_AI_REPORT = { title: "Generative AI performance report (Search)", publisher: "Search Console Help", url: "https://support.google.com/webmasters/answer/16984139" };
+const WHATSAPP_PRICING = { title: "Pricing on the WhatsApp Business Platform", publisher: "Meta for Developers (WhatsApp Business Platform)", url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/" };
 const WHATSAPP_MESSAGES = { title: "Send messages: customer service windows and template messages", publisher: "Meta for Developers (WhatsApp Business Platform)", url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/send-messages" };
 const META_CAPI = { title: "Conversions API: get started", publisher: "Meta for Developers", url: "https://developers.facebook.com/docs/marketing-api/conversions-api/get-started/" };
 
@@ -184,7 +186,7 @@ export const november2026Articles: Article[] = [
     ],
     author: "founder",
     datePublished: PUBLISHED,
-    dateModified: PUBLISHED,
+    dateModified: "2026-12-23",
     sections: [
       {
         id: "what-google-says",
@@ -252,7 +254,7 @@ export const november2026Articles: Article[] = [
         blocks: [
           {
             type: "p",
-            text: "Clicks and impressions from AI features are part of the Search Console Performance report for web search. Track the pages that answer questions, watch which queries they gain impressions for, and test your most important questions in Google each month to see which sources are shown.",
+            text: "Clicks and impressions from AI features are part of the Search Console Performance report for web search. Search Console also has a separate [generative AI performance report](https://support.google.com/webmasters/answer/16984139), which shows the clicks, impressions and click-through rate your pages get from these features. Track the pages that answer questions, watch which queries they gain impressions for, and test your most important questions in Google each month to see which sources are shown.",
           },
         ],
       },
@@ -275,7 +277,7 @@ export const november2026Articles: Article[] = [
         a: "Both are Google Search AI features that draw on Google's index. AI Mode is a conversational search experience; AI Overviews appear inside normal results. The same best practices apply to both.",
       },
     ],
-    sources: [GOOGLE_AI_FEATURES, GOOGLE_AI_GUIDE, GOOGLE_HELPFUL],
+    sources: [GOOGLE_AI_FEATURES, GOOGLE_AI_GUIDE, GOOGLE_HELPFUL, GOOGLE_AI_REPORT],
     related: [
       { href: "/services/ai-seo-aeo", anchor: "AI SEO and AEO services", note: "AI search visibility as a service." },
       { href: "/services/seo", anchor: "SEO services", note: "The foundation AI search builds on." },
@@ -427,7 +429,7 @@ export const november2026Articles: Article[] = [
     ],
     author: "founder",
     datePublished: PUBLISHED,
-    dateModified: PUBLISHED,
+    dateModified: "2026-12-23",
     sections: [
       {
         id: "how",
@@ -479,7 +481,7 @@ export const november2026Articles: Article[] = [
         blocks: [
           {
             type: "p",
-            text: "On the WhatsApp Business Platform, a customer service window opens when the customer messages or calls the business and lasts 24 hours from their last message. Inside the window, the business can reply freely. Outside it, the business can only send pre-approved template messages, according to [Meta's WhatsApp documentation](https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/send-messages). Plan follow-up templates in advance, and check Meta's current pricing for template messages.",
+            text: "On the WhatsApp Business Platform, a customer service window opens when the customer messages or calls the business and lasts 24 hours from their last message. Inside the window, the business can reply freely. Outside it, the business can only send pre-approved template messages, according to [Meta's WhatsApp documentation](https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/send-messages). Plan follow-up templates in advance. Since 1 October 2026 replies inside the window are no longer unlimited and free: each business number gets 1,000 free service messages a month, and Meta charges for the rest. Chats that start from a click-to-WhatsApp ad have their own free period if you reply in time. Check [Meta's current pricing](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/) before you set a budget.",
           },
           {
             type: "callout",
@@ -542,7 +544,7 @@ export const november2026Articles: Article[] = [
         a: "Record each chat in a CRM with its source campaign, move it through stages such as qualified, booked and won, and send those outcomes back to Meta so you can see which ads produced revenue.",
       },
     ],
-    sources: [WHATSAPP_MESSAGES, META_CAPI],
+    sources: [WHATSAPP_MESSAGES, WHATSAPP_PRICING, META_CAPI],
     related: [
       { href: "/services/meta-ads", anchor: "Meta Ads lead generation", note: "Click-to-WhatsApp, forms or landing pages, chosen per offer." },
       { href: "/services/automation-revenue-systems", anchor: "CRM and WhatsApp automation", note: "Routing, follow-up and reporting for every chat." },

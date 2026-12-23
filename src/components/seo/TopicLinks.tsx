@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Arrow } from "@/components/ui/Button";
+import { guidesFor } from "@/content/blog-index";
 import { clustersFor, topicLinksFor, type TopicPage } from "@/content/topic-map";
 
 const ROLE: Record<TopicPage["role"], string> = {
@@ -36,13 +37,14 @@ export function TopicLinks({ path, limit = 6, title }: { path: string; limit?: n
   const links = topicLinksFor(path, limit);
   if (!links.length) return null;
   const cluster = clustersFor(path)[0];
+  const guides = path.startsWith("/insights/") ? [] : guidesFor(path, links.map((l) => l.href));
   return (
     <section className="section-tight !py-[clamp(32px,4vw,56px)]" aria-labelledby="topic-links-title">
       <div className="container-x">
         <div className="hairline mb-10" />
         <p className="t-label">Keep exploring</p>
         <h2 id="topic-links-title" className="t-h3 mt-3 max-w-[820px]">
-          {title ?? `More on ${cluster.name.charAt(0).toLowerCase()}${cluster.name.slice(1)}`}
+          {title ?? `More on ${/^(?!Meta )[A-Z][a-z]/.test(cluster.name) ? cluster.name.charAt(0).toLowerCase() + cluster.name.slice(1) : cluster.name}`}
         </h2>
         <ul className="mt-7 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {links.map((l) => (
@@ -60,6 +62,22 @@ export function TopicLinks({ path, limit = 6, title }: { path: string; limit?: n
             </li>
           ))}
         </ul>
+        {guides.length ? (
+          <nav className="mt-10" aria-labelledby="topic-guides-title">
+            <h3 id="topic-guides-title" className="font-display text-[18px] font-semibold text-ink">
+              Guides to read before you decide
+            </h3>
+            <ul className="mt-4 grid grid-cols-1 gap-x-8 gap-y-3 text-[16px] leading-relaxed md:grid-cols-2">
+              {guides.map((g) => (
+                <li key={g.href}>
+                  <Link href={g.href} className="sp-inline-link">
+                    {g.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        ) : null}
       </div>
     </section>
   );
