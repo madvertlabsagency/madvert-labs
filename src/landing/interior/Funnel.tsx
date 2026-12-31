@@ -59,7 +59,13 @@ export function LeadPopup() {
       text="Tell us which part you need. We will show you what it looks like for your studio on a free call."
       needs={NEEDS}
       phonePlaceholder={PHONE}
-      art={<div className="relative hidden bg-[url(/interior-design/dubai-living-room.webp)] bg-cover bg-[72%_50%] md:block" aria-hidden />}
+      art={
+        <div className="relative hidden overflow-hidden bg-[url(/interior-design/popup-living-room.webp)] bg-cover bg-center md:block" aria-hidden>
+          <div className="absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-black/75 via-black/35 to-transparent" />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/brand/logo-dark.webp" alt="" width={640} height={143} className="absolute bottom-6 left-6 h-8 w-auto drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]" />
+        </div>
+      }
     />
   );
 }
