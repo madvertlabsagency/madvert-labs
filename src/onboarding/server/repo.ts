@@ -402,7 +402,7 @@ export async function replaceSocial(ctx: OnboardingContext, profiles: { platform
 
 export async function addAsset(
   ctx: OnboardingContext,
-  a: { category: string; kind: "file" | "link"; name: string; storageKey?: string; storageDriver?: "local" | "vercel-blob"; mimeType?: string; size?: number; url?: string; note?: string },
+  a: { category: string; kind: "file" | "link"; name: string; storageKey?: string; storageDriver?: "local" | "vercel-blob" | "r2"; mimeType?: string; size?: number; url?: string; note?: string },
   by: ClientAsset["uploadedBy"],
 ) {
   const cat = ASSET_CATEGORY_BY_KEY[a.category];

@@ -1,35 +1,11 @@
-import { lookup as dnsLookup, type LookupAddress } from "node:dns";
-import { request as httpRequest, type IncomingMessage } from "node:http";
-import { request as httpsRequest } from "node:https";
-import { BlockList, isIP, type LookupFunction } from "node:net";
-import type { Readable } from "node:stream";
-import { createBrotliDecompress, createGunzip, createInflate } from "node:zlib";
-
 /**
- * Fetches a URL typed by a stranger. The address is checked inside the socket's own DNS lookup, so
- * the IP that was approved is the IP that is connected to (no gap for DNS rebinding), and every
- * redirect hop goes through the same check. Only public addresses on ports 80 and 443 are reachable.
+ * Fetches a URL typed by a stranger, with the platform's own fetch so it runs on Cloudflare Workers.
+ *
+ * Safety: only http(s) on ports 80/443, no credentials in the URL, IP literals must be public, and
+ * every redirect hop is checked again (redirects are followed by hand). On Cloudflare the Worker runs
+ * with the `global_fetch_strictly_public` compatibility flag, so a hostname that resolves to a
+ * private or internal address is refused by the runtime itself (no DNS rebinding gap).
  */
-
-const blocked4 = new BlockList();
-for (const [net, bits] of [
-  ["0.0.0.0", 8], ["10.0.0.0", 8], ["100.64.0.0", 10], ["127.0.0.0", 8], ["169.254.0.0", 16], ["172.16.0.0", 12],
-  ["192.0.0.0", 24], ["192.0.2.0", 24], ["192.88.99.0", 24], ["192.168.0.0", 16], ["198.18.0.0", 15],
-  ["198.51.100.0", 24], ["203.0.113.0", 24], ["224.0.0.0", 4], ["240.0.0.0", 4],
-] as const) blocked4.addSubnet(net, bits, "ipv4");
-
-const global6 = new BlockList();
-global6.addSubnet("2000::", 3, "ipv6");
-const blocked6 = new BlockList();
-// Teredo, documentation and 6to4 ranges can embed or stand in for a private IPv4 address.
-for (const [net, bits] of [["2001::", 32], ["2001:db8::", 32], ["2002::", 16]] as const) blocked6.addSubnet(net, bits, "ipv6");
-
-export function isPublicAddress(ip: string): boolean {
-  const family = isIP(ip);
-  if (family === 4) return !blocked4.check(ip, "ipv4");
-  if (family === 6) return global6.check(ip, "ipv6") && !blocked6.check(ip, "ipv6");
-  return false;
-}
 
 export type FetchFailure = "address" | "dns" | "timeout" | "tls" | "connection" | "redirects" | "too_large";
 
@@ -39,30 +15,63 @@ export class SafeFetchError extends Error {
   }
 }
 
-const publicLookup: LookupFunction = (hostname, options, callback) => {
-  dnsLookup(hostname, { ...options, all: true }, (err, addresses) => {
-    if (err) return callback(err, "", 0);
-    const list = addresses as LookupAddress[];
-    // One private answer is enough to refuse the host.
-    if (!list.length || list.some((a) => !isPublicAddress(a.address))) return callback(new SafeFetchError("address"), "", 0);
-    if (options.all) return (callback as unknown as (e: null, a: LookupAddress[]) => void)(null, list);
-    callback(null, list[0].address, list[0].family);
-  });
-};
+/* ───────── Public address check for IP literals ───────── */
+
+function ipv4ToInt(ip: string): number | null {
+  const m = ip.match(/^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})$/);
+  if (!m) return null;
+  const parts = m.slice(1).map(Number);
+  if (parts.some((p) => p > 255)) return null;
+  return ((parts[0] << 24) >>> 0) + (parts[1] << 16) + (parts[2] << 8) + parts[3];
+}
+
+const BLOCKED4: [string, number][] = [
+  ["0.0.0.0", 8], ["10.0.0.0", 8], ["100.64.0.0", 10], ["127.0.0.0", 8], ["169.254.0.0", 16], ["172.16.0.0", 12],
+  ["192.0.0.0", 24], ["192.0.2.0", 24], ["192.88.99.0", 24], ["192.168.0.0", 16], ["198.18.0.0", 15],
+  ["198.51.100.0", 24], ["203.0.113.0", 24], ["224.0.0.0", 4], ["240.0.0.0", 4],
+];
+
+function isIPv4(ip: string) {
+  return ipv4ToInt(ip) !== null;
+}
+
+function isIPv6(ip: string) {
+  return ip.includes(":") && /^[0-9a-f:.]+$/i.test(ip);
+}
+
+export function isPublicAddress(ip: string): boolean {
+  const v4 = ipv4ToInt(ip);
+  if (v4 !== null) {
+    return !BLOCKED4.some(([net, bits]) => {
+      const mask = bits === 0 ? 0 : (~0 << (32 - bits)) >>> 0;
+      return ((v4 & mask) >>> 0) === ((ipv4ToInt(net)! & mask) >>> 0);
+    });
+  }
+  if (isIPv6(ip)) {
+    const first = parseInt(ip.split(":")[0] || "0", 16);
+    // Only global unicast 2000::/3, minus Teredo (2001::/32), documentation (2001:db8::/32) and 6to4 (2002::/16).
+    if ((first & 0xe000) !== 0x2000) return false;
+    const lower = ip.toLowerCase();
+    if (first === 0x2002) return false;
+    if (/^2001:(0{0,4}):/.test(lower) || /^2001:0?db8:/.test(lower)) return false;
+    return true;
+  }
+  return false;
+}
 
 function assertAllowed(url: URL) {
   if (url.protocol !== "https:" && url.protocol !== "http:") throw new SafeFetchError("address");
   if (url.username || url.password) throw new SafeFetchError("address");
   if (url.port && url.port !== "80" && url.port !== "443") throw new SafeFetchError("address");
   const host = url.hostname.replace(/^\[|\]$/g, "");
-  // IP literals never reach the lookup function, so they are checked here.
-  if (isIP(host) && !isPublicAddress(host)) throw new SafeFetchError("address");
+  if ((isIPv4(host) || isIPv6(host)) && !isPublicAddress(host)) throw new SafeFetchError("address");
+  if (/^(localhost|.*\.localhost|.*\.local|.*\.internal)$/i.test(host)) throw new SafeFetchError("address");
 }
 
 export type FetchedPage = {
   url: string;
   status: number;
-  headers: IncomingMessage["headers"];
+  headers: Record<string, string | undefined>;
   body: string;
   bytes: number;
   /** Time to the first byte of the final response, without redirects. */
@@ -73,55 +82,66 @@ const USER_AGENT = "Mozilla/5.0 (compatible; MadvertSiteAudit/1.0; +https://madv
 
 function classify(e: unknown): SafeFetchError {
   if (e instanceof SafeFetchError) return e;
-  const code = String((e as NodeJS.ErrnoException)?.code ?? "");
-  if (/ENOTFOUND|EAI_AGAIN|ENODATA/.test(code)) return new SafeFetchError("dns");
-  if (/CERT|TLS|SSL|SELF_SIGNED|UNABLE_TO/.test(code)) return new SafeFetchError("tls");
-  if (/TIMEDOUT|ABORT/.test(code) || (e as Error)?.name === "AbortError" || (e as Error)?.name === "TimeoutError") return new SafeFetchError("timeout");
+  const name = (e as Error)?.name ?? "";
+  const msg = String((e as Error)?.message ?? "");
+  if (name === "AbortError" || name === "TimeoutError" || /timed? ?out|abort/i.test(msg)) return new SafeFetchError("timeout");
+  if (/dns|not resolve|ENOTFOUND|EAI_AGAIN|name not resolved/i.test(msg)) return new SafeFetchError("dns");
+  if (/tls|ssl|certificate|handshake/i.test(msg)) return new SafeFetchError("tls");
+  if (/private|internal|prohibited|not allowed|strictly public/i.test(msg)) return new SafeFetchError("address");
   return new SafeFetchError("connection");
 }
 
-function once(url: URL, signal: AbortSignal, maxBytes: number): Promise<FetchedPage> {
-  return new Promise((resolve, reject) => {
-    const started = performance.now();
-    const fail = (e: unknown) => reject(classify(e));
-    const req = (url.protocol === "https:" ? httpsRequest : httpRequest)(
-      url,
-      {
-        lookup: publicLookup,
-        agent: false,
-        signal,
-        headers: { "User-Agent": USER_AGENT, Accept: "text/html,application/xhtml+xml,text/plain,application/xml;q=0.9,*/*;q=0.5", "Accept-Encoding": "gzip, br, deflate", "Accept-Language": "en" },
-      },
-      (res) => {
-        const ms = Math.round(performance.now() - started);
-        const done = (body: string, bytes: number) => resolve({ url: url.href, status: res.statusCode ?? 0, headers: res.headers, body, bytes, ms });
-        if ((res.statusCode ?? 0) >= 300 && (res.statusCode ?? 0) < 400) {
-          res.destroy();
-          return done("", 0);
-        }
-        const encoding = String(res.headers["content-encoding"] ?? "").toLowerCase();
-        const decoder = encoding === "br" ? createBrotliDecompress() : encoding === "gzip" ? createGunzip() : encoding === "deflate" ? createInflate() : null;
-        const stream: Readable = decoder ? res.pipe(decoder) : res;
-        const chunks: Buffer[] = [];
-        let size = 0;
-        res.on("error", fail);
-        stream.on("error", fail);
-        stream.on("data", (c: Buffer) => {
-          size += c.length;
-          // Counted after decompression, so a small compressed file cannot expand without limit.
-          if (size > maxBytes) {
-            req.destroy();
-            stream.destroy();
-            return reject(new SafeFetchError("too_large"));
-          }
-          chunks.push(c);
-        });
-        stream.on("end", () => done(Buffer.concat(chunks).toString("utf8"), size));
-      },
-    );
-    req.on("error", fail);
-    req.end();
-  });
+async function readCapped(res: Response, maxBytes: number): Promise<{ body: string; bytes: number }> {
+  if (!res.body) return { body: "", bytes: 0 };
+  const reader = res.body.getReader();
+  const chunks: Uint8Array[] = [];
+  let size = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    size += value.byteLength;
+    // fetch decompresses for us, so this counts decoded bytes and a small compressed file cannot expand without limit.
+    if (size > maxBytes) {
+      await reader.cancel().catch(() => {});
+      throw new SafeFetchError("too_large");
+    }
+    chunks.push(value);
+  }
+  const all = new Uint8Array(size);
+  let offset = 0;
+  for (const c of chunks) {
+    all.set(c, offset);
+    offset += c.byteLength;
+  }
+  return { body: new TextDecoder("utf-8").decode(all), bytes: size };
+}
+
+async function once(url: URL, signal: AbortSignal, maxBytes: number): Promise<FetchedPage> {
+  const started = performance.now();
+  let res: Response;
+  try {
+    res = await fetch(url.href, {
+      method: "GET",
+      redirect: "manual",
+      signal,
+      headers: { "User-Agent": USER_AGENT, Accept: "text/html,application/xhtml+xml,text/plain,application/xml;q=0.9,*/*;q=0.5", "Accept-Language": "en" },
+    });
+  } catch (e) {
+    throw classify(e);
+  }
+  const ms = Math.round(performance.now() - started);
+  const headers: Record<string, string | undefined> = {};
+  res.headers.forEach((v, k) => (headers[k.toLowerCase()] = v));
+  if (res.status >= 300 && res.status < 400) {
+    await res.body?.cancel().catch(() => {});
+    return { url: url.href, status: res.status, headers, body: "", bytes: 0, ms };
+  }
+  try {
+    const { body, bytes } = await readCapped(res, maxBytes);
+    return { url: url.href, status: res.status, headers, body, bytes, ms };
+  } catch (e) {
+    throw classify(e);
+  }
 }
 
 /** GET with at most 5 redirects. Any HTTP status resolves; only network and safety problems throw. */

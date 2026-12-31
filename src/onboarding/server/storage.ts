@@ -9,13 +9,30 @@ import { sign, safeEqual } from "./crypto";
  *
  * - `vercel-blob` (ONBOARDING_BLOB_READ_WRITE_TOKEN / BLOB_READ_WRITE_TOKEN, or ONBOARDING_BLOB_STORE_ID with OIDC): files are uploaded straight from the browser to a
  *   PRIVATE Vercel Blob store (no 4.5 MB function body limit) and read back server side only.
+ * - `r2` (Cloudflare Workers with an R2 bucket bound as ONBOARDING_FILES): files are uploaded through the
+ *   portal's upload route and written to the private bucket. Files stored earlier in Vercel Blob keep
+ *   their `vercel-blob` driver and are still read from Blob while its token works.
  * - `local` (development): files are written under ONBOARDING_DATA_DIR/uploads.
  *
  * Files are never served from a public URL. Every download goes through /api/onboarding/files/:id,
  * which checks the caller (client token, delegate token or team session) or a short-lived signed URL.
  */
 
-export type StorageDriver = "local" | "vercel-blob" | "unconfigured";
+export type StorageDriver = "local" | "vercel-blob" | "r2" | "unconfigured";
+export type ObjectDriver = "local" | "vercel-blob" | "r2";
+
+type R2Like = {
+  put(key: string, value: ArrayBuffer | Uint8Array | ReadableStream, opts?: { httpMetadata?: { contentType?: string } }): Promise<unknown>;
+  get(key: string): Promise<{ body: ReadableStream; size: number; httpMetadata?: { contentType?: string } } | null>;
+  head(key: string): Promise<{ size: number; httpMetadata?: { contentType?: string } } | null>;
+  delete(key: string): Promise<void>;
+};
+
+/** The private R2 bucket bound to the Worker (Cloudflare only). */
+export function r2Bucket(): R2Like | null {
+  const c = (globalThis as unknown as Record<symbol, { env?: Record<string, unknown> } | undefined>)[Symbol.for("__cloudflare-context__")];
+  return (c?.env?.ONBOARDING_FILES as R2Like | undefined) ?? null;
+}
 
 /** A dedicated private store (Vercel prefix "ONBOARDING_BLOB") wins over the project's default store. */
 export const blobToken = () => process.env.ONBOARDING_BLOB_READ_WRITE_TOKEN || process.env.BLOB_READ_WRITE_TOKEN || undefined;
@@ -34,8 +51,10 @@ export const blobAuth = (): { token?: string; storeId?: string } => {
 };
 
 export function storageDriver(): StorageDriver {
+  if (r2Bucket()) return "r2";
   if (blobToken() || blobStoreId()) return "vercel-blob";
-  return process.env.VERCEL ? "unconfigured" : "local";
+  const onWorkers = typeof navigator !== "undefined" && navigator.userAgent === "Cloudflare-Workers";
+  return process.env.VERCEL || onWorkers ? "unconfigured" : "local";
 }
 
 const root = () => path.resolve(/* turbopackIgnore: true */ process.cwd(), process.env.ONBOARDING_DATA_DIR ?? ".data", "uploads");
@@ -55,7 +74,25 @@ export async function putLocal(key: string, data: Buffer) {
   await fs.writeFile(file, data, { mode: 0o600 });
 }
 
-export async function readObject(key: string, driver: "local" | "vercel-blob"): Promise<{ body: ReadableStream; size?: number } | null> {
+/** Writes an uploaded file with the active server-side driver (local disk or R2). */
+export async function putObject(key: string, data: Buffer | Uint8Array, contentType?: string): Promise<"local" | "r2"> {
+  const bucket = r2Bucket();
+  if (bucket) {
+    await bucket.put(key, data instanceof Uint8Array ? data : new Uint8Array(data), { httpMetadata: { contentType: contentType || "application/octet-stream" } });
+    return "r2";
+  }
+  await putLocal(key, Buffer.from(data));
+  return "local";
+}
+
+export async function readObject(key: string, driver: ObjectDriver): Promise<{ body: ReadableStream; size?: number } | null> {
+  if (driver === "r2") {
+    const obj = await r2Bucket()?.get(key);
+    if (obj) return { body: obj.body, size: obj.size };
+    // Keys saved before the move (e.g. guide screenshots) may still live in Vercel Blob.
+    if (!blobToken() && !blobStoreId()) return null;
+    driver = "vercel-blob";
+  }
   if (driver === "local") {
     const file = path.join(root(), key);
     if (!file.startsWith(root() + path.sep)) return null;
@@ -72,9 +109,10 @@ export async function readObject(key: string, driver: "local" | "vercel-blob"): 
   return { body: res.stream as ReadableStream, size: res.blob?.size ?? undefined };
 }
 
-export async function deleteObject(key: string, driver: "local" | "vercel-blob") {
+export async function deleteObject(key: string, driver: ObjectDriver) {
   try {
-    if (driver === "local") await fs.rm(path.join(root(), key), { force: true });
+    if (driver === "r2") await r2Bucket()?.delete(key);
+    else if (driver === "local") await fs.rm(path.join(root(), key), { force: true });
     else {
       const { del } = await import("@vercel/blob");
       await del(key, blobAuth());
@@ -86,6 +124,11 @@ export async function deleteObject(key: string, driver: "local" | "vercel-blob")
 
 export async function headObject(key: string): Promise<{ size: number; contentType: string } | null> {
   try {
+    const bucket = r2Bucket();
+    if (bucket) {
+      const h = await bucket.head(key);
+      return h ? { size: h.size, contentType: h.httpMetadata?.contentType ?? "application/octet-stream" } : null;
+    }
     const { head } = await import("@vercel/blob");
     const h = await head(key, blobAuth());
     return { size: h.size, contentType: h.contentType };

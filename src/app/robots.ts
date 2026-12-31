@@ -23,7 +23,7 @@ import { PRIVATE_PATHS as PRIVATE, SEARCH_CRAWLERS, TRAINING_CRAWLERS, trainingC
 const SEARCH = SEARCH_CRAWLERS.map((c) => c.agent);
 
 export default function robots(): MetadataRoute.Robots {
-  const isProduction = (process.env.VERCEL_ENV ?? "production") === "production";
+  const isProduction = (process.env.DEPLOY_ENV ?? process.env.VERCEL_ENV ?? "production") === "production";
   if (!isProduction) {
     return { rules: [{ userAgent: "*", disallow: "/" }] };
   }

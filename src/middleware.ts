@@ -1,7 +1,11 @@
-import { NextResponse, type NextFetchEvent, type NextRequest } from "next/server";
-import { identifyCrawler } from "@/seo/crawlers";
-import { recordCrawl } from "@/seo/crawler-log";
+import { NextResponse, type NextRequest } from "next/server";
 import { knownPublicPaths } from "@/seo/known-paths";
+
+/*
+ * Edge middleware (was proxy.ts). Cloudflare Workers (OpenNext) run the edge middleware natively;
+ * Next 16's Node.js proxy is only experimental there. The crawler log that wrote to Postgres from
+ * here is off on Cloudflare: a database write on every bot request cost CPU on every page.
+ */
 
 /**
  * 1. Subdomain: when ONBOARDING_HOST is set (e.g. onboarding.madvertlabs.com), that host serves only
@@ -20,7 +24,7 @@ const CMS_CONFIGURED = Boolean(process.env.NEXT_PUBLIC_SANITY_PROJECT_ID);
 /** Detail routes that always come from local files, CMS or not. */
 const LOCAL_DETAIL = /^\/(industries|glossary)\/[^/]+\/?$/;
 
-export function proxy(request: NextRequest, event: NextFetchEvent) {
+export function middleware(request: NextRequest) {
   const path = request.nextUrl.pathname.replace(/\/$/, "") || "/";
   // Unknown slugs get a real 404 status (not a streamed "not found" page with 200).
   // Skipped when Sanity is configured, because CMS entries are not known here.
@@ -30,16 +34,12 @@ export function proxy(request: NextRequest, event: NextFetchEvent) {
       : route(request);
   const host = (request.headers.get("x-forwarded-host") ?? request.headers.get("host") ?? "").toLowerCase();
   // Preview / staging deployments must never be indexed.
-  if (host.endsWith(".vercel.app")) response.headers.set("X-Robots-Tag", "noindex, nofollow");
-
-  const crawler = identifyCrawler(request.headers.get("user-agent"));
-  if (crawler && request.method === "GET") {
-    const redirect = response.headers.get("location") ? String(response.status) : null;
-    const status = redirect ?? (knownPublicPaths.has(path) || PORTAL.test(path) ? "200" : "unlisted (possible 404)");
-    event.waitUntil(recordCrawl({ crawler: crawler.name, category: crawler.category, path, status }));
-  }
+  if (isPreviewHost(host)) response.headers.set("X-Robots-Tag", "noindex, nofollow");
   return response;
 }
+
+/** Vercel previews and Cloudflare workers.dev test addresses. */
+const isPreviewHost = (host: string) => /\.vercel\.app$|\.workers\.dev$/.test(host.split(":")[0]);
 
 function route(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
@@ -53,7 +53,7 @@ function route(request: NextRequest) {
     if (host === portalHost) {
       if (pathname === "/") return NextResponse.redirect(new URL(signedIn ? "/ops/onboarding" : "/ops/login", request.url));
       if (!PORTAL.test(pathname) && !SHARED.test(pathname) && !/\.\w{2,5}$/.test(pathname)) return NextResponse.redirect(`${mainSite}${pathname}${search}`, 308);
-    } else if (PORTAL.test(pathname) && !host.startsWith("localhost") && !host.endsWith(".vercel.app")) {
+    } else if (PORTAL.test(pathname) && !host.startsWith("localhost") && !isPreviewHost(host)) {
       return NextResponse.redirect(`https://${portalHost}${pathname}${search}`, 308);
     }
   }

@@ -62,29 +62,40 @@ export interface Store {
   find<T>(col: Collection, filter?: Filter): Promise<T[]>;
   put<T extends { id: string }>(col: Collection, doc: T): Promise<T>;
   remove(col: Collection, id: string): Promise<void>;
+  /** Closes the connection (Workers: at the end of each request). */
+  end?: () => Promise<void>;
 }
 
 /* ───────── Postgres ───────── */
 
+/** True on Cloudflare Workers, where one request's connection can't be used by another request. */
+export const onWorkers = () => typeof navigator !== "undefined" && navigator.userAgent === "Cloudflare-Workers";
+
+/** Tables and indexes are checked once per isolate, in one round trip. */
+let schemaReady: Promise<void> | null = null;
+const schemaSql = () =>
+  COLLECTIONS.map(
+    (c) =>
+      `create table if not exists onb_${c} (id text primary key, onboarding_id text, data jsonb not null, created_at timestamptz not null default now(), updated_at timestamptz not null default now());
+create index if not exists onb_${c}_onboarding_idx on onb_${c} (onboarding_id);
+create index if not exists onb_${c}_data_idx on onb_${c} using gin (data jsonb_path_ops);`,
+  ).join("\n");
+
 function pgStore(url: string): Store {
   const sql = postgres(url, {
-    max: Number(process.env.DATABASE_POOL_MAX ?? 5),
-    idle_timeout: 20,
+    // On Workers each request gets its own small client (see db()), closed when the request ends.
+    max: onWorkers() ? 2 : Number(process.env.DATABASE_POOL_MAX ?? 5),
+    idle_timeout: onWorkers() ? 5 : 20,
+    // Workers can't keep prepared statements across requests; Neon's pooler doesn't keep them either.
+    prepare: !onWorkers(),
     ssl: /sslmode=disable|localhost|127\.0\.0\.1/.test(url) ? false : "require",
     onnotice: () => {},
   });
-  let ready: Promise<void> | null = null;
   const ensure = () =>
-    (ready ??= (async () => {
-      for (const c of COLLECTIONS) {
-        await sql.unsafe(
-          `create table if not exists onb_${c} (id text primary key, onboarding_id text, data jsonb not null, created_at timestamptz not null default now(), updated_at timestamptz not null default now())`,
-        );
-        await sql.unsafe(`create index if not exists onb_${c}_onboarding_idx on onb_${c} (onboarding_id)`);
-        await sql.unsafe(`create index if not exists onb_${c}_data_idx on onb_${c} using gin (data jsonb_path_ops)`);
-      }
+    (schemaReady ??= (async () => {
+      await sql.unsafe(schemaSql()).simple();
     })().catch((e) => {
-      ready = null;
+      schemaReady = null;
       throw e;
     }));
   const t = (c: Collection) => {
@@ -93,6 +104,7 @@ function pgStore(url: string): Store {
   };
   return {
     driver: "postgres",
+    end: () => sql.end({ timeout: 2 }).catch(() => {}),
     async get<T>(col: Collection, id: string) {
       await ensure();
       const rows = await sql.unsafe(`select data from ${t(col)} where id = $1`, [id]);
@@ -191,17 +203,39 @@ let store: Store | null = null;
 
 export class ConfigurationError extends Error {}
 
+/** Workers: one store per request, keyed on the request's ExecutionContext. */
+const perRequest = new WeakMap<object, Store>();
+
+function workersRequestContext(): { waitUntil(p: Promise<unknown>): void } | null {
+  // Set by @opennextjs/cloudflare for the request being served.
+  const ctx = (globalThis as unknown as Record<symbol, { ctx?: { waitUntil(p: Promise<unknown>): void } } | undefined>)[Symbol.for("__cloudflare-context__")];
+  return ctx?.ctx ?? null;
+}
+
 export function db(): Store {
-  if (store) return store;
   const url = process.env.DATABASE_URL;
+  if (url && onWorkers()) {
+    const ctx = workersRequestContext();
+    if (!ctx) return pgStore(url);
+    let s = perRequest.get(ctx);
+    if (!s) {
+      s = pgStore(url);
+      perRequest.set(ctx, s);
+      // Let the request finish its queries, then close the connection in the background.
+      const created = s;
+      ctx.waitUntil(new Promise((r) => setTimeout(r, 10_000)).then(() => created.end?.()));
+    }
+    return s;
+  }
+  if (store) return store;
   if (url) return (store = pgStore(url));
-  if (process.env.VERCEL) {
-    throw new ConfigurationError("DATABASE_URL is required in production. Add a Postgres database (e.g. Neon or Vercel Postgres) and redeploy.");
+  if (process.env.VERCEL || onWorkers()) {
+    throw new ConfigurationError("DATABASE_URL is required in production. Add the Neon connection string as a secret and redeploy.");
   }
   return (store = fileStore(path.resolve(/* turbopackIgnore: true */ process.cwd(), process.env.ONBOARDING_DATA_DIR ?? ".data")));
 }
 
 export function dbDriver(): "postgres" | "file" | "unconfigured" {
   if (process.env.DATABASE_URL) return "postgres";
-  return process.env.VERCEL ? "unconfigured" : "file";
+  return process.env.VERCEL || onWorkers() ? "unconfigured" : "file";
 }

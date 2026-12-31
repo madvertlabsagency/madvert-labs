@@ -35,6 +35,8 @@ export function Uploader({ section, single = false }: { section: AssetSection; s
     setQueue((q) => [...q, { id, name: file.name, progress: 0 }]);
     if (file.size > MAX_FILE_BYTES) return setItem({ error: "Too large. Paste a cloud folder link instead." });
     if (!ALLOWED_EXT.test(file.name)) return setItem({ error: "File type not supported. Zip it or paste a link." });
+    // Uploads through the server (Cloudflare R2) are limited by the request size.
+    if (mode === "r2" && file.size > 80 * 1024 * 1024) return setItem({ error: "Files over 80 MB: paste a cloud folder link instead." });
     let res: { ok?: boolean; error?: string };
     if (mode === "vercel-blob") {
       try {

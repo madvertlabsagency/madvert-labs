@@ -24,7 +24,7 @@ const KEEP = 12;
 export function auditBase(requestOrigin?: string) {
   const override = process.env.SEO_AUDIT_BASE?.trim();
   if (override) return override;
-  return (process.env.VERCEL_ENV ?? "production") === "production" && process.env.NODE_ENV === "production" ? site.url : (requestOrigin ?? site.url);
+  return (process.env.DEPLOY_ENV ?? process.env.VERCEL_ENV ?? "production") === "production" && process.env.NODE_ENV === "production" ? site.url : (requestOrigin ?? site.url);
 }
 
 export async function runAndStoreAudit(trigger: string, requestOrigin?: string) {

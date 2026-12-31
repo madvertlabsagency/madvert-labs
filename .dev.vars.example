@@ -1,0 +1,2 @@
+# Local `npm run cf:preview`: copy to .dev.vars and fill in. Same names as the Cloudflare secrets.
+NEXTJS_ENV=development

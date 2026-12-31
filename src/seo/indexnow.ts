@@ -17,7 +17,7 @@ export function indexNowKey(): string | null {
 }
 
 export function indexNowEnabled() {
-  return Boolean(indexNowKey()) && (process.env.VERCEL_ENV ?? "production") === "production" && process.env.NODE_ENV === "production";
+  return Boolean(indexNowKey()) && (process.env.DEPLOY_ENV ?? process.env.VERCEL_ENV ?? "production") === "production" && process.env.NODE_ENV === "production";
 }
 
 export type IndexNowResult = { submitted: number; status?: number; skipped?: string };

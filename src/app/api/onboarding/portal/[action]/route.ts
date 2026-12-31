@@ -23,7 +23,7 @@ import {
   storeSecret,
   updateAccess,
 } from "@/onboarding/server/repo";
-import { deleteObject, headObject, keyPrefix, blobStoreId, blobToken, putLocal, safeName, storageDriver } from "@/onboarding/server/storage";
+import { deleteObject, headObject, keyPrefix, blobStoreId, blobToken, putObject, safeName, storageDriver } from "@/onboarding/server/storage";
 import { clientState, delegateState } from "@/onboarding/server/views";
 import { clientIp, rateLimit } from "@/integrations/rate-limit";
 import { inputFromWorkshop } from "@/onboarding/offer/generate";
@@ -146,8 +146,9 @@ export async function POST(req: Request, { params }: Ctx) {
         await ensureWorkspace(ctx.onboarding);
         const type = req.headers.get("content-type") ?? "";
         if (type.startsWith("multipart/form-data")) {
-          // Direct upload (local driver). Large files go to Vercel Blob in production.
-          if (storageDriver() !== "local") return json({ error: "Upload through cloud storage" }, 400);
+          // Direct upload through this route (local disk in development, R2 on Cloudflare). Vercel Blob uploads go straight from the browser.
+          const direct = storageDriver();
+          if (direct !== "local" && direct !== "r2") return json({ error: "Upload through cloud storage" }, 400);
           const form = await req.formData();
           const file = form.get("file");
           const category = String(form.get("category") ?? "");
@@ -158,10 +159,10 @@ export async function POST(req: Request, { params }: Ctx) {
           if (file.size > MAX_FILE_BYTES) return json({ error: "File is too large. Paste a cloud folder link instead." }, 400);
           if (!ALLOWED_EXT.test(file.name)) return json({ error: "File type not allowed. Zip it or paste a folder link." }, 400);
           const key = `${keyPrefix(ctx.onboarding.id)}${cat.folder}/${newId()}-${safeName(file.name)}`;
-          await putLocal(key, Buffer.from(await file.arrayBuffer()));
+          const written = await putObject(key, new Uint8Array(await file.arrayBuffer()), file.type);
           await addAsset(
             ctx,
-            { category, kind: "file", name: file.name, storageKey: key, storageDriver: "local", mimeType: file.type, size: file.size, note: String(form.get("note") ?? "") },
+            { category, kind: "file", name: file.name, storageKey: key, storageDriver: written, mimeType: file.type, size: file.size, note: String(form.get("note") ?? "") },
             by,
           );
           return respond(actor);

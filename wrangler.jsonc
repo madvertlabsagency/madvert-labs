@@ -1,0 +1,43 @@
+/**
+ * madvertlabs.com on Cloudflare Workers (OpenNext). Build: `npm run cf:build`, deploy: `npm run cf:deploy`,
+ * or connect this repo in Cloudflare → Workers & Pages → madvertlabs → Settings → Builds.
+ *
+ * Secrets (API keys, DATABASE_URL, tokens…) are NOT in this file: add them in the dashboard
+ * (Settings → Variables and Secrets) or with `npx wrangler secret bulk secrets.json`.
+ * NEXT_PUBLIC_* values are read at build time: add them as build variables too.
+ */
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "madvertlabs",
+  "main": "worker.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "images": { "binding": "IMAGES" },
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "madvertlabs" }],
+  "r2_buckets": [
+    // Next.js page and data cache (OpenNext incremental cache).
+    { "binding": "NEXT_INC_CACHE_R2_BUCKET", "bucket_name": "madvertlabs-next-cache" },
+    // Private client files from the onboarding portal (was Vercel Blob).
+    { "binding": "ONBOARDING_FILES", "bucket_name": "madvertlabs-onboarding-files" }
+  ],
+  "durable_objects": {
+    "bindings": [
+      { "name": "NEXT_CACHE_DO_QUEUE", "class_name": "DOQueueHandler" },
+      { "name": "NEXT_TAG_CACHE_DO_SHARDED", "class_name": "DOShardedTagCache" },
+      { "name": "NEXT_CACHE_DO_PURGE", "class_name": "BucketCachePurge" }
+    ]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DOQueueHandler", "DOShardedTagCache", "BucketCachePurge"] }],
+  // Same schedules as vercel.json (UTC): onboarding reminders, Klaviyo sync, IndexNow, weekly SEO audit.
+  "triggers": { "crons": ["0 6 * * *", "0 4 * * *", "30 5 * * *", "10 4 * * 1"] },
+  // Public, non-secret settings only.
+  "vars": {
+    "NEXT_PUBLIC_SITE_URL": "https://madvertlabs.com",
+    "ONBOARDING_HOST": "onboarding.madvertlabs.com",
+    "DEPLOY_ENV": "production"
+  },
+  "observability": { "enabled": true, "head_sampling_rate": 1 }
+}

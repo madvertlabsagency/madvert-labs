@@ -44,3 +44,9 @@ next-env.d.ts
 
 # onboarding local data (dev JSON store + uploads)
 /.data/
+
+# Cloudflare (OpenNext / wrangler)
+/.open-next/
+/.wrangler/
+.dev.vars*
+!.dev.vars.example

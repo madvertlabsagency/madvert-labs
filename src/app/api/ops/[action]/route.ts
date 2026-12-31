@@ -9,7 +9,7 @@ import { audit } from "@/onboarding/server/events";
 import { body, handle, json, sameOrigin } from "@/onboarding/server/http";
 import { addNote, afterChange, createOnboarding, loadContext, recordBooking, regenerateLink, revokeLink, saveOfferLists, updateAccess } from "@/onboarding/server/repo";
 import { getSettings } from "@/onboarding/server/settings";
-import { blobAuth, putLocal, safeName, storageDriver } from "@/onboarding/server/storage";
+import { blobAuth, putObject, safeName, storageDriver } from "@/onboarding/server/storage";
 import { clientIp, rateLimit } from "@/integrations/rate-limit";
 
 type Ctx = { params: Promise<{ action: string }> };
@@ -234,7 +234,7 @@ export async function POST(req: Request, { params }: Ctx) {
         const ext = file.type === "image/png" ? "png" : file.type === "image/webp" ? "webp" : "jpg";
         const key = `guides/${safeName(id)}-${Date.now()}.${ext}`;
         const driver = storageDriver();
-        if (driver === "local") await putLocal(key, Buffer.from(await file.arrayBuffer()));
+        if (driver === "local" || driver === "r2") await putObject(key, new Uint8Array(await file.arrayBuffer()), file.type);
         else if (driver === "vercel-blob") {
           const { put } = await import("@vercel/blob");
           await put(key, file, { access: "private", contentType: file.type, addRandomSuffix: false, ...blobAuth() });

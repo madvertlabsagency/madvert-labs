@@ -141,7 +141,7 @@ export interface ClientAsset {
   name: string;
   /** Storage key (files) — never a public URL. */
   storageKey?: string;
-  storageDriver?: "local" | "vercel-blob";
+  storageDriver?: "local" | "vercel-blob" | "r2";
   mimeType?: string;
   size?: number;
   url?: string; // links only (Drive / Dropbox / OneDrive / folder)
