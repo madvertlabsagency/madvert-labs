@@ -39,7 +39,10 @@
   "vars": {
     "NEXT_PUBLIC_SITE_URL": "https://madvertlabs.com",
     "ONBOARDING_HOST": "onboarding.madvertlabs.com",
-    "DEPLOY_ENV": "production"
+    "DEPLOY_ENV": "production",
+    // Sender for site emails; madvertlabs.com is the domain verified in Resend.
+    "EMAIL_FROM": "Madvert Labs <hello@madvertlabs.com>",
+    "EMAIL_REPLY_TO": "info@madvertlabs.com"
   },
   "observability": { "enabled": true, "head_sampling_rate": 1 }
 }
