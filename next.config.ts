@@ -31,6 +31,9 @@ const nextConfig: NextConfig = {
   // is not supported yet and server renders hang. CMS reads use unstable_cache instead (src/cms).
   cacheComponents: false,
   poweredByHeader: false,
+  // Kept out of the Next bundle so OpenNext picks postgres' "workerd" build (cloudflare:sockets).
+  // The Node build tries a TLS upgrade on node:net, which fails on Workers.
+  serverExternalPackages: ["postgres"],
   // Two root layouts (marketing site + onboarding portal) need a global 404.
   experimental: { globalNotFound: true },
   images: {
