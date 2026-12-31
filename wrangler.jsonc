@@ -42,7 +42,9 @@
     "DEPLOY_ENV": "production",
     // Sender for site emails; madvertlabs.com is the domain verified in Resend.
     "EMAIL_FROM": "Madvert Labs <hello@madvertlabs.com>",
-    "EMAIL_REPLY_TO": "info@madvertlabs.com"
+    "EMAIL_REPLY_TO": "info@madvertlabs.com",
+    // Where new website leads are emailed to the team.
+    "LEAD_NOTIFICATION_EMAIL": "info@madvertlabs.com"
   },
   "observability": { "enabled": true, "head_sampling_rate": 1 }
 }
