@@ -8,7 +8,7 @@ const heading = Sora({ subsets: ["latin"], variable: "--font-heading", display: 
 const body = Inter({ subsets: ["latin"], variable: "--font-body", display: "swap" });
 
 /** Portal + Operations are private, per-request and never cached or indexed. */
-export const instant = false;
+export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: { default: "Madvert Labs Onboarding", template: "%s | Madvert Labs" },

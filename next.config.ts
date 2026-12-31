@@ -27,8 +27,9 @@ const caseStudyPdfHeaders = readdirSync("public/case-studies", { withFileTypes: 
   .map((slug) => ({ source: `/case-studies/${slug}.pdf`, headers: [{ key: "Link", value: `<${SITE_URL}/case-studies/${slug}>; rel="canonical"` }] }));
 
 const nextConfig: NextConfig = {
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Cache Components ("use cache", partial prerendering) is off: on Cloudflare Workers (OpenNext) it
+  // is not supported yet and server renders hang. CMS reads use unstable_cache instead (src/cms).
+  cacheComponents: false,
   poweredByHeader: false,
   // Two root layouts (marketing site + onboarding portal) need a global 404.
   experimental: { globalNotFound: true },

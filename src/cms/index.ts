@@ -1,4 +1,4 @@
-import { cacheLife, cacheTag } from "next/cache";
+import { unstable_cache } from "next/cache";
 import { getReadClient } from "./client";
 import { queries } from "./queries";
 import {
@@ -13,8 +13,13 @@ import {
 } from "./fallback";
 import type { CaseStudy, Faq, PortfolioProject, ProofItem, Resource, SiteSettings, TeamMember, Testimonial } from "@/types/content";
 
+/** Cached for an hour and tagged, so the Sanity webhook (/api/revalidate) can refresh it on publish. */
+function cms<A extends unknown[], R>(key: string, tags: string[], fn: (...args: A) => Promise<R>) {
+  return unstable_cache(fn, ["cms", key], { revalidate: 3600, tags: ["cms", ...tags] });
+}
+
 /**
- * CMS access. Every reader is cached ("use cache") and tagged so the Sanity webhook
+ * CMS access. Every reader is cached (unstable_cache, 1 hour) and tagged so the Sanity webhook
  * (/api/revalidate) can refresh content on publish. If Sanity is not configured, errors,
  * or returns nothing, the clearly marked local placeholders are used instead.
  */
@@ -32,79 +37,49 @@ async function fetchOr<T>(query: string, params: Record<string, unknown>, fallba
   }
 }
 
-export async function getCaseStudies(): Promise<CaseStudy[]> {
-  "use cache";
-  cacheLife("hours");
-  cacheTag("cms", "caseStudy");
+export const getCaseStudies = cms("getCaseStudies", ["caseStudy"], async (): Promise<CaseStudy[]> => {
   return fetchOr(queries.caseStudies, {}, fallbackCaseStudies);
-}
+});
 
-export async function getCaseStudy(slug: string): Promise<CaseStudy | null> {
-  "use cache";
-  cacheLife("hours");
-  cacheTag("cms", "caseStudy");
+export const getCaseStudy = cms("getCaseStudy", ["caseStudy"], async (slug: string): Promise<CaseStudy | null> => {
   const all = await getCaseStudies();
   return all.find((c) => c.slug === slug) ?? null;
-}
+});
 
-export async function getResources(): Promise<Resource[]> {
-  "use cache";
-  cacheLife("hours");
-  cacheTag("cms", "resource");
+export const getResources = cms("getResources", ["resource"], async (): Promise<Resource[]> => {
   // Local lead magnets are the base; Sanity entries override by slug or are appended (new resources need no code).
   const cms = await fetchOr<Resource[]>(queries.resources, {}, [], true);
   const bySlug = new Map(fallbackResources.map((r) => [r.slug, r]));
   for (const r of cms) bySlug.set(r.slug, { ...(bySlug.get(r.slug) ?? {}), ...Object.fromEntries(Object.entries(r).filter(([, v]) => v != null)) } as Resource);
   return [...bySlug.values()];
-}
+});
 
-export async function getResource(slug: string): Promise<Resource | null> {
-  "use cache";
-  cacheLife("hours");
-  cacheTag("cms", "resource");
+export const getResource = cms("getResource", ["resource"], async (slug: string): Promise<Resource | null> => {
   const all = await getResources();
   return all.find((r) => r.slug === slug) ?? null;
-}
+});
 
-export async function getTestimonials(): Promise<Testimonial[]> {
-  "use cache";
-  cacheLife("hours");
-  cacheTag("cms", "testimonial");
+export const getTestimonials = cms("getTestimonials", ["testimonial"], async (): Promise<Testimonial[]> => {
   return fetchOr(queries.testimonials, {}, fallbackTestimonials);
-}
+});
 
-export async function getTeam(): Promise<TeamMember[]> {
-  "use cache";
-  cacheLife("hours");
-  cacheTag("cms", "teamMember");
+export const getTeam = cms("getTeam", ["teamMember"], async (): Promise<TeamMember[]> => {
   return fetchOr(queries.team, {}, fallbackTeam);
-}
+});
 
-export async function getFaqs(scope: string): Promise<Faq[]> {
-  "use cache";
-  cacheLife("hours");
-  cacheTag("cms", "faq");
+export const getFaqs = cms("getFaqs", ["faq"], async (scope: string): Promise<Faq[]> => {
   return fetchOr(queries.faqs, { scope }, fallbackFaqs[scope] ?? []);
-}
+});
 
-export async function getPortfolio(): Promise<PortfolioProject[]> {
-  "use cache";
-  cacheLife("hours");
-  cacheTag("cms", "portfolioProject");
+export const getPortfolio = cms("getPortfolio", ["portfolioProject"], async (): Promise<PortfolioProject[]> => {
   return fetchOr(queries.portfolio, {}, fallbackPortfolio);
-}
+});
 
-export async function getProof(): Promise<ProofItem[]> {
-  "use cache";
-  cacheLife("hours");
-  cacheTag("cms", "proofItem");
+export const getProof = cms("getProof", ["proofItem"], async (): Promise<ProofItem[]> => {
   return fetchOr(queries.proof, {}, fallbackProof);
-}
+});
 
-export async function getSiteSettings(): Promise<SiteSettings> {
-  "use cache";
-  cacheLife("hours");
-  cacheTag("cms", "siteSettings");
+export const getSiteSettings = cms("getSiteSettings", ["siteSettings"], async (): Promise<SiteSettings> => {
   const data = await fetchOr<Partial<SiteSettings> | null>(queries.settings, {}, null);
   return {
     ...fallbackSettings,
@@ -114,4 +89,4 @@ export async function getSiteSettings(): Promise<SiteSettings> {
     clientLogos: data?.clientLogos ?? [],
     certifications: data?.certifications ?? [],
   };
-}
+});
