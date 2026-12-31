@@ -13,6 +13,8 @@
   "compatibility_date": "2026-12-01",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "workers_dev": true,
+  // Keep Text variables added in the dashboard when a new version deploys (secrets are always kept).
+  "keep_vars": true,
   "preview_urls": true,
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
   "images": { "binding": "IMAGES" },
