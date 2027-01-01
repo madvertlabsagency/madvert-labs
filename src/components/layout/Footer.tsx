@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Logo } from "@/components/ui/Logo";
 import { Cta } from "@/components/ui/Button";
+import { DirectoryBadges } from "@/components/layout/DirectoryBadges";
 import { NewsletterForm } from "@/components/layout/NewsletterForm";
 import { klaviyoPublic } from "@/lib/klaviyo";
 import { GrowthRibbon } from "@/components/visuals/GrowthRibbon";
@@ -92,7 +93,8 @@ export function Footer() {
             </ul>
           </nav>
         </div>
-        <div className="hairline mt-16" />
+        <DirectoryBadges />
+        <div className="hairline mt-10" />
         <div className="mt-8 flex flex-col gap-4 text-[13.5px] text-ink-3 md:flex-row md:items-center md:justify-between">
           <p className="font-display tracking-[0.02em] text-ink-2">{site.footerLine}</p>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
