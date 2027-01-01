@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { usePrefersReducedMotion } from "@/hooks/usePrefersReducedMotion";
 import { useInView } from "@/animations/useActiveStep";
+import { AuthorityStory } from "./AuthorityStory";
 import { DemandStory } from "./DemandStory";
 import { Cta, Arrow } from "@/components/ui/Button";
 import { Glyph } from "@/components/ui/Icon3D";
@@ -171,12 +172,9 @@ export function OwnedDemand() {
         <div className="mt-14 lg:mt-10">
           <DemandStory />
         </div>
-        <p data-reveal className="t-h2 mx-auto mt-16 max-w-[860px] text-center lg:mt-20">
-          Paid Gets You There Faster. <span className="t-grad">Organic Helps You Stay There.</span>
-        </p>
       </div>
 
-      <div className="container-x mt-28 grid grid-cols-1 items-center gap-14 md:mt-36 lg:grid-cols-12 lg:gap-10">
+      <div className="container-x mt-28 grid grid-cols-1 items-center gap-14 md:mt-32 lg:grid-cols-12 lg:gap-10">
         <div data-reveal="fade" className="order-2 lg:order-1 lg:col-span-6">
           <DiscoveryCard />
         </div>
@@ -184,15 +182,9 @@ export function OwnedDemand() {
           <h2 data-reveal className="t-h1">
             But Search <span className="t-grad">Has Changed.</span>
           </h2>
-          <ul data-reveal style={{ ["--reveal-delay" as string]: 100 }} className="mt-8 space-y-1.5 text-[17px] text-ink-2">
-            <li>Your next customer may search on Google.</li>
-            <li>Ask ChatGPT.</li>
-            <li>Compare options in Gemini.</li>
-            <li>Look at Maps.</li>
-            <li>Read an article.</li>
-            <li>Watch a video.</li>
-            <li className="text-ink">Or discover your brand before ever visiting your website.</li>
-          </ul>
+          <p data-reveal style={{ ["--reveal-delay" as string]: 100 }} className="t-lead mt-7">
+            Your next customer may search Google, ask ChatGPT, compare in Gemini, check Maps or watch a video. Often all of it, before they ever see your website.
+          </p>
           <p data-reveal style={{ ["--reveal-delay" as string]: 160 }} className="t-h3 mt-8">
             We build visibility for how people discover businesses now, not how they searched years ago.
           </p>
@@ -206,6 +198,8 @@ export function OwnedDemand() {
           </div>
         </div>
       </div>
+
+      <AuthorityStory />
     </section>
   );
 }

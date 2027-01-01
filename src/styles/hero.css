@@ -497,3 +497,14 @@
     opacity: 1;
   }
 }
+
+/* Real client work inside the tiles */
+.hvp-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 360 / 174;
+  object-fit: cover;
+  border-radius: 0.6em;
+  box-shadow: 0 0 0 1px var(--hvp-hair);
+}

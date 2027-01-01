@@ -439,7 +439,7 @@ export function DemandStory() {
             id={`${base}-step-${i}`}
             ref={bind(i)}
             aria-current={active === i ? "step" : undefined}
-            className={`od-step py-10 first:pt-0 lg:flex lg:min-h-[74vh] lg:items-center lg:py-12 lg:transition-opacity lg:duration-500 lg:first:pt-12 ${active === i ? "" : "lg:opacity-35"}`}
+            className={`od-step py-10 first:pt-0 lg:flex lg:min-h-[54vh] lg:items-center lg:py-12 lg:transition-opacity lg:duration-500 lg:first:pt-12 ${active === i ? "" : "lg:opacity-35"}`}
           >
             <div className="w-full">
               <p className={`od-step-label ${i === 2 ? "is-bad" : i === 3 ? "is-good" : ""}`}>{p.label}</p>

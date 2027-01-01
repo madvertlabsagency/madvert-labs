@@ -22,6 +22,7 @@ type Node = {
   short?: string; // label on the narrow layout
   d: Pt; // wide-layout centre
   m?: Pt; // narrow-layout centre (omitted = hidden on narrow)
+  art?: string; // real client work shown in the tile
   s: [number, number, number]; // scatter offset (dx, dy in wide units) + rotation
 };
 
@@ -30,14 +31,14 @@ const W = { w: 600, h: 640, core: { cx: 300, cy: 320, r: 100 } };
 const M = { w: 360, h: 440, core: { cx: 180, cy: 222, r: 60 } };
 
 const NODES: Node[] = [
-  { kind: "paid", label: "Paid Media", d: [94, 118], m: [64, 52], s: [-70, -46, -7] },
+  { kind: "paid", art: "/home/t-paid.webp", label: "Paid Media", d: [94, 118], m: [64, 52], s: [-70, -46, -7] },
   { kind: "search", label: "Search", d: [300, 62], m: [296, 52], s: [26, -64, 5] },
-  { kind: "creative", label: "Creative", d: [506, 118], m: [57, 222], s: [78, -30, 8] },
-  { kind: "analytics", label: "Analytics", d: [80, 320], m: [303, 222], s: [-86, 14, 6] },
-  { kind: "crm", label: "CRM", d: [520, 320], m: [64, 392], s: [84, -12, -6] },
-  { kind: "website", label: "Web", d: [94, 524], s: [-64, 48, 7] },
+  { kind: "creative", art: "/home/t-creative.webp", label: "Creative", d: [506, 118], m: [57, 222], s: [78, -30, 8] },
+  { kind: "analytics", art: "/home/t-analytics.webp", label: "Analytics", d: [80, 320], m: [303, 222], s: [-86, 14, 6] },
+  { kind: "crm", art: "/home/t-crm.webp", label: "CRM", d: [520, 320], m: [64, 392], s: [84, -12, -6] },
+  { kind: "website", art: "/home/t-web.webp", label: "Web", d: [94, 524], s: [-64, 48, 7] },
   { kind: "sales", label: "Sales / Revenue", short: "Revenue", d: [300, 584], m: [296, 392], s: [-20, 70, -5] },
-  { kind: "automation", label: "Automation", d: [506, 524], s: [72, 52, -8] },
+  { kind: "automation", art: "/home/t-email.webp", label: "Email", d: [506, 524], s: [72, 52, -8] },
 ];
 
 type Core = typeof W.core;
@@ -277,6 +278,7 @@ export function HeroVisual() {
                       )
                     }
                     uid={uid}
+                    art={n.art}
                   />
                 </div>
               </div>

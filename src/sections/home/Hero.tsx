@@ -7,7 +7,7 @@ import { HeroVisual } from "./HeroVisual";
 
 const proof: { label: string; icon: IconName }[] = [
   { label: "Certified Marketing Team", icon: "tracking" },
-  { label: "International Market Experience", icon: "seo" },
+  { label: "5 Years in International Markets", icon: "seo" },
   { label: "Qualified Lead Focus", icon: "acquisition" },
   { label: "Built for What Is Next", icon: "growth" },
 ];
@@ -22,7 +22,7 @@ export function Hero() {
       <div className="container-x relative grid grid-cols-1 items-center gap-14 lg:grid-cols-12 lg:gap-8">
         <div className="lg:col-span-7 xl:col-span-6">
           <div data-reveal>
-            <Eyebrow>Digital Marketing Agency · Karachi, Pakistan</Eyebrow>
+            <Eyebrow>Digital Marketing Agency · Pakistan</Eyebrow>
           </div>
           <h1 id="hero-title" data-reveal style={{ ["--reveal-delay" as string]: 80 }} className="t-display mt-7 !text-[clamp(26px,8.4vw,56px)] lg:!text-[clamp(42px,4.1vw,60px)]">
             <span className="block">You Need a </span>
@@ -30,12 +30,12 @@ export function Hero() {
             <span className="block">Not More Marketing.</span>
           </h1>
           <p data-reveal style={{ ["--reveal-delay" as string]: 160 }} className="t-lead measure mt-7">
-            Madvert Labs is a digital marketing agency in Karachi, Pakistan. We connect branding, customer acquisition,
-            conversion, creative, automation and technology into one growth system built around your business.
+            Madvert Labs is a digital marketing agency in Pakistan. We connect ads, search, email, creative, CRM and
+            technology into one growth system built around your business.
           </p>
           <p data-reveal style={{ ["--reveal-delay" as string]: 220 }} className="measure mt-4 text-[15.5px] leading-relaxed text-ink-3">
-            So your ads stop working alone. Your leads stop falling through cracks. And your marketing starts feeling like one
-            machine instead of six separate vendors.
+            Our team brings five years of work in international markets, from Texas solar to Dubai real estate. Different buyers
+            taught us what changes from market to market, and what never does.
           </p>
           <div data-reveal style={{ ["--reveal-delay" as string]: 280 }} className="mt-10 flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center">
             <Cta href={site.founderCta.href} size="lg" track="strategy_call_click" trackLabel="hero" className="!whitespace-normal text-center">

@@ -39,7 +39,7 @@ const steps = [
 ];
 
 export function ProblemStory() {
-  return <StickyStory steps={steps} stage={(a) => <ProblemStage step={a} />} stageAspect="640 / 485" />;
+  return <StickyStory steps={steps} stage={(a) => <ProblemStage step={a} />} stageAspect="640 / 485" stepClassName="lg:!min-h-[54vh]" />;
 }
 
 const GREEN = "var(--success)";
@@ -69,7 +69,7 @@ function ProblemStage({ step }: { step: number }) {
         <g
           className="ps-anim"
           style={{
-            transform: zoomed ? "translate(24px, 22px) scale(0.52)" : "translate(110px, 70px) scale(1)",
+            transform: zoomed ? "translate(24px, 22px) scale(0.52)" : "translate(110px, 24px) scale(1)",
             transformOrigin: "0 0",
           }}
         >
@@ -114,6 +114,25 @@ function ProblemStage({ step }: { step: number }) {
             ))}
           </g>
         </g>
+
+        {/* The ads that are running: real creatives, so the green numbers belong to something */}
+        <g className="ps-anim" style={{ opacity: zoomed ? 0 : 1, transform: zoomed ? "translateY(24px)" : "none" }}>
+          {["tof", "mof", "risk", "rt"].map((a, i) => (
+            <svg key={a} x={110 + i * 108} y="330" width="96" height="120" viewBox="0 0 96 120">
+              <image href={`/home/ad-${a}.webp`} width="96" height="120" preserveAspectRatio="xMidYMid slice" clipPath="inset(0 round 12px)" />
+            </svg>
+          ))}
+        </g>
+        {/* Where the money goes once nobody owns the steps in between */}
+        <image
+          href="/home/neon-funnel.webp"
+          x="196"
+          y="184"
+          width="150"
+          height="170"
+          className="ps-anim"
+          style={{ opacity: pipeline && !repaired ? 1 : 0, transform: pipeline ? "none" : "translateY(-20px)" }}
+        />
 
         {/* Vendor reports */}
         <g className="ps-anim" style={{ opacity: zoomed ? 1 : 0 }}>
