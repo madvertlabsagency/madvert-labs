@@ -17,6 +17,7 @@ import { december2026Articles } from "./articles-2026-12";
 import { december2026Guides } from "./articles-2026-12-guides";
 import { november2026Articles } from "./articles-2026-11";
 import { interiorDesignArticles } from "./articles-interior-design";
+import { january2027BuyerArticles } from "./articles-2027-01-buyers";
 
 export type ArticleBlock =
   | { type: "p"; text: string }
@@ -1466,7 +1467,7 @@ const allArticles: Article[] = [
 ];
 
 /** Published articles only. Every route, list, sitemap and feed reads from this. */
-export const articles: Article[] = [...allArticles, ...october2026Articles, ...november2026Articles, ...december2026Articles, ...december2026Guides, ...interiorDesignArticles].filter((a) => a.status !== "draft");
+export const articles: Article[] = [...allArticles, ...october2026Articles, ...november2026Articles, ...december2026Articles, ...december2026Guides, ...interiorDesignArticles, ...january2027BuyerArticles].filter((a) => a.status !== "draft");
 
 export function getArticle(slug: string) {
   return articles.find((a) => a.slug === slug);

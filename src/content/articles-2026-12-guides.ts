@@ -7205,18 +7205,78 @@ export const december2026Guides: Article[] = [
   },
   {
     slug: "in-house-vs-agency-marketing-pakistan",
-    title: "In-House Team or Agency: How Do the Costs Compare in Pakistan?",
-    metaTitle: "In-House vs Agency Marketing in Pakistan: Costs",
-    description: "Compare the real cost of an in-house marketer, an agency and an external growth department in Pakistan, with a worked budget and signs for each choice.",
+    title: "Marketing Manager vs Digital Marketing Agency in Pakistan: In-House or Outsource?",
+    metaTitle: "Marketing Manager vs Agency in Pakistan: Cost and Fit",
+    description: "Compare a marketing manager, an in-house team and an outsourced agency in Pakistan. Review worked budgets, role ownership and when a hybrid team makes sense.",
     category: "Marketing strategy",
     eyebrow: "Buyer’s guide",
     author: "organization",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2027-01-01",
+    cover: { src: "/images/insights/in-house-vs-agency-marketing-pakistan.webp", alt: "A single laptop and several specialist marketing workstations across a conference table" },
     answer: [
-      "One in-house person usually costs less than an agency but cannot cover strategy, ads, design, video, web and follow-up. A full in-house team covers everything and costs the most. An agency gives you part of several specialists. Hire inside when the work is daily and needs product knowledge; use an agency when you need many skills for a few hours each.",
+      "Hire a marketing manager when your business needs daily internal coordination, product expertise and someone to manage execution resources. Hire a digital marketing agency when you need several specialist capabilities but do not yet have the workload or infrastructure for a complete in-house department. A hybrid model can combine an internal owner with an outsourced execution team. Compare total cost and responsibility, not job title or retainer alone.",
     ],
     sections: [
+      {
+        "id": "manager-vs-agency",
+        "label": "Hiring decision",
+        "title": "What does a marketing manager do that an agency does not?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A marketing manager owns the internal marketing agenda: priorities, budgets, approvals, product coordination and supplier management. An agency is a contracted team responsible for an agreed scope. A manager with no creative, media or web resources cannot automatically execute every initiative, just as an agency cannot replace the business owner’s pricing, product and sales decisions."
+          },
+          {
+            "type": "table",
+            "caption": "Marketing manager, agency or hybrid",
+            "rowHeader": "Decision",
+            "columns": [
+              "Internal manager",
+              "Full-stack agency",
+              "Hybrid"
+            ],
+            "rows": [
+              {
+                "label": "Daily product and sales coordination",
+                "cells": [
+                  "Strong fit",
+                  "Needs client contact",
+                  "Internal owner"
+                ]
+              },
+              {
+                "label": "Specialist execution",
+                "cells": [
+                  "Depends on internal team",
+                  "Agreed specialist scope",
+                  "Agency + internal resources"
+                ]
+              },
+              {
+                "label": "Continuity and capacity",
+                "cells": [
+                  "Hiring and leave coverage",
+                  "Defined by service agreement",
+                  "Shared"
+                ]
+              },
+              {
+                "label": "Best when",
+                "cells": [
+                  "Recurring core work needs a senior internal owner",
+                  "Multiple capabilities needed with limited internal capacity",
+                  "Strong internal leadership plus specialist support"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "p",
+            "text": "If your business actively hires a marketing manager, ask candidates to explain how they would allocate work across media buying, creative, design, CRM and analytics. If you consider outsourcing instead, ask for the corresponding named agency responsibilities, the time commitment and the approval process. For a full-stack agency selection checklist, use [how to hire a full-stack digital marketing agency](/insights/how-to-hire-full-stack-digital-marketing-agency-pakistan)."
+          }
+        ]
+      },
       {
         id: "real-cost",
         label: "Real cost",
@@ -7247,7 +7307,7 @@ export const december2026Guides: Article[] = [
           {
             type: "list",
             items: [
-              "**In-house:** knows the product, can film today’s delivery and answers customers at once. Weak when that one person leaves.",
+              "**In-house:** can build deep product knowledge and coordinate daily approvals. A single generalist may need specialist support and cover during leave or transition.",
               "**Agency:** has seen many accounts and brings specialists. Weak when nobody on your side answers questions.",
               "**[External growth department](/glossary/external-growth-department):** one outside team responsible for the whole path from advert to sale, and not only for a channel. It needs access to sales results to work.",
             ],
@@ -7261,7 +7321,7 @@ export const december2026Guides: Article[] = [
         blocks: [
           {
             type: "p",
-            text: "For many firms with 10 to 50 staff, one good coordinator inside and specialists outside works well. The coordinator collects photos, approves content, watches lead replies and keeps the agency honest. Without that person, both options disappoint.",
+            text: "For a business with recurring marketing work but limited specialist capacity, one internal coordinator and an external execution team may work well. The coordinator collects photos, approves content, watches lead replies and keeps the agency honest. Without that person, both options disappoint.",
           },
         ],
       },
@@ -7284,6 +7344,7 @@ export const december2026Guides: Article[] = [
       },
     ],
     faqs: [
+      { q: "Should I hire a marketing manager or a digital marketing agency?", a: "A marketing manager is suited to internal coordination and long-term ownership. A full-stack agency can provide contracted specialist capacity across a connected growth system. If both are useful, appoint an internal owner and contract the missing execution skills." },
       {
         q: "Can we start with an agency and move in-house later?",
         a: "Yes, and it is a good plan. Own your accounts, ask for written processes and let the agency help you hire and train.",
@@ -7291,6 +7352,8 @@ export const december2026Guides: Article[] = [
       { q: "Is a freelancer a cheaper middle option?", a: "For one clear task, yes. Several freelancers need a manager, and that manager will be you." },
     ],
     related: [
+      { href: "/insights/outsourced-marketing-cost-pakistan", anchor: "Outsourced marketing budget guide", note: "Separate fees, media, creative and setup." },
+      { href: "/insights/how-to-hire-full-stack-digital-marketing-agency-pakistan", anchor: "How to hire a full-stack agency", note: "Use a brief and a measurable pilot." },
       { href: "/services/digital-marketing", anchor: "Full stack digital marketing", note: "Our full-team service." },
       { href: "/glossary/external-growth-department", anchor: "What is an external growth department?", note: "The model explained." },
       {
