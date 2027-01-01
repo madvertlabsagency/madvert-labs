@@ -9,7 +9,7 @@ export function GoogleMoment() {
       <div className="container-x grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-10">
         <div data-reveal="fade" className="rv-gm lg:col-span-7" aria-hidden="true">
           <div className="rv-gm-ad">
-            <AdClip src="/home/ad-rt.mp4" poster="/home/ad-rt.webp" className="h-full w-full object-cover" />
+            <AdClip src="/home/ad-cobra.mp4" poster="/home/ad-cobra.webp" className="h-full w-full object-cover" />
           </div>
           <div className="rv-gm-serp">
             <div className="rv-gm-bar">

@@ -1,17 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
+import { EmailStand } from "@/sections/home/EmailStand";
 import { Arrow } from "@/components/ui/Button";
 import "@/styles/revamp.css";
 
 const flows = ["Welcome", "Looked, did not buy", "Left the cart or the form", "After the purchase", "Gone quiet"];
 const campaigns = ["New launches", "Offers and seasons", "One useful idea a week", "Client stories"];
-
-/* Real emails designed and written by the team. */
-const columns: [string, number][][] = [
-  [["a2h", 539], ["ci2h", 580], ["f3h", 485], ["e1h", 595]],
-  [["ci1h", 469], ["d1h", 518], ["dp1h", 543], ["c2h", 465]],
-  [["sys-leak", 527], ["cs-earthly", 470], ["b1h", 541], ["f1h", 586]],
-];
 
 export function EmailSystem() {
   return (
@@ -48,16 +42,8 @@ export function EmailSystem() {
           <p className="t-small mt-4">Click rates: Klaviyo 2026 benchmarks, mostly online stores.</p>
         </div>
 
-        <div data-reveal="fade" className="rv-mails lg:col-span-6" aria-hidden="true">
-          {columns.map((c, i) => (
-            <div key={i} className="rv-mails-col" style={{ ["--d" as string]: `${46 + i * 9}s` }}>
-              <div>
-                {[0, 1].map((k) =>
-                  c.map(([m, h]) => <Image key={`${m}${k}`} src={`/home/mail-${m}.webp`} alt="" width={520} height={h} sizes="(min-width:1024px) 200px, 33vw" />),
-                )}
-              </div>
-            </div>
-          ))}
+        <div data-reveal="fade" className="lg:col-span-6">
+          <EmailStand />
         </div>
       </div>
 
@@ -77,13 +63,13 @@ export function EmailSystem() {
           </article>
           <article data-reveal data-theme="dark" style={{ ["--reveal-delay" as string]: 80 }} className="rv-why is-shop">
             <div className="rv-fan" aria-hidden="true">
-              {["ad-tof", "ad-mof", "ad-risk", "ad-rt"].map((a) => (
+              {["ad-cobra", "ad-tof", "wall-astro", "ad-racing"].map((a) => (
                 <Image key={a} src={`/home/${a}.webp`} alt="" width={480} height={600} sizes="160px" />
               ))}
             </div>
             <div>
               <h3 className="t-h2">E-commerce runs on volume.</h3>
-              <p>One product, four angles, for ads and for email. Earthly Elementals made 162 website purchases while we tested them.</p>
+              <p>New ideas have to keep coming, for ads and for email. Earthly Elementals made 162 website purchases while we tested four ad angles.</p>
               <Link href="/case-studies/earthly-elementals" className="group/btn">
                 Read the case study <Arrow />
               </Link>

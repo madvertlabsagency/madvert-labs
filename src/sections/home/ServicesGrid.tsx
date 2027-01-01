@@ -13,14 +13,14 @@ import "@/styles/revamp.css";
 type Svc = { key: string; title: string; headline: string; href: string; visual?: ServiceVisualKey; art?: { src: string; video?: string } };
 
 const services: Svc[] = [
-  { key: "meta", title: "Meta Ads Lead Generation", headline: "Turn Paid Attention Into Qualified Opportunities.", href: "/services/meta-ads", art: { src: "/home/ad-risk.webp", video: "/home/ad-risk.mp4" } },
+  { key: "meta", title: "Meta Ads Lead Generation", headline: "Turn Paid Attention Into Qualified Opportunities.", href: "/services/meta-ads", art: { src: "/home/ad-racing.webp", video: "/home/ad-racing.mp4" } },
   { key: "google", title: "Google Ads Lead Generation", headline: "Capture Demand When Buyers Are Already Searching.", href: "/services/google-ads", visual: "google" },
   { key: "seo", title: "SEO", headline: "Build Demand You Don’t Have to Rent.", href: "/services/seo", visual: "seo" },
   { key: "ai-seo", title: "AI SEO", headline: "Be Discoverable Where Search Is Going Next.", href: "/services/ai-seo-aeo", visual: "ai" },
   { key: "development", title: "Full Stack Development", headline: "If Growth Needs a Tool, We Build the Tool.", href: "/services/tech-product-development", art: { src: "/home/tool-gce-crm.webp" } },
-  { key: "branding", title: "Branding", headline: "A Serious Business Should Look Like One.", href: "/services/branding-marketing", art: { src: "/home/brand-billys-types.webp" } },
-  { key: "email", title: "Email Marketing", headline: "Keep Selling After They Leave.", href: "#email", art: { src: "/home/mail-ci1h.webp" } },
-  { key: "short-form", title: "Video and Motion Editing", headline: "Earn the Next Second of Attention.", href: "/studios", art: { src: "/home/ad-mof.webp", video: "/home/ad-mof.mp4" } },
+  { key: "branding", title: "Branding", headline: "A Serious Business Should Look Like One.", href: "/services/branding-marketing", art: { src: "/home/wall-tough.webp" } },
+  { key: "email", title: "Email Marketing", headline: "Keep Selling After They Leave.", href: "#email", art: { src: "/home/full-ci1.webp" } },
+  { key: "short-form", title: "Video and Motion Editing", headline: "Earn the Next Second of Attention.", href: "/studios", art: { src: "/home/ad-dsq.webp", video: "/home/ad-dsq.mp4" } },
 ];
 
 function Card({ s, i }: { s: Svc; i: number }) {
