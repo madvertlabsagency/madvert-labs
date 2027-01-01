@@ -8,36 +8,42 @@ import { AdClip } from "@/components/visuals/AdClip";
 import { MetaLogo } from "@/components/visuals/brand-marks";
 import "@/styles/revamp.css";
 
-/* One real product, four audiences, four messages. The clips are real Earthly Elementals ads. */
+/* Four audiences, four messages. Every clip and email is real work for a client or for ourselves. */
 const stages = [
   {
     tag: "Top of funnel",
     who: "Strangers",
     title: "They do not know you. Do not sell yet.",
-    body: "Open on their problem, not your product. This ad starts with a phone at 5%, because everybody knows that feeling.",
+    body: "Stop the thumb first. This one opens on the patch in a hand, then on a jacket, then on a cap. The buyer sees their own logo there before you ask for anything.",
     audience: "New people. Past buyers are excluded.",
     creative: "Hooks, problems, stories",
-    clip: "ad-tof",
+    clip: "ad-cobra",
+    brand: "American Custom Patch",
+    mark: "AC",
     cta: "Learn more",
   },
   {
     tag: "Middle of funnel",
     who: "Interested",
     title: "They clicked, then left.",
-    body: "These people already raised a hand. Showing them the first ad again is wasted money. Now teach them how to choose: “First, ask these three questions.”",
+    body: "They already raised a hand, so the first ad again is wasted money. Show proof. Here Dr. Shahid Qureshi is in the room, teaching entrepreneurship at KFC Pakistan.",
     audience: "Video viewers, page visitors, people who engaged",
     creative: "Proof, comparison, education",
-    clip: "ad-mof",
+    clip: "ad-dsq",
+    brand: "Dr. Shahid Qureshi",
+    mark: "SQ",
     cta: "See the proof",
   },
   {
     tag: "Bottom of funnel",
     who: "Almost bought",
     title: "Something stopped them. Name it.",
-    body: "Here the worry is risk, so the ad asks “Whose risk is it?” and answers it: parcel first, payment after.",
+    body: "For Earthly Elementals the worry was risk, so the ad asks “Whose risk is it?” and answers it: parcel first, payment after.",
     audience: "Cart, checkout and form starters",
     creative: "Guarantee, offer, reviews",
     clip: "ad-risk",
+    brand: "Earthly Elementals",
+    mark: null,
     cta: "Order now",
   },
   {
@@ -48,9 +54,26 @@ const stages = [
     audience: "Buyers, leads, people gone quiet",
     creative: "Refills, launches, useful emails",
     clip: null,
+    brand: "",
+    mark: null,
     cta: "",
   },
 ] as const;
+
+/* A mixed wall: patches, real estate, interiors, education, supplements and our own ads. */
+const wall: { src: string; w: number; clip?: boolean }[] = [
+  { src: "wall-wolf", w: 158 },
+  { src: "wall-estate", w: 280 },
+  { src: "ad-dsq", w: 224, clip: true },
+  { src: "wall-pvc", w: 280 },
+  { src: "wall-astro", w: 158 },
+  { src: "ad-tof", w: 224, clip: true },
+  { src: "wall-oasis", w: 280 },
+  { src: "wall-guide", w: 158 },
+  { src: "ad-racing", w: 224, clip: true },
+  { src: "wall-five", w: 280 },
+  { src: "wall-tough", w: 158 },
+];
 
 const WIDTHS = [100, 78, 58, 42];
 
@@ -72,10 +95,10 @@ function Stage({ active }: { active: number }) {
             <div key={s.clip} className="rv-post">
               <div className="rv-post-head">
                 <span className="rv-post-ava">
-                  <Image src="/home/logo-earthly.webp" alt="" width={24} height={19} />
+                  {s.mark ?? <Image src="/home/logo-earthly.webp" alt="" width={24} height={19} />}
                 </span>
                 <span>
-                  <b>Earthly Elementals</b>
+                  <b>{s.brand}</b>
                   <small>Sponsored</small>
                 </span>
               </div>
@@ -90,9 +113,7 @@ function Stage({ active }: { active: number }) {
           ) : (
             <div key="inbox" className="rv-inbox">
               <b>Inbox</b>
-              {["mail-f1h", "mail-d1h"].map((m, i) => (
-                <Image key={m} src={`/home/${m}.webp`} alt="" width={520} height={i ? 518 : 586} sizes="240px" />
-              ))}
+              <Image src="/home/full-c2.webp" alt="" width={520} height={3584} sizes="260px" className="rv-inbox-mail" />
             </div>
           )}
         </div>
@@ -113,7 +134,7 @@ export function MetaFunnel() {
             </h2>
           </div>
           <p data-reveal className="t-body lg:col-span-4 lg:pb-2">
-            A stranger and someone who almost bought are two different audiences. Watch one product speak to each of them.
+            A stranger and someone who almost bought are two different audiences. Here is what each one should see, in ads we made.
           </p>
         </div>
         <div className="mt-10">
@@ -140,6 +161,22 @@ export function MetaFunnel() {
               ),
             }))}
           />
+        </div>
+      </div>
+
+      <div className="rv-wall" aria-hidden="true">
+        <div>
+          {[0, 1].map((k) =>
+            wall.map((c) => (
+              <span key={`${c.src}${k}`} style={{ width: c.w }}>
+                {c.clip ? (
+                  <AdClip src={`/home/${c.src}.mp4`} poster={`/home/${c.src}.webp`} className="h-full w-full object-cover" />
+                ) : (
+                  <Image src={`/home/${c.src}.webp`} alt="" fill sizes="280px" className="object-cover" />
+                )}
+              </span>
+            )),
+          )}
         </div>
       </div>
 

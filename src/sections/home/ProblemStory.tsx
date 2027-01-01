@@ -98,9 +98,9 @@ function ProblemStage({ step }: { step: number }) {
 
         {/* The ads that are running: real creatives, so the green numbers belong to something */}
         <g className="ps-anim" style={{ opacity: zoomed ? 0 : 1, transform: zoomed ? "translateY(24px)" : "none" }}>
-          {["tof", "mof", "risk", "rt"].map((a, i) => (
+          {["ad-cobra", "wall-estate", "ad-dsq", "ad-risk"].map((a, i) => (
             <svg key={a} x={110 + i * 108} y="330" width="96" height="120" viewBox="0 0 96 120">
-              <image href={`/home/ad-${a}.webp`} width="96" height="120" preserveAspectRatio="xMidYMid slice" clipPath="inset(0 round 12px)" />
+              <image href={`/home/${a}.webp`} width="96" height="120" preserveAspectRatio="xMidYMid slice" clipPath="inset(0 round 12px)" />
             </svg>
           ))}
         </g>
