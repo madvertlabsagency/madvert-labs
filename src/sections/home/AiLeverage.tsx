@@ -122,16 +122,11 @@ export function AiLeverage() {
             AI Is Not the Strategy. <span className="t-grad">Leverage Is.</span>
           </h2>
           <p data-reveal style={{ ["--reveal-delay" as string]: 80 }} className="t-lead mt-7">
-            We are not interested in adding AI because the label looks impressive.
+            Adding AI to a broken process just makes the broken process faster. Fix the process first. Then give it intelligence.
           </p>
-          <ul data-reveal style={{ ["--reveal-delay" as string]: 140 }} className="mt-6 space-y-1.5 text-[16.5px] text-ink-2">
-            <li className="text-ink">We use it when it removes friction.</li>
-            <li>When it responds faster.</li>
-            <li>When it qualifies better.</li>
-            <li>When it reads data quicker.</li>
-            <li>When it follows up consistently.</li>
-            <li>When it gives your team hours back.</li>
-          </ul>
+          <p data-reveal style={{ ["--reveal-delay" as string]: 140 }} className="t-body mt-5">
+            We use it where it replies faster, qualifies better, follows up every time and gives your team hours back.
+          </p>
         </div>
 
         <div ref={ref} data-reveal="fade" className="lg:col-span-7">
@@ -160,14 +155,6 @@ export function AiLeverage() {
         </div>
       </div>
 
-      <div className="container-x mt-24 md:mt-28">
-        <div className="mx-auto max-w-[940px] text-center">
-          <p data-reveal className="t-h1">Adding AI to a Broken Process Just Makes the Broken Process Faster.</p>
-          <p data-reveal style={{ ["--reveal-delay" as string]: 120 }} className="t-h3 t-grad mx-auto mt-6 inline-block">
-            Fix the process first. Then give it intelligence.
-          </p>
-        </div>
-      </div>
     </section>
   );
 }

@@ -10,9 +10,6 @@ const whys = [
   "Why are the leads weak?",
   "Why did conversion drop?",
   "Why did the customer disappear?",
-  "Why does the business look smaller online than it really is?",
-  "Why is the team still doing this manually?",
-  "Why can we not build something better?",
 ];
 
 export function FounderBlock({ photo, headingLevel = "h2" }: { photo?: ImageAsset; headingLevel?: "h2" | "h3" }) {
@@ -47,9 +44,7 @@ export function FounderBlock({ photo, headingLevel = "h2" }: { photo?: ImageAsse
             ))}
           </ul>
           <div data-reveal className="mt-9 space-y-2 text-[16.5px] text-ink-2">
-            <p>That curiosity shapes how Madvert works.</p>
-            <p>We do not stop at the first visible problem.</p>
-            <p>We keep looking until the business logic makes sense.</p>
+            <p>We do not stop at the first visible problem. We keep looking until the business logic makes sense.</p>
           </div>
           <p data-reveal className="t-h3 mt-8">The Channel Is Never More Important Than the Business Behind It.</p>
           <div data-reveal className="mt-9 flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:gap-7">

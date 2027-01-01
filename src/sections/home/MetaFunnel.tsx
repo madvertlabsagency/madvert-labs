@@ -1,0 +1,173 @@
+"use client";
+
+import Image from "next/image";
+import { Cta } from "@/components/ui/Button";
+import { StickyStory } from "@/components/story/StickyStory";
+import { AdClip } from "@/components/visuals/AdClip";
+import { MetaLogo } from "@/components/visuals/brand-marks";
+import "@/styles/revamp.css";
+
+/* One real product, four audiences, four messages. The clips are real Earthly Elementals ads. */
+const stages = [
+  {
+    tag: "Top of funnel",
+    who: "Strangers",
+    title: "They do not know you. So do not sell yet.",
+    body: "Open on their problem, not your product. This ad starts with a phone at 5%, because everybody knows that feeling.",
+    audience: "New people. Past buyers are excluded.",
+    creative: "Hooks, problems, stories",
+    clip: "ad-tof",
+    cta: "Learn more",
+  },
+  {
+    tag: "Middle of funnel",
+    who: "Interested",
+    title: "They watched. They clicked. Then they left.",
+    body: "These people already raised a hand. Showing them the first ad again is wasted money. Now teach them how to choose: “First, ask these three questions.”",
+    audience: "Video viewers, page visitors, people who engaged",
+    creative: "Proof, comparison, education",
+    clip: "ad-mof",
+    cta: "See the proof",
+  },
+  {
+    tag: "Bottom of funnel",
+    who: "Almost bought",
+    title: "Something stopped them. Name it.",
+    body: "Here the worry is risk, so the ad asks “Whose risk is it?” and answers it: parcel first, payment after.",
+    audience: "Cart, checkout and form starters",
+    creative: "Guarantee, offer, reviews",
+    clip: "ad-risk",
+    cta: "Order now",
+  },
+  {
+    tag: "After the sale",
+    who: "Customers",
+    title: "They bought once. Most brands stop here.",
+    body: "You already paid to win this person. Move them onto a list you own, and keep selling for as long as they stay on it.",
+    audience: "Buyers, leads, people gone quiet",
+    creative: "Refills, launches, useful emails",
+    clip: null,
+    cta: "",
+  },
+] as const;
+
+const WIDTHS = [100, 78, 58, 42];
+
+function Stage({ active }: { active: number }) {
+  const s = stages[active];
+  return (
+    <div className="rv-mf" data-stage={active}>
+      <div className="rv-mf-glow" />
+      <ol className="rv-mf-funnel">
+        {stages.map((x, i) => (
+          <li key={x.tag} className={i === active ? "is-on" : i < active ? "is-done" : ""} style={{ width: `${WIDTHS[i]}%` }}>
+            <span>{x.who}</span>
+          </li>
+        ))}
+      </ol>
+      <div className="rv-phone">
+        <div className="rv-phone-screen">
+          {s.clip ? (
+            <div key={s.clip} className="rv-post">
+              <div className="rv-post-head">
+                <span className="rv-post-ava">
+                  <Image src="/home/logo-earthly.webp" alt="" width={24} height={19} />
+                </span>
+                <span>
+                  <b>Earthly Elementals</b>
+                  <small>Sponsored</small>
+                </span>
+              </div>
+              <AdClip src={`/home/${s.clip}.mp4`} poster={`/home/${s.clip}.webp`} className="rv-post-media" />
+              <div className="rv-post-cta">
+                {s.cta}
+                <svg viewBox="0 0 8 12" width="7" height="11">
+                  <path d="m1.5 1.5 4.5 4.5-4.5 4.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+                </svg>
+              </div>
+            </div>
+          ) : (
+            <div key="inbox" className="rv-inbox">
+              <b>Inbox</b>
+              {["mail-f1h", "mail-d1h"].map((m, i) => (
+                <Image key={m} src={`/home/${m}.webp`} alt="" width={520} height={i ? 518 : 586} sizes="240px" />
+              ))}
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export function MetaFunnel() {
+  return (
+    <section id="meta-funnel" className="section overflow-x-clip !pb-0" aria-labelledby="mf-title">
+      <div className="container-x">
+        <div className="grid grid-cols-1 items-end gap-6 lg:grid-cols-12">
+          <div className="lg:col-span-8">
+            <MetaLogo className="h-9 w-auto" uid="mf" />
+            <h2 id="mf-title" data-reveal className="t-h1 mt-6">
+              One Message for Everyone Is How <span className="t-grad">Meta Budgets Leak.</span>
+            </h2>
+          </div>
+          <p data-reveal className="t-body lg:col-span-4 lg:pb-2">
+            A stranger and someone who almost bought are two different audiences. Watch one product speak to each of them.
+          </p>
+        </div>
+        <StickyStory
+          className="mt-10 lg:mt-4"
+          stageAspect="620 / 560"
+          stepClassName="lg:!min-h-[58vh]"
+          stage={(a) => <Stage active={a} />}
+          steps={stages.map((s) => (
+            <div key={s.tag}>
+              <p className="font-display text-[15px] font-semibold text-accent-text">{s.tag}</p>
+              <h3 className="t-h2 mt-3">{s.title}</h3>
+              <p className="t-body mt-4 max-w-[460px]">{s.body}</p>
+              <dl className="rv-facts">
+                <div>
+                  <dt>Audience</dt>
+                  <dd>{s.audience}</dd>
+                </div>
+                <div>
+                  <dt>Creative</dt>
+                  <dd>{s.creative}</dd>
+                </div>
+              </dl>
+            </div>
+          ))}
+        />
+      </div>
+
+      <div className="container-x mt-16 lg:mt-20">
+        <figure data-theme="dark" data-reveal className="rv-quote">
+          <div className="rv-quote-art" aria-hidden="true">
+            <Image src="/home/neon-funnel.webp" alt="" width={640} height={727} sizes="(min-width:1024px) 400px, 70vw" />
+            {[0, 1, 2, 3, 4].map((i) => (
+              <i key={i} className="rv-coin" style={{ ["--i" as string]: i }} />
+            ))}
+          </div>
+          <div className="rv-quote-copy">
+            <blockquote>
+              <p className="t-h2">
+                As a founder, I have learned this. Brands spend the whole Meta budget chasing new people.{" "}
+                <span className="t-grad">Nobody goes back for the ones who already showed interest. That is the leak.</span>
+              </p>
+            </blockquote>
+            <figcaption className="mt-7 flex items-center gap-4">
+              <Image src="/images/usama-abbas-dahri-portrait.webp" alt="" width={96} height={96} className="h-12 w-12 rounded-full object-cover object-top" />
+              <span>
+                <b className="block font-display text-[15px] text-ink">Usama Abbas Dahri</b>
+                <span className="text-[14px] text-ink-3">Founder, Madvert Labs</span>
+              </span>
+            </figcaption>
+            <Cta href="/services/meta-ads" variant="secondary" className="mt-8" track="service_cta_click" trackLabel="home_meta_funnel">
+              See how we run Meta ads
+            </Cta>
+          </div>
+        </figure>
+      </div>
+    </section>
+  );
+}

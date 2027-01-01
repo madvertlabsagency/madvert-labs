@@ -19,7 +19,7 @@ export type PlatformKind =
  * Mock-ups are illustrative only: no numbers, no performance claims.
  * Colours come from --hvp-* tokens defined in src/styles/hero.css (both themes).
  */
-export function PlatformTile({ kind, label, uid }: { kind: PlatformKind; label: ReactNode; uid: string }) {
+export function PlatformTile({ kind, label, uid, art }: { kind: PlatformKind; label: ReactNode; uid: string; /** Real work shown instead of the drawn mock. */ art?: string }) {
   const id = `${uid}-${kind}`;
   return (
     <div className="hvp-tile">
@@ -29,9 +29,14 @@ export function PlatformTile({ kind, label, uid }: { kind: PlatformKind; label: 
         {chip(kind)}
       </div>
       <div className="hvp-body">
-        <svg viewBox="0 0 120 56" className="hvp-mock" aria-hidden="true">
-          {mock(kind, id)}
-        </svg>
+        {art ? (
+          // eslint-disable-next-line @next/next/no-img-element -- 360px pre-sized thumbnail
+          <img src={art} alt="" width={360} height={174} decoding="async" className="hvp-art" />
+        ) : (
+          <svg viewBox="0 0 120 56" className="hvp-mock" aria-hidden="true">
+            {mock(kind, id)}
+          </svg>
+        )}
       </div>
     </div>
   );

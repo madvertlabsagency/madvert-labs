@@ -1,3 +1,4 @@
+import { SeniorTeam } from "@/sections/shared/SeniorTeam";
 import { AppointmentCta } from "@/components/booking/AppointmentCta";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -98,6 +99,7 @@ export default async function ServicesPage() {
         faqs={faqs}
       />
 
+      <SeniorTeam tight />
       <div className="container-x">
         <AppointmentCta context="services_hub" />
       </div>

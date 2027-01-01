@@ -1,4 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
+import { AdClip } from "@/components/visuals/AdClip";
 import { Arrow } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Section";
 import type { ServiceVisualKey } from "@/components/visuals/service-cards/ServiceVisuals";
@@ -6,18 +8,19 @@ import { ServiceVisualDeferred } from "@/components/visuals/service-cards/Servic
 import { ServiceCardsLive } from "@/components/visuals/service-cards/ServiceCardsLive";
 import { GrowthSystem } from "@/components/visuals/growth-system/GrowthSystem";
 import "@/styles/service-cards.css";
+import "@/styles/revamp.css";
 
-type Svc = { key: string; title: string; headline: string; body: string; href: string; visual: ServiceVisualKey };
+type Svc = { key: string; title: string; headline: string; body: string; href: string; visual?: ServiceVisualKey; art?: { src: string; video?: string } };
 
 const services: Svc[] = [
-  { key: "meta", title: "Meta Ads Lead Generation", headline: "Turn Paid Attention Into Qualified Opportunities.", body: "Campaigns, creative, funnels and qualification designed around better lead quality.", href: "/services/meta-ads", visual: "meta" },
+  { key: "meta", title: "Meta Ads Lead Generation", headline: "Turn Paid Attention Into Qualified Opportunities.", body: "Campaigns, creative, funnels and qualification designed around better lead quality.", href: "/services/meta-ads", art: { src: "/home/ad-risk.webp", video: "/home/ad-risk.mp4" } },
   { key: "google", title: "Google Ads Lead Generation", headline: "Capture Demand When Buyers Are Already Searching.", body: "High intent search campaigns connected to conversion focused landing experiences.", href: "/services/google-ads", visual: "google" },
   { key: "seo", title: "SEO", headline: "Build Demand You Don’t Have to Rent.", body: "Technical SEO, content, local visibility and authority designed to compound.", href: "/services/seo", visual: "seo" },
   { key: "ai-seo", title: "AI SEO", headline: "Be Discoverable Where Search Is Going Next.", body: "Improve visibility across AI assisted search and modern answer driven discovery.", href: "/services/ai-seo-aeo", visual: "ai" },
-  { key: "development", title: "Full Stack Development", headline: "If Growth Needs a Tool, We Build the Tool.", body: "Websites, web apps, mobile apps, dashboards, portals and custom business systems.", href: "/services/tech-product-development", visual: "dev" },
-  { key: "branding", title: "Branding", headline: "A Serious Business Should Look Like One.", body: "Brand identity, positioning and visual systems designed to make your business recognisable.", href: "/services/branding-marketing", visual: "brand" },
-  { key: "short-form", title: "Short Form Video Editing", headline: "Earn the Next Second of Attention.", body: "Fast, polished short form content built for social feeds and modern audiences.", href: "/studios", visual: "short" },
-  { key: "motion", title: "Motion Graphics Video Editing", headline: "Make Complex Ideas Move.", body: "Premium motion design, kinetic typography and visual storytelling for brands, ads and explainers.", href: "/studios", visual: "motion" },
+  { key: "development", title: "Full Stack Development", headline: "If Growth Needs a Tool, We Build the Tool.", body: "Websites, web apps, mobile apps, dashboards, portals and custom business systems.", href: "/services/tech-product-development", art: { src: "/home/tool-gce-crm.webp" } },
+  { key: "branding", title: "Branding", headline: "A Serious Business Should Look Like One.", body: "Brand identity, positioning and visual systems designed to make your business recognisable.", href: "/services/branding-marketing", art: { src: "/home/brand-billys-types.webp" } },
+  { key: "email", title: "Email Marketing", headline: "Keep Selling After They Leave.", body: "Klaviyo flows, campaigns, copy and design that bring people back until they buy.", href: "#email", art: { src: "/home/mail-ci1h.webp" } },
+  { key: "short-form", title: "Video and Motion Editing", headline: "Earn the Next Second of Attention.", body: "Short form edits and motion graphics for feeds, ads and explainers.", href: "/studios", art: { src: "/home/ad-mof.webp", video: "/home/ad-mof.mp4" } },
 ];
 
 function Card({ s, i }: { s: Svc; i: number }) {
@@ -29,7 +32,17 @@ function Card({ s, i }: { s: Svc; i: number }) {
       data-track-label={s.key}
       className="svc-card group/btn flex h-full flex-col rounded-[24px] border border-line bg-[var(--surface-card)] p-5 backdrop-blur-sm"
     >
-      <ServiceVisualDeferred name={s.visual} />
+      {s.visual ? (
+        <ServiceVisualDeferred name={s.visual} />
+      ) : s.art ? (
+        <span className="rv-svc-art">
+          {s.art.video ? (
+            <AdClip src={s.art.video} poster={s.art.src} className="h-full w-full object-cover" />
+          ) : (
+            <Image src={s.art.src} alt="" fill sizes="(min-width:1024px) 300px, 90vw" className="object-cover object-top" />
+          )}
+        </span>
+      ) : null}
       <p className="mt-5 font-display text-[11.5px] font-semibold uppercase tracking-[0.16em] text-accent-text">{s.title}</p>
       <h3 className="mt-2 font-display text-[18px] font-semibold leading-snug tracking-tight text-ink">{s.headline}</h3>
       <p className="mt-2 text-[14px] leading-relaxed text-ink-3">{s.body}</p>

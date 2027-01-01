@@ -19,12 +19,20 @@ import { AccentHeadline } from "@/components/ui/Section";
 import { BookingSection } from "@/components/booking/BookingSection";
 import { ServicesGrid } from "@/sections/home/ServicesGrid";
 import { HireDepartment } from "@/sections/home/HireDepartment";
+import { ClientMarquee } from "@/sections/home/ClientMarquee";
+import { MetaFunnel } from "@/sections/home/MetaFunnel";
+import { EmailSystem } from "@/sections/home/EmailSystem";
+import { GoogleMoment } from "@/sections/home/GoogleMoment";
+import { BrandShowcase } from "@/sections/home/BrandShowcase";
+import { BuiltInHouse } from "@/sections/home/BuiltInHouse";
+import { SeniorTeam } from "@/sections/shared/SeniorTeam";
+import { ElectricSeam, ScrollCurrent } from "@/components/visuals/Electric";
 import { IntroVideo } from "@/sections/home/IntroVideo";
 import { INTRO_TRANSCRIPT, INTRO_VIDEO } from "@/content/intro-video";
 
 const title = `Digital Marketing Agency in Pakistan | ${site.name}`;
 const description =
-  "Madvert Labs is a digital marketing agency in Karachi, Pakistan. Meta Ads, Google Ads, SEO, AI search, branding, CRM and automation run as one growth system.";
+  "Madvert Labs is a digital marketing agency in Pakistan. Meta Ads, Google Ads, email, SEO, AI search, branding and CRM run as one growth system.";
 
 export const metadata: Metadata = {
   ...pageMetadata({ title, description, path: "/" }),
@@ -44,6 +52,8 @@ export default async function HomePage() {
     <>
       <OpeningIntro />
       <Hero />
+      <ScrollCurrent />
+      <ClientMarquee />
       <IntroVideo />
 
       <section className="section pb-0" aria-label="The problem">
@@ -51,19 +61,28 @@ export default async function HomePage() {
           <div className="max-w-[900px]" data-reveal>
             <AccentHeadline as="h2" text="Your Dashboard Can Glow Green While Your Sales Floor Stays Quiet." className="t-h1" />
           </div>
-          <div className="mt-6 lg:mt-0">
+          <div className="mt-6 lg:mt-10">
             <ProblemStory />
           </div>
         </div>
       </section>
 
+      <ElectricSeam seed={3} />
       <ServicesGrid />
+      <MetaFunnel />
+      <EmailSystem />
+      <GoogleMoment />
+      <ElectricSeam seed={11} />
       <HireDepartment />
       <Proof items={proof} testimonials={testimonials} />
       <CasePreview studies={studies} />
+      <BrandShowcase />
       <FounderBlock photo={settings.founderPhoto} />
+      <SeniorTeam tight />
+      <ElectricSeam seed={19} />
       <OwnedDemand />
       <AiLeverage />
+      <BuiltInHouse />
       <Vault resources={resources} />
       <BookingSection context="home" />
       <FinalCta

@@ -19,6 +19,7 @@ import { GrowthPhilosophy } from "@/sections/about/GrowthPhilosophy";
 import { MeetUsama } from "@/sections/about/MeetUsama";
 import { Portfolio } from "@/sections/about/Portfolio";
 import { Principles } from "@/sections/about/Principles";
+import { SeniorTeam } from "@/sections/shared/SeniorTeam";
 import { WhoWeAre } from "@/sections/about/WhoWeAre";
 import { industryChips } from "@/sections/about/data";
 import { FinalCta } from "@/sections/shared/FinalCta";
@@ -75,6 +76,7 @@ export default async function AboutPage() {
       <BuiltForNow studies={realStudies} industryCount={caseIndustries} resourceCount={realResources.length} />
       <Capabilities />
       <MeetUsama />
+      <SeniorTeam tight />
       <Consultant />
       <CredentialCard />
       <Portfolio chips={chips} />
