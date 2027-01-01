@@ -1,8 +1,9 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { Cta } from "@/components/ui/Button";
-import { StickyStory } from "@/components/story/StickyStory";
+import { StageTabs } from "@/components/story/StageTabs";
 import { AdClip } from "@/components/visuals/AdClip";
 import { MetaLogo } from "@/components/visuals/brand-marks";
 import "@/styles/revamp.css";
@@ -12,7 +13,7 @@ const stages = [
   {
     tag: "Top of funnel",
     who: "Strangers",
-    title: "They do not know you. So do not sell yet.",
+    title: "They do not know you. Do not sell yet.",
     body: "Open on their problem, not your product. This ad starts with a phone at 5%, because everybody knows that feeling.",
     audience: "New people. Past buyers are excluded.",
     creative: "Hooks, problems, stories",
@@ -22,7 +23,7 @@ const stages = [
   {
     tag: "Middle of funnel",
     who: "Interested",
-    title: "They watched. They clicked. Then they left.",
+    title: "They clicked, then left.",
     body: "These people already raised a hand. Showing them the first ad again is wasted money. Now teach them how to choose: “First, ask these three questions.”",
     audience: "Video viewers, page visitors, people who engaged",
     creative: "Proof, comparison, education",
@@ -42,7 +43,7 @@ const stages = [
   {
     tag: "After the sale",
     who: "Customers",
-    title: "They bought once. Most brands stop here.",
+    title: "They bought once. Most stop here.",
     body: "You already paid to win this person. Move them onto a list you own, and keep selling for as long as they stay on it.",
     audience: "Buyers, leads, people gone quiet",
     creative: "Refills, launches, useful emails",
@@ -115,32 +116,34 @@ export function MetaFunnel() {
             A stranger and someone who almost bought are two different audiences. Watch one product speak to each of them.
           </p>
         </div>
-        <StickyStory
-          className="mt-10 lg:mt-4"
-          stageAspect="620 / 560"
-          stepClassName="lg:!min-h-[58vh]"
-          stage={(a) => <Stage active={a} />}
-          steps={stages.map((s) => (
-            <div key={s.tag}>
-              <p className="font-display text-[15px] font-semibold text-accent-text">{s.tag}</p>
-              <h3 className="t-h2 mt-3">{s.title}</h3>
-              <p className="t-body mt-4 max-w-[460px]">{s.body}</p>
-              <dl className="rv-facts">
-                <div>
-                  <dt>Audience</dt>
-                  <dd>{s.audience}</dd>
-                </div>
-                <div>
-                  <dt>Creative</dt>
-                  <dd>{s.creative}</dd>
-                </div>
-              </dl>
-            </div>
-          ))}
-        />
+        <div className="mt-10">
+          <StageTabs
+            label="Four audiences"
+            stage={(a) => <Stage active={a} />}
+            steps={stages.map((s) => ({
+              tag: s.tag,
+              title: s.title,
+              body: (
+                <>
+                  <p className="t-body">{s.body}</p>
+                  <dl className="rv-facts">
+                    <div>
+                      <dt>Audience</dt>
+                      <dd>{s.audience}</dd>
+                    </div>
+                    <div>
+                      <dt>Creative</dt>
+                      <dd>{s.creative}</dd>
+                    </div>
+                  </dl>
+                </>
+              ),
+            }))}
+          />
+        </div>
       </div>
 
-      <div className="container-x mt-16 lg:mt-20">
+      <div className="container-x mt-14">
         <figure data-theme="dark" data-reveal className="rv-quote">
           <div className="rv-quote-art" aria-hidden="true">
             <Image src="/home/neon-funnel.webp" alt="" width={640} height={727} sizes="(min-width:1024px) 400px, 70vw" />
@@ -162,9 +165,14 @@ export function MetaFunnel() {
                 <span className="text-[14px] text-ink-3">Founder, Madvert Labs</span>
               </span>
             </figcaption>
-            <Cta href="/services/meta-ads" variant="secondary" className="mt-8" track="service_cta_click" trackLabel="home_meta_funnel">
+            <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-3">
+            <Cta href="/services/meta-ads" variant="secondary" track="service_cta_click" trackLabel="home_meta_funnel">
               See how we run Meta ads
             </Cta>
+            <Link href="/about/usama-abbas-dahri" className="inline-flex min-h-11 items-center text-[15px] font-medium text-accent-text underline-offset-4 hover:underline">
+              Meet Usama
+            </Link>
+            </div>
           </div>
         </figure>
       </div>

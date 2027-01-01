@@ -13,15 +13,15 @@ const sources = [
 
 export function AuthorityStory() {
   return (
-    <div className="container-x mt-24 md:mt-32">
+    <div className="container-x mt-16 md:mt-20">
       <div data-theme="dark" className="rv-auth">
         <Image src="/home/neon-megaphone.webp" alt="" width={640} height={502} sizes="360px" className="rv-auth-art" />
         <div className="relative max-w-[760px]">
           <h2 data-reveal className="t-h1 !text-[clamp(32px,3.8vw,54px)]">
-            AI Recommends the Brands <span className="t-grad">Other People Talk About.</span>
+            But Search Has Changed. <span className="t-grad">AI Recommends the Brands People Talk About.</span>
           </h2>
           <p data-reveal className="t-lead mt-6 max-w-[620px]">
-            Your website says you are good. Google and ChatGPT want to hear it from somebody else. So AI SEO is half pages, half reputation.
+            Your website says you are good. Google and ChatGPT want to hear it from somebody else. So we work on both: your pages and your reputation.
           </p>
         </div>
         <div className="rv-auth-grid">

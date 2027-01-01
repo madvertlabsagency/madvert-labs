@@ -1,45 +1,26 @@
 "use client";
 
 import { useId } from "react";
-import { StickyStory } from "@/components/story/StickyStory";
+import { StageTabs } from "@/components/story/StageTabs";
 import { Cta } from "@/components/ui/Button";
 
 const steps = [
-  <div key="0" className="space-y-3">
-    <p className="t-h2">Clicks rise.</p>
-    <p className="t-h2">Forms come in.</p>
-    <p className="t-h2">Notifications light up.</p>
-  </div>,
-  <div key="1">
-    <p className="t-small mb-4 uppercase tracking-[0.2em]">Then</p>
-    <p className="t-h1">Are these even qualified?</p>
-  </div>,
-  <div key="2" className="space-y-4">
-    <p className="t-h3">Another month passes.</p>
-    <ul className="space-y-2.5 text-[17px] text-ink-2">
-      <li>The agency shows CPL.</li>
-      <li>The designer shows creatives.</li>
-      <li>The SEO team shows rankings.</li>
-      <li>The website team says traffic looks fine.</li>
-    </ul>
-  </div>,
-  <div key="3">
-    <p className="t-h1">Where is the growth?</p>
-  </div>,
-  <div key="4">
-    <p className="t-h2">
-      A campaign can perform perfectly inside a system that is <span className="t-grad">quietly leaking money.</span>
-    </p>
-    <div className="mt-8">
-      <Cta href="/resources/growth-systems-audit" track="lead_magnet_click" trackLabel="find_the_leak">
-        Find the Leak
-      </Cta>
-    </div>
-  </div>,
+  { title: "Clicks rise. Forms come in.", body: <p className="t-body">The dashboard is green and the notifications keep lighting up.</p> },
+  { title: "Are these even qualified?", body: <p className="t-body">Another month passes. Nobody on the sales floor can say yes.</p> },
+  { title: "So where is the growth?", body: <p className="t-body">The agency shows CPL. The designer shows creatives. The SEO team shows rankings. The phone stays quiet.</p> },
+  { title: "Fix the system, not the ad.", body: <p className="t-body">A campaign can perform perfectly inside a system that is quietly leaking money. Close the gaps and the same leads become revenue.</p> },
 ];
+/** Story moment to drawn state: the vendor reports and the leaking pipeline arrive together. */
+const STATE = [0, 1, 3, 4];
 
 export function ProblemStory() {
-  return <StickyStory steps={steps} stage={(a) => <ProblemStage step={a} />} stageAspect="640 / 485" stepClassName="lg:!min-h-[54vh]" />;
+  return (
+    <StageTabs label="How a green dashboard hides a leak" steps={steps} stage={(a) => <ProblemStage step={STATE[a]} />}>
+      <Cta href="/resources/growth-systems-audit" track="lead_magnet_click" trackLabel="find_the_leak" className="mt-7">
+        Find the Leak
+      </Cta>
+    </StageTabs>
+  );
 }
 
 const GREEN = "var(--success)";

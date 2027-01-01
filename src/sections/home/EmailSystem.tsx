@@ -13,12 +13,6 @@ const columns: [string, number][][] = [
   [["sys-leak", 527], ["cs-earthly", 470], ["b1h", 541], ["f1h", 586]],
 ];
 
-const craft = [
-  ["Klaviyo, set up properly", "Segments, triggers and tracking, so the right person gets the right email."],
-  ["Copy that persuades", "One idea, one reason, one next step. Nothing that reads like a brochure."],
-  ["An email design system", "Every email looks like your brand and ships faster than the last."],
-];
-
 export function EmailSystem() {
   return (
     <section id="email" className="section overflow-x-clip scroll-mt-20" aria-labelledby="email-title">
@@ -28,13 +22,13 @@ export function EmailSystem() {
             Once They Visit, We Sell Until They Say Yes. <span className="t-grad">Or Unsubscribe.</span>
           </h2>
           <p data-reveal className="t-lead mt-6 max-w-[540px]">
-            Most visitors will not buy today. Email keeps you in the room without paying for the same click twice. That is our game.
+            Most visitors will not buy today. Email keeps you in the room without paying for the same click twice. We build it in Klaviyo: the strategy, the copy, the design and the sending.
           </p>
 
           <div className="mt-9 grid gap-4 sm:grid-cols-2">
             <div data-reveal className="rv-lane is-flow">
               <h3 className="t-h3">Flows</h3>
-              <p>Sent by what people do. Built once, working every day.</p>
+              <p>Sent by what people do. 5.58% get a click.</p>
               <ol>
                 {flows.map((f) => (
                   <li key={f}>{f}</li>
@@ -43,7 +37,7 @@ export function EmailSystem() {
             </div>
             <div data-reveal style={{ ["--reveal-delay" as string]: 80 }} className="rv-lane">
               <h3 className="t-h3">Campaigns</h3>
-              <p>Sent by what you want to say. Planned, one at a time.</p>
+              <p>Sent by what you want to say. 1.69% get a click.</p>
               <ul>
                 {campaigns.map((f) => (
                   <li key={f}>{f}</li>
@@ -51,21 +45,7 @@ export function EmailSystem() {
               </ul>
             </div>
           </div>
-
-          <div data-reveal className="rv-bench">
-            <p className="font-display text-[15px] font-semibold text-ink">Clicks per email sent</p>
-            <div style={{ ["--w" as string]: "100%" }}>
-              <span>Flows</span>
-              <i className="is-hot" />
-              <b>5.58%</b>
-            </div>
-            <div style={{ ["--w" as string]: "30.3%" }}>
-              <span>Campaigns</span>
-              <i />
-              <b>1.69%</b>
-            </div>
-            <p className="t-small">Klaviyo 2026 benchmarks, mostly online stores.</p>
-          </div>
+          <p className="t-small mt-4">Click rates: Klaviyo 2026 benchmarks, mostly online stores.</p>
         </div>
 
         <div data-reveal="fade" className="rv-mails lg:col-span-6" aria-hidden="true">
@@ -81,17 +61,8 @@ export function EmailSystem() {
         </div>
       </div>
 
-      <div className="container-x mt-14">
-        <ul className="rv-craft">
-          {craft.map(([t, b], i) => (
-            <li key={t} data-reveal style={{ ["--reveal-delay" as string]: i * 70 }}>
-              <h3 className="t-h3">{t}</h3>
-              <p className="t-body mt-2">{b}</p>
-            </li>
-          ))}
-        </ul>
-
-        <div className="mt-14 grid gap-5 lg:grid-cols-2">
+      <div className="container-x mt-10">
+        <div className="grid gap-5 lg:grid-cols-2">
           <article data-reveal data-theme="dark" className="rv-why">
             <Image src="/interior-design/dubai-living-room.webp" alt="" fill sizes="(min-width:1024px) 620px, 92vw" className="object-cover" />
             <div>

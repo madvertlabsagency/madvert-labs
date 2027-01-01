@@ -10,17 +10,17 @@ import { GrowthSystem } from "@/components/visuals/growth-system/GrowthSystem";
 import "@/styles/service-cards.css";
 import "@/styles/revamp.css";
 
-type Svc = { key: string; title: string; headline: string; body: string; href: string; visual?: ServiceVisualKey; art?: { src: string; video?: string } };
+type Svc = { key: string; title: string; headline: string; href: string; visual?: ServiceVisualKey; art?: { src: string; video?: string } };
 
 const services: Svc[] = [
-  { key: "meta", title: "Meta Ads Lead Generation", headline: "Turn Paid Attention Into Qualified Opportunities.", body: "Campaigns, creative, funnels and qualification designed around better lead quality.", href: "/services/meta-ads", art: { src: "/home/ad-risk.webp", video: "/home/ad-risk.mp4" } },
-  { key: "google", title: "Google Ads Lead Generation", headline: "Capture Demand When Buyers Are Already Searching.", body: "High intent search campaigns connected to conversion focused landing experiences.", href: "/services/google-ads", visual: "google" },
-  { key: "seo", title: "SEO", headline: "Build Demand You Don’t Have to Rent.", body: "Technical SEO, content, local visibility and authority designed to compound.", href: "/services/seo", visual: "seo" },
-  { key: "ai-seo", title: "AI SEO", headline: "Be Discoverable Where Search Is Going Next.", body: "Improve visibility across AI assisted search and modern answer driven discovery.", href: "/services/ai-seo-aeo", visual: "ai" },
-  { key: "development", title: "Full Stack Development", headline: "If Growth Needs a Tool, We Build the Tool.", body: "Websites, web apps, mobile apps, dashboards, portals and custom business systems.", href: "/services/tech-product-development", art: { src: "/home/tool-gce-crm.webp" } },
-  { key: "branding", title: "Branding", headline: "A Serious Business Should Look Like One.", body: "Brand identity, positioning and visual systems designed to make your business recognisable.", href: "/services/branding-marketing", art: { src: "/home/brand-billys-types.webp" } },
-  { key: "email", title: "Email Marketing", headline: "Keep Selling After They Leave.", body: "Klaviyo flows, campaigns, copy and design that bring people back until they buy.", href: "#email", art: { src: "/home/mail-ci1h.webp" } },
-  { key: "short-form", title: "Video and Motion Editing", headline: "Earn the Next Second of Attention.", body: "Short form edits and motion graphics for feeds, ads and explainers.", href: "/studios", art: { src: "/home/ad-mof.webp", video: "/home/ad-mof.mp4" } },
+  { key: "meta", title: "Meta Ads Lead Generation", headline: "Turn Paid Attention Into Qualified Opportunities.", href: "/services/meta-ads", art: { src: "/home/ad-risk.webp", video: "/home/ad-risk.mp4" } },
+  { key: "google", title: "Google Ads Lead Generation", headline: "Capture Demand When Buyers Are Already Searching.", href: "/services/google-ads", visual: "google" },
+  { key: "seo", title: "SEO", headline: "Build Demand You Don’t Have to Rent.", href: "/services/seo", visual: "seo" },
+  { key: "ai-seo", title: "AI SEO", headline: "Be Discoverable Where Search Is Going Next.", href: "/services/ai-seo-aeo", visual: "ai" },
+  { key: "development", title: "Full Stack Development", headline: "If Growth Needs a Tool, We Build the Tool.", href: "/services/tech-product-development", art: { src: "/home/tool-gce-crm.webp" } },
+  { key: "branding", title: "Branding", headline: "A Serious Business Should Look Like One.", href: "/services/branding-marketing", art: { src: "/home/brand-billys-types.webp" } },
+  { key: "email", title: "Email Marketing", headline: "Keep Selling After They Leave.", href: "#email", art: { src: "/home/mail-ci1h.webp" } },
+  { key: "short-form", title: "Video and Motion Editing", headline: "Earn the Next Second of Attention.", href: "/studios", art: { src: "/home/ad-mof.webp", video: "/home/ad-mof.mp4" } },
 ];
 
 function Card({ s, i }: { s: Svc; i: number }) {
@@ -30,7 +30,7 @@ function Card({ s, i }: { s: Svc; i: number }) {
       href={s.href}
       data-track="service_card_click"
       data-track-label={s.key}
-      className="svc-card group/btn flex h-full flex-col rounded-[24px] border border-line bg-[var(--surface-card)] p-5 backdrop-blur-sm"
+      className="svc-card group/btn flex h-full flex-col rounded-[24px] border border-line bg-[var(--surface-card)] p-3 backdrop-blur-sm sm:p-5"
     >
       {s.visual ? (
         <ServiceVisualDeferred name={s.visual} />
@@ -43,10 +43,9 @@ function Card({ s, i }: { s: Svc; i: number }) {
           )}
         </span>
       ) : null}
-      <p className="mt-5 font-display text-[11.5px] font-semibold uppercase tracking-[0.16em] text-accent-text">{s.title}</p>
-      <h3 className="mt-2 font-display text-[18px] font-semibold leading-snug tracking-tight text-ink">{s.headline}</h3>
-      <p className="mt-2 text-[14px] leading-relaxed text-ink-3">{s.body}</p>
-      <span className="svc-cta mt-auto inline-flex items-center gap-2 pt-4 text-[14px] font-semibold text-accent-text">
+      <p className="mt-4 font-display text-[13px] font-semibold text-accent-text">{s.title}</p>
+      <h3 className="mt-1.5 font-display text-[15px] font-semibold leading-snug sm:text-[18px] tracking-tight text-ink">{s.headline}</h3>
+      <span className="svc-cta mt-auto hidden sm:inline-flex items-center gap-2 pt-4 text-[14px] font-semibold text-accent-text">
         Explore <Arrow />
       </span>
     </Link>
@@ -73,8 +72,8 @@ export function ServicesGrid() {
           </p>
         </div>
 
-        <div className="mt-14 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          <div data-reveal className="sm:col-span-2 lg:row-span-2">
+        <div className="mt-10 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
+          <div data-reveal className="col-span-2 lg:row-span-2">
           <Link
             href="#hire"
             data-track="service_card_click"
@@ -90,7 +89,7 @@ export function ServicesGrid() {
             <p className="t-body relative mt-4 max-w-[520px]">
               Strategy, paid media, search, content, creative, conversion, CRM, automation and analytics working as one coordinated growth system.
             </p>
-            <div className="relative mt-6 flex flex-1 items-center">
+            <div className="relative mx-auto mt-4 flex w-full max-w-[430px] flex-1 items-center">
               <GrowthSystem variant="compact" />
             </div>
             <span className="svc-cta relative mt-4 inline-flex items-center gap-2 text-[15px] font-semibold text-accent-text">
