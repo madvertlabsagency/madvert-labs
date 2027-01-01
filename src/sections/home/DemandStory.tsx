@@ -1,48 +1,25 @@
 "use client";
 
 import { useId } from "react";
-import { Deferred } from "@/components/perf/Deferred";
+import { StageTabs } from "@/components/story/StageTabs";
 import type { CSSProperties } from "react";
-import { useActiveStep, useInView, useInViewOnce } from "@/animations/useActiveStep";
+import { useInView, useInViewOnce } from "@/animations/useActiveStep";
 import { usePrefersReducedMotion } from "@/hooks/usePrefersReducedMotion";
 import { Glyph } from "@/components/ui/Icon3D";
 import "@/styles/owned-demand.css";
 
 /*
- * Demand story: one illustrated scene told in four phases.
- * 0 Ads on → 1 Ad paused → 2 The real problem (no owned demand) → 3 Build both.
- * Desktop: a sticky stage beside the steps, driven by the step in view or the phase tabs.
- * Mobile: every phase is its own stacked block with a compact visual (no pinning).
+ * Demand story on one screen: ads on, ads paused, the gap underneath, build both.
  * All values are an illustrative shape only. No numbers are shown anywhere.
  */
 
 type Phase = 0 | 1 | 2 | 3;
 
 const PHASES = [
-  {
-    tab: "Ads on",
-    label: "Phase 1 · Paid ads on",
-    title: "The campaign is live. It feels like growth.",
-    body: "Budget is running, paid traffic arrives and new opportunities climb week after week.",
-  },
-  {
-    tab: "Ad paused",
-    label: "Phase 2 · Ad paused",
-    title: "Then the budget stops.",
-    body: "The paid signal fades almost overnight, and new opportunities slow down sharply with it.",
-  },
-  {
-    tab: "The real problem",
-    label: "Phase 3 · The real problem",
-    title: "Nothing was holding demand underneath.",
-    body: "Search visibility is low. Organic traffic is weak. Few people discover the brand on their own, AI answers do not mention it, and there is not enough content or authority to earn trust.",
-  },
-  {
-    tab: "Build both",
-    label: "Phase 4 · Build both",
-    title: "Owned demand plugs in under the paid curve.",
-    body: "SEO, AI search, content and digital PR build a steadier base that keeps working between campaigns. Paid adds speed on top of it.",
-  },
+  { title: "Ads on. It feels like growth.", body: "Budget runs, traffic arrives and opportunities climb week after week." },
+  { title: "Ads paused. It drops.", body: "The paid signal fades almost overnight, and new opportunities go with it." },
+  { title: "Nothing was underneath.", body: "Search visibility is low, few people look for you by name and AI answers do not mention you." },
+  { title: "Build both.", body: "SEO, AI search, content and digital PR keep working between campaigns. Paid adds speed on top." },
 ] as const;
 
 /* ───────── illustrative shapes (0–100, no units) ───────── */
@@ -57,21 +34,6 @@ const total = ownedGrow.map((v, i) => v + paidShare[i]);
 const oppPaid = [1.2, 2, 2.8, 3.6, 4.4, 5.2, 5.8, 6.4, 3, 1.2, 0.7, 0.5];
 const oppMixPaid = [1, 1.8, 2.2, 2.4, 2.5, 2.5, 2.4, 2.2, 2.1, 2, 1.9, 1.8];
 const oppMixOwned = [0.6, 1, 1.5, 2, 2.6, 3.2, 3.8, 4.2, 4.7, 5.1, 5.5, 5.9];
-
-const DIAGS = [
-  { k: "Search visibility", weak: "Low", seg: 1, grow: 4, mod: "SEO", better: "Rising" },
-  { k: "Organic traffic", weak: "Weak", seg: 1, grow: 4, mod: "Content", better: "Growing" },
-  { k: "Brand discovery", weak: "Weak", seg: 1, grow: 3, mod: "Digital PR", better: "Growing" },
-  { k: "AI visibility", weak: "Absent", seg: 0, grow: 3, mod: "AI Search", better: "Emerging" },
-  { k: "Authority", weak: "Insufficient", seg: 1, grow: 4, mod: "Digital PR", better: "Building" },
-] as const;
-
-const MODULES = [
-  { k: "SEO", g: "seo", d: "Rank where buyers search" },
-  { k: "AI Search", g: "aiAgents", d: "Get cited in AI answers" },
-  { k: "Content", g: "studios", d: "Answer real questions" },
-  { k: "Digital PR", g: "branding", d: "Earn authority and mentions" },
-] as const;
 
 /* ───────── Campaign card ───────── */
 function CampaignCard({ phase }: { phase: Phase }) {
@@ -273,77 +235,14 @@ function Curve({ phase, play, W = 600, H = 200 }: { phase: Phase; play: boolean;
   );
 }
 
-/* ───────── Diagnostics ───────── */
-function Diagnostics({ phase, compact = false }: { phase: Phase; compact?: boolean }) {
-  const hidden = phase < 2;
-  const fixed = phase === 3;
-  return (
-    <div className={`od-card od-diag ${hidden ? "is-hidden" : ""} ${fixed ? "is-fixed" : "is-weak"}`}>
-      <div className="flex items-center justify-between gap-2">
-        <p className="od-k">Owned demand check</p>
-        <span className={`od-badge ${fixed ? "is-good" : hidden ? "" : "is-bad"}`}>{hidden ? "Not visible yet" : fixed ? "Building" : "No owned demand"}</span>
-      </div>
-      <ul className="od-diag-list">
-        {DIAGS.map((d, i) => {
-          const segs = fixed ? d.grow : d.seg;
-          return (
-            <li key={d.k} style={{ transitionDelay: `${i * 70}ms` } as CSSProperties}>
-              <span className="od-diag-k">{d.k}</span>
-              <span className="od-meter" aria-hidden="true">
-                {[0, 1, 2, 3, 4].map((s) => (
-                  <i key={s} className={s < segs ? "is-on" : ""} style={{ transitionDelay: `${i * 70 + s * 40}ms` }} />
-                ))}
-              </span>
-              <span className="od-diag-v">
-                {fixed && !compact ? <em className="od-plug">+ {d.mod}</em> : null}
-                {fixed ? d.better : d.weak}
-              </span>
-            </li>
-          );
-        })}
-      </ul>
-    </div>
-  );
-}
-
-/* ───────── Organic modules ───────── */
-function Modules({ phase }: { phase: Phase }) {
-  const on = phase === 3;
-  return (
-    <div className={`od-mods ${on ? "is-on" : ""} ${phase === 2 ? "is-missing" : ""}`}>
-      {MODULES.map((m, i) => (
-        <div key={m.k} className="od-mod" style={{ transitionDelay: on ? `${120 + i * 110}ms` : "0ms" }}>
-          <span className="od-mod-socket" aria-hidden="true" />
-          <span className="od-mod-ic" aria-hidden="true">
-            <Glyph name={m.g} size={22} />
-          </span>
-          <span className="min-w-0">
-            <span className="od-mod-k">{m.k}</span>
-            <span className="od-mod-d">{on ? m.d : "Not in place"}</span>
-          </span>
-        </div>
-      ))}
-    </div>
-  );
-}
-
 /* ───────── Desktop stage ───────── */
-function Stage({ phase, onPick }: { phase: Phase; onPick: (i: number) => void }) {
+function Stage({ phase }: { phase: Phase }) {
   const reduce = usePrefersReducedMotion();
   const { ref, seen } = useInViewOnce<HTMLDivElement>(0.25);
   const { ref: liveRef, inView } = useInView<HTMLDivElement>();
-  const play = seen || reduce;
   return (
     <div ref={ref}>
       <div ref={liveRef} className={`od-scope od-stage panel ${inView ? "is-live" : ""}`} data-phase={phase}>
-        <div role="group" aria-label="Story phases" className="od-tabs">
-          {PHASES.map((p, i) => (
-            <button key={p.tab} type="button" aria-pressed={phase === i} onClick={() => onPick(i)} className={`od-tab ${phase === i ? "is-active" : ""} ${i < phase ? "is-done" : ""}`}>
-              <span className="od-tab-n">{i + 1}</span>
-              {p.tab}
-            </button>
-          ))}
-        </div>
         <div className="od-row1">
           <CampaignCard phase={phase} />
           <Flow phase={phase} />
@@ -361,112 +260,44 @@ function Stage({ phase, onPick }: { phase: Phase; onPick: (i: number) => void })
               </span>
             </span>
           </div>
-          <Curve phase={phase} play={play} W={740} H={160} />
-        </div>
-        <div className="od-row3">
-          <Diagnostics phase={phase} />
-          <Modules phase={phase} />
+          <Curve phase={phase} play={seen || reduce} W={740} H={210} />
         </div>
       </div>
-      <p className="mt-3 text-[12px] text-ink-3">Illustrative pattern, not client data.</p>
     </div>
   );
 }
 
-/* ───────── Mobile compact visual for one phase ───────── */
+/* ───────── Mobile: the campaign switch and the curve it controls ───────── */
 function CompactVisual({ phase }: { phase: Phase }) {
-  const reduce = usePrefersReducedMotion();
-  const { ref, seen } = useInViewOnce<HTMLDivElement>(0.3);
-  const { ref: liveRef, inView } = useInView<HTMLDivElement>();
-  const play = seen || reduce;
-  // Before the block is seen, the card shows the previous state so the change plays on arrival.
-  const shown: Phase = play ? phase : phase === 1 ? 0 : phase;
+  const { ref, inView } = useInView<HTMLDivElement>();
   return (
-    <div ref={ref}>
-      <div ref={liveRef} className={`od-scope od-compact ${inView ? "is-live" : ""}`}>
-        {phase === 0 && (
-          <>
-            <CampaignCard phase={0} />
-            <Flow phase={0} vertical />
-            <OppsCard phase={0} />
-          </>
-        )}
-        {phase === 1 && (
-          <>
-            <CampaignCard phase={shown} />
-            <div className="od-card od-chart">
-              <p className="od-k mb-1">Demand over 12 months</p>
-              <Curve phase={1} play={play} W={360} H={170} />
-            </div>
-          </>
-        )}
-        {phase === 2 && (
-          <>
-            <Diagnostics phase={play ? 2 : 1} compact />
-          </>
-        )}
-        {phase === 3 && (
-          <>
-            <Modules phase={play ? 3 : 2} />
-            <div className="od-card od-chart">
-              <p className="od-k mb-1">Demand over 12 months</p>
-              <Curve phase={3} play={play} W={360} H={170} />
-            </div>
-          </>
-        )}
+    <div ref={ref} className={`od-scope od-compact ${inView ? "is-live" : ""}`}>
+      <CampaignCard phase={phase} />
+      <div className="od-card od-chart">
+        <p className="od-k mb-1">Demand over 12 months</p>
+        <Curve phase={phase} play W={360} H={170} />
       </div>
     </div>
   );
 }
 
 export function DemandStory() {
-  const { active, bind, setActive } = useActiveStep<HTMLLIElement>(PHASES.length, 0.5);
-  const reduce = usePrefersReducedMotion();
-  const base = useId().replace(/:/g, "");
-  const phase = active as Phase;
-
-  const pick = (i: number) => {
-    setActive(i);
-    document.getElementById(`${base}-step-${i}`)?.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" });
-  };
-
   return (
-    <div className="od-story relative grid grid-cols-1 lg:grid-cols-12 lg:gap-12">
-      <ol className="relative lg:col-span-4">
-        {PHASES.map((p, i) => (
-          <li
-            key={p.tab}
-            id={`${base}-step-${i}`}
-            ref={bind(i)}
-            aria-current={active === i ? "step" : undefined}
-            className={`od-step py-10 first:pt-0 lg:flex lg:min-h-[54vh] lg:items-center lg:py-12 lg:transition-opacity lg:duration-500 lg:first:pt-12 ${active === i ? "" : "lg:opacity-35"}`}
-          >
-            <div className="w-full">
-              <p className={`od-step-label ${i === 2 ? "is-bad" : i === 3 ? "is-good" : ""}`}>{p.label}</p>
-              <h3 className="t-h3 mt-3">{p.title}</h3>
-              <p className="mt-3 text-[16px] leading-relaxed text-ink-2">{p.body}</p>
-              {i === 3 && (
-                <p className="mt-5 text-[18px] font-semibold leading-snug text-ink">
-                  Paid gets you there faster. <span className="t-grad">Organic helps you stay there.</span>
-                </p>
-              )}
-              <div className="mt-6 lg:hidden">
-                <Deferred className="min-h-[220px]" rootMargin="600px 0px">
-                  <CompactVisual phase={i as Phase} />
-                </Deferred>
-                {i === 3 && <p className="mt-3 text-[12px] text-ink-3">Illustrative pattern, not client data.</p>}
-              </div>
-            </div>
-          </li>
-        ))}
-      </ol>
-      <div className="hidden lg:col-span-8 lg:block">
-        <div className="od-sticky">
-          <Deferred className="min-h-[520px]" rootMargin="600px 0px">
-            <Stage phase={phase} onPick={pick} />
-          </Deferred>
-        </div>
-      </div>
-    </div>
+    <StageTabs
+      label="What happens when the ads stop"
+      steps={PHASES.map((p) => ({ title: p.title, body: <p className="t-body">{p.body}</p> }))}
+      stageClassName="is-wide"
+      stage={(a) => (
+        <>
+          <div className="hidden sm:block">
+            <Stage phase={a as Phase} />
+          </div>
+          <div className="sm:hidden">
+            <CompactVisual phase={a as Phase} />
+          </div>
+          <p className="mt-3 text-[12px] text-ink-3">Illustrative pattern, not client data.</p>
+        </>
+      )}
+    />
   );
 }

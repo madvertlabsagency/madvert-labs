@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { blogEntries } from "@/content/blog-index";
 import type { Metadata } from "next";
-import { getCaseStudies, getProof, getResources, getSiteSettings, getTestimonials } from "@/cms";
+import { getCaseStudies, getProof, getResources, getTestimonials } from "@/cms";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { pageMetadata, schema } from "@/lib/seo";
 import { site } from "@/lib/site";
@@ -13,8 +13,6 @@ import { AiLeverage } from "@/sections/home/AiLeverage";
 import { Proof } from "@/sections/home/Proof";
 import { CasePreview } from "@/sections/home/CasePreview";
 import { Vault } from "@/sections/home/Vault";
-import { FounderBlock } from "@/sections/shared/FounderBlock";
-import { FinalCta } from "@/sections/shared/FinalCta";
 import { AccentHeadline } from "@/components/ui/Section";
 import { BookingSection } from "@/components/booking/BookingSection";
 import { ServicesGrid } from "@/sections/home/ServicesGrid";
@@ -40,8 +38,7 @@ export const metadata: Metadata = {
 };
 
 export default async function HomePage() {
-  const [settings, studies, resources, proof, testimonials] = await Promise.all([
-    getSiteSettings(),
+  const [studies, resources, proof, testimonials] = await Promise.all([
     getCaseStudies(),
     getResources(),
     getProof(),
@@ -56,12 +53,12 @@ export default async function HomePage() {
       <ClientMarquee />
       <IntroVideo />
 
-      <section className="section pb-0" aria-label="The problem">
+      <section className="section !pb-0" aria-label="The problem">
         <div className="container-x">
           <div className="max-w-[900px]" data-reveal>
             <AccentHeadline as="h2" text="Your Dashboard Can Glow Green While Your Sales Floor Stays Quiet." className="t-h1" />
           </div>
-          <div className="mt-6 lg:mt-10">
+          <div className="mt-8">
             <ProblemStory />
           </div>
         </div>
@@ -77,7 +74,6 @@ export default async function HomePage() {
       <Proof items={proof} testimonials={testimonials} />
       <CasePreview studies={studies} />
       <BrandShowcase />
-      <FounderBlock photo={settings.founderPhoto} />
       <SeniorTeam tight />
       <ElectricSeam seed={19} />
       <OwnedDemand />
@@ -85,16 +81,6 @@ export default async function HomePage() {
       <BuiltInHouse />
       <Vault resources={resources} />
       <BookingSection context="home" />
-      <FinalCta
-        title="You Probably Already Know Something Is Leaking."
-        accent="Let Us Find Out Where."
-        primary={site.primaryCta}
-        secondary={{ label: "Start With a Free Growth Systems Audit", href: "/resources/growth-systems-audit", track: "lead_magnet_click" }}
-        micro="No pressure. No generic pitch. Just a serious conversation about growth."
-      >
-        <p>Bring the business. Bring the numbers. Bring the challenge.</p>
-        <p className="mt-1">We will bring the questions.</p>
-      </FinalCta>
       <section className="section-tight" aria-labelledby="home-blog-title">
         <div className="container-x">
           <h2 id="home-blog-title" className="t-h2">Marketing blog</h2>

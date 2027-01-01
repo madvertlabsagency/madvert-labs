@@ -19,7 +19,6 @@ export function BrandShowcase() {
             ["board", "brand-billys-board", "Billys Custom Patches brand identity kit: logo, colours, type and social templates"],
             ["a", "brand-billys-pvc", "Billys Custom Patches ad for PVC patches"],
             ["b", "brand-billys-stitch", "Billys Custom Patches ad showing artwork turning into a stitched patch"],
-            ["c", "brand-billys-types", "Billys Custom Patches ad with five patch types"],
             ["hero", "brand-earthly-hero", "Earthly Elementals Shilajit packaging in front of mountains"],
           ].map(([area, src, alt], i) => (
             <div key={src} data-reveal style={{ gridArea: area, ["--reveal-delay" as string]: i * 60 }}>

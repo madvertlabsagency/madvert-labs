@@ -22,6 +22,9 @@ export function BuiltInHouse() {
               <p className="t-body mt-3">
                 Built around how they sell. This one handles admissions for Dr. Shahid Qureshi’s academy: applications, stages, follow up and WhatsApp on one screen.
               </p>
+              <Cta href="/services/tech-product-development" variant="secondary" className="mt-6" track="service_cta_click" trackLabel="home_tools">
+                See what we can build
+              </Cta>
             </div>
             <div className="rv-screen">
               <Image src="/home/tool-gce-crm.webp" alt="CRM built for Dr. Shahid Qureshi’s academy, shown with sample data" width={1400} height={664} sizes="(min-width:1024px) 760px, 92vw" />
@@ -50,11 +53,8 @@ export function BuiltInHouse() {
 
           <article data-reveal className="rv-tool is-pages">
             <div>
-              <h3 className="t-h2">Funnels and stores that are live right now.</h3>
-              <p className="t-body mt-3">An admissions funnel for an academy. A product page for a health brand. Designed for the phone first.</p>
-              <Cta href="/services/tech-product-development" className="mt-7" track="service_cta_click" trackLabel="home_tools">
-                See what we can build
-              </Cta>
+              <h3 className="t-h3">Live funnels and stores</h3>
+              <p className="t-body mt-2">An admissions funnel for an academy and a product page for a health brand.</p>
             </div>
             <div className="rv-phones">
               <span>
