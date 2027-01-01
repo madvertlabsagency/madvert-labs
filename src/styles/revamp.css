@@ -873,48 +873,6 @@ main:has(> .rv-mq) .section-tight {
   font-weight: 650;
 }
 
-/* ── Branding ── */
-.rv-brand {
-  display: grid;
-  gap: 16px;
-  margin-top: 44px;
-  grid-template:
-    "board board" auto
-    "a b" auto
-    "hero hero" auto / 1fr 1fr;
-}
-.rv-brand > div {
-  position: relative;
-  overflow: hidden;
-  border-radius: 22px;
-  aspect-ratio: 1;
-  background: #0b0f14;
-}
-.rv-brand > div:first-child {
-  aspect-ratio: 1400 / 933;
-}
-.rv-brand img {
-  transition: transform 900ms var(--ease);
-}
-.rv-brand > div:hover img {
-  transform: scale(1.03);
-}
-@media (min-width: 900px) {
-  .rv-brand {
-    height: clamp(400px, 37vw, 500px);
-    grid-template:
-      "board board a b" 1fr
-      "board board hero hero" 1.15fr / 1.35fr 1.35fr 1fr 1fr;
-  }
-  .rv-brand > div,
-  .rv-brand > div:first-child {
-    aspect-ratio: auto;
-  }
-  .rv-brand > div:first-child img {
-    object-position: 0 0;
-  }
-}
-
 /* ── In-house technology ── */
 .rv-tools {
   display: grid;

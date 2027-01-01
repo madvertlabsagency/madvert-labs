@@ -30,12 +30,12 @@ export function Hero() {
             <span className="block">Not More Marketing.</span>
           </h1>
           <p data-reveal style={{ ["--reveal-delay" as string]: 160 }} className="t-lead measure mt-7">
-            Madvert Labs is a digital marketing agency in Pakistan. We connect ads, search, email, creative, CRM and
-            technology into one growth system built around your business.
+            Madvert Labs is a digital marketing agency in Pakistan. We connect branding, customer acquisition,
+            conversion, creative, automation and technology into one growth system built around your business.
           </p>
           <p data-reveal style={{ ["--reveal-delay" as string]: 220 }} className="measure mt-4 text-[15.5px] leading-relaxed text-ink-3">
-            Our team brings five years of work in international markets, from Texas solar to Dubai real estate. Different buyers
-            taught us what changes from market to market, and what never does.
+            So your ads stop working alone. Your leads stop falling through cracks. And your marketing starts feeling like one
+            machine instead of six separate vendors.
           </p>
           <div data-reveal style={{ ["--reveal-delay" as string]: 280 }} className="mt-10 flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center">
             <Cta href={site.founderCta.href} size="lg" track="strategy_call_click" trackLabel="hero" className="!whitespace-normal text-center">

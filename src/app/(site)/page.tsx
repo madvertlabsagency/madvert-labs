@@ -21,7 +21,6 @@ import { ClientMarquee } from "@/sections/home/ClientMarquee";
 import { MetaFunnel } from "@/sections/home/MetaFunnel";
 import { EmailSystem } from "@/sections/home/EmailSystem";
 import { GoogleMoment } from "@/sections/home/GoogleMoment";
-import { BrandShowcase } from "@/sections/home/BrandShowcase";
 import { BuiltInHouse } from "@/sections/home/BuiltInHouse";
 import { SeniorTeam } from "@/sections/shared/SeniorTeam";
 import { ElectricSeam, ScrollCurrent } from "@/components/visuals/Electric";
@@ -73,7 +72,6 @@ export default async function HomePage() {
       <HireDepartment />
       <Proof items={proof} testimonials={testimonials} />
       <CasePreview studies={studies} />
-      <BrandShowcase />
       <SeniorTeam tight />
       <ElectricSeam seed={19} />
       <OwnedDemand />
