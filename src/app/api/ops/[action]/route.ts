@@ -11,6 +11,16 @@ import { addNote, afterChange, createOnboarding, loadContext, recordBooking, reg
 import { getSettings } from "@/onboarding/server/settings";
 import { blobAuth, putObject, safeName, storageDriver } from "@/onboarding/server/storage";
 import { clientIp, rateLimit } from "@/integrations/rate-limit";
+import { industryFromLead, KLAVIYO_METRICS, klaviyoReady, trackKlaviyo } from "@/integrations/klaviyo";
+import { isLeadStage, type LeadStage } from "@/leads/stages";
+import type { SavedLead } from "@/leads/store";
+
+const STAGE_METRIC: Record<LeadStage, string> = {
+  booked: KLAVIYO_METRICS.callBooked,
+  attended: KLAVIYO_METRICS.callCompleted,
+  missed: KLAVIYO_METRICS.callMissed,
+  client: KLAVIYO_METRICS.client,
+};
 
 type Ctx = { params: Promise<{ action: string }> };
 
@@ -374,6 +384,32 @@ export async function POST(req: Request, { params }: Ctx) {
           html: emailShell("Email is working", "<p>This test came from Madvert Operations. Client links, delegated tasks, team invites and reminders will be delivered the same way.</p>"),
         });
         return json(r.ok ? { ok: true, from: r.from, to: user } : { error: r.error, from: r.from }, r.ok ? 200 : 400);
+      }
+
+      case "lead-stage": {
+        const b = await body<{ id: string; stage: string }>(req);
+        if (!isLeadStage(b.stage)) return json({ error: "Unknown stage" }, 400);
+        const lead = await db().get<SavedLead>("leads", String(b.id ?? ""));
+        if (!lead) return json({ error: "Unknown lead" }, 404);
+        if (!klaviyoReady()) return json({ error: "KLAVIYO_PRIVATE_KEY is not configured, so nothing was changed." }, 503);
+        const now = new Date().toISOString();
+        try {
+          // The date lets someone who missed a call book again later, while a double click counts once.
+          await trackKlaviyo({
+            metric: STAGE_METRIC[b.stage],
+            uniqueId: `ops-${b.stage}-${now.slice(0, 10)}-${lead.id}`,
+            email: lead.contact.email,
+            name: lead.contact.name,
+            organization: lead.contact.business,
+            industry: industryFromLead(lead),
+          });
+        } catch (e) {
+          console.error("[lead-stage]", e instanceof Error ? e.message : e);
+          return json({ error: "Klaviyo did not accept it, so nothing was changed. Please try again." }, 502);
+        }
+        await db().put<SavedLead>("leads", { ...lead, stage: b.stage, stageAt: now });
+        await audit({ actor, action: `lead.${b.stage}`, target: lead.id, ip: clientIp(req) });
+        return json({ ok: true });
       }
 
       case "crm": {

@@ -3,11 +3,12 @@ import { connection } from "next/server";
 import { leadAnswers, leadCampaign, leadSource, listLeads } from "@/leads/store";
 import { dbDriver } from "@/onboarding/server/db";
 import { requireOpsPage } from "@/onboarding/server/ops";
+import { LeadStage } from "@/onboarding/ui/ops/LeadStage";
 import { OpsShell } from "@/onboarding/ui/ops/OpsKit";
 
 export const metadata: Metadata = { title: "Leads · Operations" };
 
-const COLUMNS = ["Date", "Person", "Business", "Source", "Answers", "Campaign"];
+const COLUMNS = ["Date", "Person", "Business", "Stage", "Source", "Answers", "Campaign"];
 
 /** Every website lead, newest first, from the site's own database. */
 export default async function OpsLeads() {
@@ -22,7 +23,7 @@ export default async function OpsLeads() {
         <div>
           <h1 className="text-[28px] font-bold tracking-tight">Website leads</h1>
           <p className="mt-2 text-[14px] text-[var(--ob-ink-2)]">
-            {leads.length} {leads.length === 1 ? "lead" : "leads"} from the forms, guides and free tools. Calls booked on the calendar are not here yet. Times in Pakistan time.
+            {leads.length} {leads.length === 1 ? "lead" : "leads"} from the forms, guides and free tools. Calls booked on the calendar are not here yet, so mark them under Stage: it starts and stops the emails. Times in Pakistan time.
           </p>
         </div>
         {leads.length ? (
@@ -35,7 +36,7 @@ export default async function OpsLeads() {
 
       {leads.length ? (
         <div className="mt-6 overflow-x-auto rounded-2xl border border-[var(--ob-line)]">
-          <table className="w-full min-w-[1100px] text-left text-[13.5px]">
+          <table className="w-full min-w-[1300px] text-left text-[13.5px]">
             <caption className="sr-only">Website leads, newest first</caption>
             <thead className="bg-[var(--ob-card)] text-[12px] uppercase tracking-[0.1em] text-[var(--ob-ink-3)]">
               <tr>
@@ -64,6 +65,9 @@ export default async function OpsLeads() {
                   <td className="max-w-[240px] break-words px-4 py-3">
                     {l.contact.business}
                     {l.contact.website ? <span className="block text-[var(--ob-ink-2)]">{l.contact.website}</span> : null}
+                  </td>
+                  <td className="px-4 py-3">
+                    <LeadStage id={l.id} person={l.contact.name ?? l.contact.email} stage={l.stage} />
                   </td>
                   <td className="max-w-[200px] px-4 py-3">{leadSource(l)}</td>
                   <td className="max-w-[420px] whitespace-pre-wrap break-words px-4 py-3">
