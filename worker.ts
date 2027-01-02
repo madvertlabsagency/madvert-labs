@@ -12,10 +12,10 @@ export { DOQueueHandler, DOShardedTagCache, BucketCachePurge } from "./.open-nex
 type Env = { CRON_SECRET?: string; NEXT_PUBLIC_SITE_URL?: string } & Record<string, unknown>;
 type Ctx = { waitUntil(p: Promise<unknown>): void; passThroughOnException(): void };
 
-/** Same schedules as vercel.json (UTC). */
-const CRONS: Record<string, string> = {
+/** Schedules in UTC. One schedule can run more than one job: Cloudflare limits how many schedules there are. */
+const CRONS: Record<string, string | string[]> = {
   "0 6 * * *": "/api/onboarding/cron/reminders",
-  "0 4 * * *": "/api/klaviyo/sync",
+  "0 4 * * *": ["/api/klaviyo/sync", "/api/hub/sync"],
   "30 5 * * *": "/api/indexnow/sync",
   "10 4 * * 1": "/api/seo/audit",
 };
@@ -24,13 +24,19 @@ export default {
   fetch: handler.fetch,
 
   async scheduled(event: { cron: string }, env: Env, ctx: Ctx) {
-    const path = CRONS[event.cron];
-    if (!path) return console.warn(`[cron] no job for schedule ${event.cron}`);
-    if (!env.CRON_SECRET) return console.error(`[cron] CRON_SECRET is not set, skipped ${path}`);
+    const paths = CRONS[event.cron];
+    if (!paths) return console.warn(`[cron] no job for schedule ${event.cron}`);
+    if (!env.CRON_SECRET) return console.error(`[cron] CRON_SECRET is not set, skipped ${paths}`);
     const base = (env.NEXT_PUBLIC_SITE_URL || "https://madvertlabs.com").replace(/\/$/, "");
-    const req = new Request(`${base}${path}`, { headers: { authorization: `Bearer ${env.CRON_SECRET}`, "user-agent": "cloudflare-cron" } });
-    const res: Response = await handler.fetch(req, env, ctx);
-    const text = await res.text().catch(() => "");
-    console.log(`[cron] ${path} → ${res.status} ${text.slice(0, 300)}`);
+    for (const path of [paths].flat()) {
+      try {
+        const req = new Request(`${base}${path}`, { headers: { authorization: `Bearer ${env.CRON_SECRET}`, "user-agent": "cloudflare-cron" } });
+        const res: Response = await handler.fetch(req, env, ctx);
+        const text = await res.text().catch(() => "");
+        console.log(`[cron] ${path} → ${res.status} ${text.slice(0, 300)}`);
+      } catch (e) {
+        console.error(`[cron] ${path} failed:`, e instanceof Error ? e.message : e);
+      }
+    }
   },
 };

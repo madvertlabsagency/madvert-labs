@@ -5,7 +5,7 @@ import { sendKlaviyoLead } from "./klaviyo";
 import { emailShell, esc, sendEmail } from "./email";
 import { clientIp } from "./rate-limit";
 import type { LeadPayload } from "./types";
-import { saveLead } from "@/leads/store";
+import { passToHub, saveLead } from "@/leads/store";
 
 export function requestContext(req: Request): LeadPayload["request"] {
   const cookies = Object.fromEntries(
@@ -40,7 +40,13 @@ const conversionName: Record<LeadPayload["kind"], { meta: "Lead" | "Schedule" | 
 export function processLead(lead: LeadPayload, opts: { alreadyDispatched?: boolean } = {}) {
   after(async () => {
     const conv = conversionName[lead.kind];
-    const tasks: Promise<unknown>[] = [saveLead(lead), sendMetaCapi(lead, conv.meta), sendGa4(lead, conv.ga), sendKlaviyoLead(lead)];
+    const tasks: Promise<unknown>[] = [
+      // Saved first, so a lead our CRM misses is on record and can be sent again.
+      saveLead(lead).then(() => passToHub(lead)),
+      sendMetaCapi(lead, conv.meta),
+      sendGa4(lead, conv.ga),
+      sendKlaviyoLead(lead),
+    ];
     // Routes that must confirm CRM delivery before answering call dispatchLead themselves.
     if (!opts.alreadyDispatched) tasks.unshift(dispatchLead(lead));
     const notify = process.env.LEAD_NOTIFICATION_EMAIL;
