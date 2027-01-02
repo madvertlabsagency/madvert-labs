@@ -50,7 +50,7 @@ export const pageDates: Record<string, string> = {
   "/privacy": "2026-10-07",
   "/white-label-partnership": "2026-10-23",
   // Static export served from public/custom-patches (source: landing-source/).
-  "/custom-patches": "2026-10-18",
+  "/custom-patches": "2027-01-02",
   "/solar-leads": "2026-12-23",
   "/interior-design": "2026-12-22",
 };

@@ -141,37 +141,38 @@ export function sanitizeAnswers(input: unknown): ApplicationAnswers {
   };
 }
 
-/* ───────────── Discovery-call form (short form shown before the booking calendar) ───────────── */
+/* ───────────── Discovery-call form (one question per screen, before the booking calendar) ───────────── */
 
 export const DISCOVERY_OPTIONS = {
   monthlyRevenue: ["Under $10k", "$10k–$25k", "$25k–$50k", "$50k–$100k", "$100k–$250k", "$250k+"],
-  customerChannels: OPTIONS.customerChannels,
   rfqsPerMonth: ["Under 50", "50–100", "100–250", "250–500", "500+"],
   markets: ["USA", "Canada", "UK", "Europe", "Australia", "Other"],
   manufacturing: ["We manufacture in-house", "We outsource manufacturing", "Both"],
 } as const;
 
 export type DiscoveryAnswers = {
+  /** The gate before the questions: this is paid advertising. */
+  paidAds: "" | "Yes" | "No";
   fullName: string;
   email: string;
   phone: string;
   businessName: string;
+  /** Optional */
   website: string;
   monthlyRevenue: string;
-  customerChannels: string[];
   rfqsPerMonth: string;
   markets: string[];
   manufacturing: string;
 };
 
 export const EMPTY_DISCOVERY: DiscoveryAnswers = {
+  paidAds: "",
   fullName: "",
   email: "",
   phone: "",
   businessName: "",
   website: "",
   monthlyRevenue: "",
-  customerChannels: [],
   rfqsPerMonth: "",
   markets: [],
   manufacturing: "",
@@ -185,9 +186,9 @@ export function validateDiscovery(d: DiscoveryAnswers): DiscoveryErrors {
   if (!EMAIL_RE.test(d.email.trim())) e.email = "Please enter a valid business email.";
   if (d.phone.replace(/\D/g, "").length < 7) e.phone = "Please enter a phone or WhatsApp number.";
   if (d.businessName.trim().length < 2) e.businessName = "Please enter your business name.";
-  if (!URL_RE.test(d.website.trim())) e.website = "Please enter your website, e.g. yourcompany.com";
+  if (d.website.trim() && !URL_RE.test(d.website.trim())) e.website = "Please check the address, e.g. yourcompany.com";
+  if (d.paidAds !== "Yes") e.paidAds = "Select one.";
   if (!oneOf(DISCOVERY_OPTIONS.monthlyRevenue, d.monthlyRevenue)) e.monthlyRevenue = "Select your current monthly revenue.";
-  if (d.customerChannels.length === 0) e.customerChannels = "Select at least one.";
   if (!oneOf(DISCOVERY_OPTIONS.rfqsPerMonth, d.rfqsPerMonth)) e.rfqsPerMonth = "Select how many RFQs you want per month.";
   if (d.markets.length === 0) e.markets = "Select at least one market.";
   if (!oneOf(DISCOVERY_OPTIONS.manufacturing, d.manufacturing)) e.manufacturing = "Select one.";
@@ -200,13 +201,13 @@ export function sanitizeDiscovery(input: unknown): DiscoveryAnswers {
   const arr = (k: keyof DiscoveryAnswers, allowed: readonly string[]) =>
     Array.isArray(src[k]) ? (src[k] as unknown[]).filter((v): v is string => typeof v === "string" && allowed.includes(v)) : [];
   return {
+    paidAds: src.paidAds === "Yes" ? "Yes" : "",
     fullName: str("fullName", 120),
     email: str("email", 200),
     phone: str("phone", 40),
     businessName: str("businessName", 160),
     website: str("website", 300),
     monthlyRevenue: str("monthlyRevenue", 30),
-    customerChannels: arr("customerChannels", DISCOVERY_OPTIONS.customerChannels),
     rfqsPerMonth: str("rfqsPerMonth", 30),
     markets: arr("markets", DISCOVERY_OPTIONS.markets),
     manufacturing: str("manufacturing", 40),

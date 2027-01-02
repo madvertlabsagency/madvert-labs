@@ -15,16 +15,13 @@ export function FAQ() {
       <div className="container-x grid gap-12 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-4">
           <div className="lg:sticky lg:top-28">
-            <Reveal>
-              <p className="eyebrow">FAQ</p>
-            </Reveal>
             <Reveal delay={0.05}>
-              <h2 id="faq-title" className="display h2 mt-4">
+              <h2 id="faq-title" className="display h2">
                 Straight <span className="text-grad">answers.</span>
               </h2>
             </Reveal>
             <Reveal delay={0.1}>
-              <p className="lead mt-5">The commercial model is simple on purpose. Here&rsquo;s how it works in detail.</p>
+              <p className="lead mt-5">What patch shops ask us before they start.</p>
             </Reveal>
           </div>
         </div>

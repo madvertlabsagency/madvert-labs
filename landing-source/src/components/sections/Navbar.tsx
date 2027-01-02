@@ -7,7 +7,6 @@ import { NAV_LINKS } from "@/lib/site";
 import { ThemeToggle } from "../ThemeToggle";
 import { Logo } from "../ui/Logo";
 import { BookCallButton } from "../ui/primitives";
-import { AnnouncementBar } from "./AnnouncementBar";
 import { EASE } from "../ui/motion";
 
 function useActiveSection(ids: readonly string[]) {
@@ -63,13 +62,6 @@ export function Navbar() {
       >
         Skip to content
       </a>
-      <div
-        className="overflow-hidden transition-[height] duration-300"
-        style={{ height: scrolled || open ? 0 : "var(--bar-h)" }}
-        aria-hidden={scrolled || open}
-      >
-        <AnnouncementBar />
-      </div>
       <nav className="container-x flex h-[68px] items-center justify-between gap-4" aria-label="Primary">
         <a href="/" className="shrink-0" aria-label="Madvert Labs home page">
           <Logo className="h-[26px] w-auto sm:h-7" />

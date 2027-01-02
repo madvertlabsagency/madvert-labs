@@ -6,24 +6,12 @@ import { useEffect, useRef } from "react";
 import { track } from "@/lib/analytics";
 import { ApplyButton } from "../ui/primitives";
 import { Reveal, EASE, useSequence } from "../ui/motion";
-import { VISUALS, VisualFrame } from "../ui/Visual";
 
 const KEY_POINTS = ["Ad spend included", "Complete acquisition system included", "No fixed monthly agency retainer"];
-const BADGES = [
-  "Meta ad spend",
-  "Campaign management",
-  "Creatives",
-  "Landing page",
-  "RFQ funnel",
-  "Qualification",
-  "CRM",
-  "Automations",
-  "Tracking",
-  "Optimization",
-];
+const BADGES = ["Meta ad spend", "Videos and images for the ads", "Your branded quote page", "Email follow up", "WhatsApp and email delivery", "CRM and pipeline", "Campaign management"];
 
 export function BetaPricing() {
-  const { ref, step } = useSequence(6 + BADGES.length, { interval: 260, startDelay: 200, amount: 0.3 });
+  const { ref, step } = useSequence(6, { interval: 260, startDelay: 200, amount: 0.3 });
   const sectionRef = useRef<HTMLElement>(null);
   const seen = useInView(sectionRef, { once: true, amount: 0.3 });
   useEffect(() => {
@@ -46,10 +34,7 @@ export function BetaPricing() {
       <div className="container-x section-y relative">
         <div ref={ref} className="grid items-center gap-14 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-7">
-            <m.p className="eyebrow" {...show(1)}>
-              Founding beta
-            </m.p>
-            <h2 id="pricing-title" className="display mt-4 text-[clamp(2.1rem,4.4vw,3.6rem)]">
+            <h2 id="pricing-title" className="display text-[clamp(2.1rem,4.4vw,3.6rem)]">
               <m.span className="block" {...show(1)}>
                 One simple price.
               </m.span>
@@ -69,6 +54,7 @@ export function BetaPricing() {
                 Per accepted
                 <br />
                 qualified RFQ
+                <span className="mt-2 block text-[0.9rem] font-semibold normal-case tracking-normal text-subtle">Founding beta price</span>
               </m.p>
             </div>
 
@@ -88,52 +74,33 @@ export function BetaPricing() {
             </ul>
           </div>
 
-          <Reveal delay={0.2} className="lg:col-span-5">
-            <div className="lg:[transform:perspective(1600px)_rotateY(-7deg)_rotateX(2deg)]">
-              <VisualFrame asset={VISUALS.pricing} sizes="(min-width: 1024px) 40vw, 100vw" parallax={16} />
+          <Reveal delay={0.15} className="lg:col-span-5">
+            <div id="included" className="scroll-mt-24 rounded-[1.25rem] border border-[var(--accent-line)] bg-surface p-6 sm:p-8">
+              <p className="text-lg font-bold">Everything inside the $15</p>
+              <ul className="mt-5 grid gap-3">
+                {BADGES.map((b) => (
+                  <li key={b} className="flex items-center gap-3 text-[1rem] font-medium">
+                    <Check className="h-4 w-4 shrink-0 text-accent" strokeWidth={3.2} aria-hidden /> {b}
+                  </li>
+                ))}
+              </ul>
             </div>
           </Reveal>
         </div>
 
-        {/* Everything included */}
-        <div className="mt-16">
-          <p className="label-tag">Included in the $15</p>
-          <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
-            {BADGES.map((b, i) => (
-              <m.li key={b} className="flex items-center gap-2.5 rounded-xl border border-line bg-surface px-3.5 py-3" {...show(7 + i)}>
-                <Check className="h-4 w-4 shrink-0 text-accent" strokeWidth={3} aria-hidden />
-                <span className="text-[0.86rem] font-semibold leading-tight">
-                  {b} <span className="text-subtle">included</span>
-                </span>
-              </m.li>
-            ))}
-          </ul>
-        </div>
-
-        <div className="mt-14 grid gap-10 border-t border-line pt-12 lg:grid-cols-12">
-          <Reveal className="lg:col-span-5">
-            <p className="display text-[clamp(1.6rem,3vw,2.4rem)]">
-              No fixed monthly
-              <br />
-              <span className="text-grad">agency retainer.</span>
+        <Reveal className="mt-12 flex flex-col gap-6 border-t border-line pt-10 lg:flex-row lg:items-center lg:justify-between">
+          <div className="max-w-2xl">
+            <p className="text-[1.15rem] font-bold">Quality is guaranteed in writing.</p>
+            <p className="mt-2 leading-relaxed text-muted">
+              Before launch we agree what counts as a qualified request: patch type, quantity, deadline, artwork and market. If one misses
+              those rules, you do not pay for it.
             </p>
-          </Reveal>
-          <Reveal delay={0.1} className="lg:col-span-7">
-            <div className="space-y-4 text-[1.02rem] leading-relaxed text-muted">
-              <p>
-                <strong className="text-fg">You pay $15 when an accepted RFQ</strong> that meets the qualification criteria agreed before
-                launch is delivered.
-              </p>
-              <p>Madvert Labs funds and manages the acquisition infrastructure required to generate those RFQs during the founding beta.</p>
-              <p className="text-[0.85rem] text-subtle">
-                Beta pricing is subject to agreed qualification standards, campaign economics, geography and volume.
-              </p>
-            </div>
-            <ApplyButton className="mt-8 w-full sm:w-auto" onClick={() => track("HeroCTA", { location: "pricing" })}>
-              Book a Discovery Call
-            </ApplyButton>
-          </Reveal>
-        </div>
+            <p className="mt-3 text-[0.85rem] text-subtle">
+              Beta pricing is subject to agreed qualification standards, campaign economics, geography and volume.
+            </p>
+          </div>
+          <ApplyButton className="w-full shrink-0 sm:w-auto" onClick={() => track("HeroCTA", { location: "pricing" })} />
+        </Reveal>
       </div>
     </section>
   );

@@ -1,26 +1,16 @@
 import { StickyBookCTA } from "@/components/MobileCTA";
-import { BookingSection } from "@/components/sections/BookingSection";
 import { BetaPricing } from "@/components/sections/BetaPricing";
+import { BookingSection } from "@/components/sections/BookingSection";
+import { Compare } from "@/components/sections/Compare";
 import { CRMPreview } from "@/components/sections/CRMPreview";
-import { Credibility } from "@/components/sections/Credibility";
-import { CustomerJourney } from "@/components/sections/CustomerJourney";
-import { Exclusivity } from "@/components/sections/Exclusivity";
 import { FAQ } from "@/components/sections/FAQ";
-import { FAQS } from "@/lib/faqs";
-import { FinalCTA } from "@/components/sections/FinalCTA";
 import { Footer } from "@/components/sections/Footer";
 import { Hero } from "@/components/sections/Hero";
 import { IdealPartner } from "@/components/sections/IdealPartner";
-import { LeadDelivery } from "@/components/sections/LeadDelivery";
-import { ModelComparison } from "@/components/sections/ModelComparison";
 import { Navbar } from "@/components/sections/Navbar";
-import { OrderTracking } from "@/components/sections/OrderTracking";
-import { Problem } from "@/components/sections/Problem";
-import { QualificationRules } from "@/components/sections/QualificationRules";
-import { QualifiedRFQ } from "@/components/sections/QualifiedRFQ";
-import { ScaleExamples } from "@/components/sections/ScaleExamples";
-import { SystemStack } from "@/components/sections/SystemStack";
-import { VSLSection } from "@/components/sections/VSLSection";
+import { AdsStep, BuyerStep, EmailStep, FunnelStep } from "@/components/sections/System";
+import { WhyYouStarted } from "@/components/sections/WhyYouStarted";
+import { FAQS } from "@/lib/faqs";
 
 const faqLd = {
   "@context": "https://schema.org",
@@ -35,24 +25,17 @@ export default function Page() {
       <main id="main">
         <Hero />
         <BookingSection instance="book-call" />
-        <Problem />
-        <QualifiedRFQ />
-        <QualificationRules />
-        <CustomerJourney />
-        <LeadDelivery />
-        <VSLSection />
-        <SystemStack />
+        <WhyYouStarted />
+        <AdsStep />
+        <FunnelStep />
+        <EmailStep />
+        <BuyerStep />
         <CRMPreview />
-        <OrderTracking />
-        <Exclusivity />
-        <ModelComparison />
-        <Credibility />
+        <Compare />
         <BetaPricing />
-        <ScaleExamples />
         <IdealPartner />
-        <BookingSection instance="book-call-2" />
         <FAQ />
-        <FinalCTA />
+        <BookingSection instance="book-call-2" />
       </main>
       <Footer />
       <StickyBookCTA />

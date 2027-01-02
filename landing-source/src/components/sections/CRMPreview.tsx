@@ -48,21 +48,15 @@ export function CRMPreview() {
       <div className="container-x">
         <div className="grid gap-6 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
-            <Reveal>
-              <p className="eyebrow">CRM &amp; sales pipeline</p>
-            </Reveal>
             <Reveal delay={0.05}>
-              <h2 id="crm-title" className="display h2 mt-4">
-                Every opportunity.
-                <br />
-                <span className="text-grad">Visible in one place.</span>
+              <h2 id="crm-title" className="display h2">
+                No order gets lost. <span className="text-grad">You get your own CRM.</span>
               </h2>
             </Reveal>
           </div>
           <Reveal delay={0.1} className="lg:col-span-5">
             <p className="lead">
-              Each accepted RFQ becomes a contact and an opportunity, with stage tracking from first contact to won, and the
-              artwork one click away.
+              See who is new, who has a proof and who is ready to pay. Open a card and the artwork is right there.
             </p>
           </Reveal>
         </div>
