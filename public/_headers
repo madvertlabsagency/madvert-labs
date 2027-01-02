@@ -1,0 +1,3 @@
+# Email pictures: let mail apps keep them for a day instead of asking again on every open.
+/email/v2/*
+  Cache-Control: public, max-age=86400
