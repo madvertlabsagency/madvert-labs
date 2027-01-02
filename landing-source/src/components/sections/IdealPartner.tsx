@@ -2,24 +2,18 @@ import { Check, Minus } from "lucide-react";
 import { Reveal } from "../ui/motion";
 
 const GOOD = [
-  "You already manufacture or reliably fulfill custom patches.",
-  "You actively serve U.S. customers.",
-  "You have spare production capacity.",
-  "Your sales team can quote quickly.",
-  "You have proven fulfillment.",
-  "You have sufficient margins.",
-  "You can respond to RFQs professionally.",
-  "You want consistent inbound opportunities.",
-  "You can support meaningful recurring volume.",
+  "You make custom patches, or reliably get them made.",
+  "You sell to U.S. customers, or can ship to them.",
+  "You have room for more orders.",
+  "You can send a quote the same day.",
+  "You are ready to invest in paid advertising.",
 ];
 const NOT = [
-  "You are just starting.",
-  "You have no production capacity.",
-  "You cannot quote customers quickly.",
-  "You only want 2–3 leads occasionally.",
-  "Your margins cannot support customer acquisition.",
-  "You expect Madvert Labs to guarantee sales.",
-  "You cannot handle U.S. customers reliably.",
+  "You are just starting and have no production yet.",
+  "You only want two or three leads now and then.",
+  "You want cold calling, cold email or a contact list.",
+  "You want to pay by commission or a share of sales.",
+  "You expect us to guarantee sales.",
 ];
 
 export function IdealPartner() {
@@ -27,11 +21,8 @@ export function IdealPartner() {
     <section id="who-its-for" aria-labelledby="fit-title" className="section-y relative border-t border-line bg-bg-2">
       <div className="container-x">
         <div className="max-w-4xl">
-          <Reveal>
-            <p className="eyebrow">Who it&rsquo;s for</p>
-          </Reveal>
           <Reveal delay={0.05}>
-            <h2 id="fit-title" className="display h2 mt-4">
+            <h2 id="fit-title" className="display h2">
               Built for patch businesses that can <span className="text-grad">actually handle more orders.</span>
             </h2>
           </Reveal>
@@ -71,12 +62,6 @@ export function IdealPartner() {
             </ul>
           </Reveal>
         </div>
-
-        <Reveal className="mt-14">
-          <p className="display mx-auto max-w-4xl text-center text-[clamp(1.35rem,2.6vw,2.1rem)] leading-[1.12]">
-            We would rather work with fewer manufacturers who can <span className="text-grad">convert and fulfill demand properly.</span>
-          </p>
-        </Reveal>
       </div>
     </section>
   );

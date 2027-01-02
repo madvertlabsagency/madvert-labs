@@ -17,6 +17,8 @@ export type AnalyticsEvent =
   | "DiscoveryFormStarted"
   | "DiscoveryFormSubmitted"
   | "application_started"
+  | "application_step"
+  | "application_not_ready"
   | "application_submitted"
   | "application_crm_success"
   | "application_crm_failed"

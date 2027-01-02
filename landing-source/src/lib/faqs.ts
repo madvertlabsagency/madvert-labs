@@ -1,5 +1,17 @@
 export const FAQS: { q: string; a: string[] }[] = [
   {
+    q: "Is this cold calling or a lead list?",
+    a: ["No. Every request comes from paid social media advertising. A buyer sees your ad on Facebook or Instagram, opens your page and asks for a quote."],
+  },
+  {
+    q: "Do you work on commission or as a partner?",
+    a: ["No. We do not take a share of your sales or work on commission. You pay for accepted qualified RFQs, and the sale is yours."],
+  },
+  {
+    q: "Where do the leads arrive?",
+    a: ["On your WhatsApp, with a copy in your email and your CRM. Each one carries the patch type, quantity, size, deadline and artwork."],
+  },
+  {
     q: "Are these shared leads?",
     a: ["No. The goal is to generate RFQs specifically through your own branded acquisition system. Any agreed exclusivity terms are defined before launch."],
   },
@@ -19,17 +31,11 @@ export const FAQS: { q: string; a: string[] }[] = [
       "The client does not fund a separate Meta Ads budget under this beta model.",
     ],
   },
-  { q: "Is the landing page included?", a: ["Yes. Madvert Labs builds the branded RFQ funnel as part of the acquisition system."] },
-  { q: "Who creates the ads?", a: ["Madvert Labs manages the campaign strategy, ad creatives and messaging required for the acquisition system."] },
   {
     q: "Do you close the customer?",
     a: ["The manufacturer remains responsible for pricing, quotations and closing unless a separate sales service is agreed."],
   },
   { q: "Can customers upload artwork?", a: ["Yes. The RFQ funnel can collect logos, artwork and reference files before quotation."] },
-  {
-    q: "Is there a fixed retainer?",
-    a: ["No traditional fixed monthly agency retainer applies under the founding beta model. The commercial unit is the accepted qualified RFQ."],
-  },
   {
     q: "How many RFQs can you generate?",
     a: ["Available volume depends on geography, demand, qualification rules, campaign economics and the manufacturer’s production capacity. Volume is not guaranteed."],

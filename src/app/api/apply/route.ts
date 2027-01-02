@@ -118,9 +118,12 @@ const schema = z.object({
       .string()
       .trim()
       .max(300)
-      .regex(/^(https?:\/\/)?([a-z0-9-]+\.)+[a-z]{2,}(\/\S*)?$/i),
+      .regex(/^((https?:\/\/)?([a-z0-9-]+\.)+[a-z]{2,}(\/\S*)?)?$/i) // may be empty
+      .default(""),
+    /** The page only submits after "Yes, I am ready to invest in paid advertising". */
+    paidAds: z.literal("Yes").optional(),
     monthlyRevenue: z.enum(REVENUE),
-    customerChannels: z.array(z.enum(CHANNELS)).min(1).max(CHANNELS.length),
+    customerChannels: z.array(z.enum(CHANNELS)).max(CHANNELS.length).default([]),
     rfqsPerMonth: z.enum(RFQS),
     markets: z.array(z.enum(MARKETS)).min(1).max(MARKETS.length),
     manufacturing: z.enum(MANUFACTURING),
@@ -161,10 +164,11 @@ function toLead(a: Answers, attr: z.infer<typeof schema>["attribution"], req: Re
     // Same id the page sends with its Pixel "Lead", so Meta deduplicates the browser + CAPI events.
     eventId: submissionId,
     submittedAt: new Date().toISOString(),
-    contact: { name: a.fullName.trim(), email: a.email.trim(), phone: a.phone.trim(), business: a.businessName.trim(), website: a.website.trim() },
+    contact: { name: a.fullName.trim(), email: a.email.trim(), phone: a.phone.trim(), business: a.businessName.trim(), website: a.website.trim() || undefined },
     answers: {
       monthly_revenue: a.monthlyRevenue,
-      customer_channels: list(a.customerChannels),
+      ready_for_paid_ads: a.paidAds,
+      customer_channels: list(a.customerChannels) || undefined,
       rfqs_per_month: a.rfqsPerMonth,
       markets: list(a.markets.map((m) => MARKET_LABEL[m])),
       manufacturing: a.manufacturing,
@@ -205,11 +209,16 @@ async function submit(
       values: [[a.rfqsPerMonth, `${a.rfqsPerMonth} / Month`, `${a.rfqsPerMonth} per month`, `${a.rfqsPerMonth} RFQs`, `${a.rfqsPerMonth} RFQs / Month`]],
     },
     { answer: "Current monthly revenue", match: /revenue/i, values: [[a.monthlyRevenue]] },
-    {
-      answer: "How customers currently come to them",
-      match: /channel|lead source|customer source|customers? .*(com|find)|acquisition/i,
-      values: a.customerChannels.map((c) => [c]),
-    },
+    // Asked until January 2027; pages cached before then still send it.
+    ...(a.customerChannels.length
+      ? [
+          {
+            answer: "How customers currently come to them",
+            match: /channel|lead source|customer source|customers? .*(com|find)|acquisition/i,
+            values: a.customerChannels.map((c) => [c]),
+          },
+        ]
+      : []),
     { answer: "Manufacturing", match: /manufactur|in-?house|outsourc/i, values: [MANUFACTURING_ALIASES[a.manufacturing]] },
   ];
   const { customFields, report } = await buildCustomFields(cfg, mappings);
@@ -221,7 +230,7 @@ async function submit(
     email: a.email.trim().toLowerCase(),
     phone: normalisePhone(a.phone),
     companyName: a.businessName.trim(),
-    website: normaliseWebsite(a.website.trim()),
+    website: a.website.trim() ? normaliseWebsite(a.website.trim()) : undefined,
     customFields,
   });
 
@@ -260,9 +269,10 @@ async function submit(
     `Business: ${a.businessName.trim()}`,
     `Email: ${a.email.trim()}`,
     `Phone / WhatsApp: ${a.phone.trim()}`,
-    `Website: ${a.website.trim()}`,
+    `Website: ${a.website.trim() || "not given"}`,
+    ...(a.paidAds ? [`Ready to invest in paid advertising: ${a.paidAds}`] : []),
     `Current monthly revenue: ${a.monthlyRevenue}`,
-    `How customers currently come to them: ${list(a.customerChannels)}`,
+    ...(a.customerChannels.length ? [`How customers currently come to them: ${list(a.customerChannels)}`] : []),
     `RFQs wanted per month: ${a.rfqsPerMonth}`,
     `Markets served: ${list(markets)}`,
     `Manufacturing: ${a.manufacturing}`,

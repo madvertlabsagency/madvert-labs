@@ -6,9 +6,9 @@ export const SITE = {
   offer: "The Patch Capacity Partnership",
   /** Canonical URL of this landing page (it lives under a sub-path of the main site). */
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://madvertlabs.com/custom-patches",
-  title: "Pre-Qualified Custom Patch RFQs | Madvert Labs",
+  title: "Qualified Custom Patch Customers | Madvert Labs",
   description:
-    "Performance-based customer acquisition for established U.S. custom patch and embroidery manufacturers: qualified RFQs from $15 each, with ad spend included.",
+    "Ads, a branded quote page, emails and WhatsApp delivery for custom patch and embroidery businesses that sell to the U.S. Qualified RFQs from $15 each, ad spend included.",
   price: 15,
 } as const;
 
@@ -34,12 +34,22 @@ export const VSL = {
   title: "The Madvert Labs Patches Partnership, explained",
 } as const;
 
+/** Our own vertical ad, "Why you started". */
+export const WHY = {
+  src: asset("/why-you-started.mp4"),
+  poster: asset("/why-you-started.webp"),
+  width: 720,
+  height: 1280,
+  duration: "0:33",
+  title: "Why you started a patch business",
+} as const;
+
 export const APPLY_HREF = "#apply";
 export const BOOK_HREF = "#book-call";
 
 export const NAV_LINKS = [
   { id: "how-it-works", label: "How It Works" },
-  { id: "included", label: "What's Included" },
+  { id: "qualified", label: "The Leads" },
   { id: "pricing", label: "Pricing" },
   { id: "who-its-for", label: "Who It's For" },
   { id: "faq", label: "FAQ" },

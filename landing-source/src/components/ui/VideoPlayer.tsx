@@ -10,7 +10,7 @@ import { VSL } from "@/lib/site";
 const players = new Set<HTMLVideoElement>();
 
 /**
- * Native HTML5 VSL player. Both page locations use the same file; `preload` controls how much
+ * Native HTML5 VSL player. `preload` controls how much
  * each one fetches before the visitor presses play (the hero fetches metadata only, the lower
  * section nothing), so the video is never downloaded twice on page load.
  */
@@ -18,8 +18,10 @@ export function VideoPlayer({
   location,
   preload = "none",
   className = "",
+  video = VSL,
 }: {
-  location: "hero" | "vsl_section";
+  location: "hero" | "why_section";
+  video?: { src: string; poster: string; width: number; height: number; duration: string; title: string };
   preload?: "none" | "metadata";
   className?: string;
 }) {
@@ -67,20 +69,20 @@ export function VideoPlayer({
   };
 
   return (
-    <div className={`relative overflow-hidden bg-black ${className}`} style={{ aspectRatio: `${VSL.width} / ${VSL.height}` }}>
+    <div className={`relative overflow-hidden bg-black ${className}`} style={{ aspectRatio: `${video.width} / ${video.height}` }}>
       <video
         ref={ref}
         className="absolute inset-0 h-full w-full object-contain"
-        src={VSL.src}
-        poster={VSL.poster}
+        src={video.src}
+        poster={video.poster}
         preload={preload}
         controls
         playsInline
-        aria-label={`${VSL.title} (${VSL.duration})`}
+        aria-label={`${video.title} (${video.duration})`}
         onPlay={onPlay}
         onTimeUpdate={onTimeUpdate}
       >
-        Your browser can’t play this video. <a href={VSL.src}>Download the video</a>.
+        Your browser can’t play this video. <a href={video.src}>Download the video</a>.
       </video>
 
       {/* Branded play button until the first play; native controls take over after that. */}
@@ -96,12 +98,12 @@ export function VideoPlayer({
               type="button"
               onClick={play}
               className="group pointer-events-auto grid h-16 w-16 place-items-center rounded-full bg-grad text-navy shadow-[0_0_0_10px_rgba(0,200,255,0.18),0_20px_50px_-10px_rgba(0,200,255,0.7)] transition-transform duration-300 hover:scale-110 focus-visible:scale-110 sm:h-20 sm:w-20"
-              aria-label={`Play video: ${VSL.title}, ${VSL.duration}`}
+              aria-label={`Play video: ${video.title}, ${video.duration}`}
             >
               <Play className="ml-1 h-6 w-6 fill-current sm:h-7 sm:w-7" aria-hidden />
             </button>
             <span className="absolute right-3 top-3 rounded-full bg-black/65 px-2.5 py-1 font-mono text-[0.66rem] text-white/85 backdrop-blur">
-              {VSL.duration}
+              {video.duration}
             </span>
           </m.div>
         )}

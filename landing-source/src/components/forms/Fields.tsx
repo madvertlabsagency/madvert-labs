@@ -36,6 +36,7 @@ export function Text({
   placeholder,
   autoComplete,
   inputMode,
+  optional,
 }: {
   id: string;
   label: string;
@@ -46,12 +47,13 @@ export function Text({
   placeholder?: string;
   autoComplete?: string;
   inputMode?: React.HTMLAttributes<HTMLInputElement>["inputMode"];
+  optional?: boolean;
 }) {
   const valid = value.trim().length > 0 && !error;
   return (
     <div>
       <label htmlFor={`f-${id}`} className="mb-2 block text-[0.9rem] font-bold">
-        {label} <span className="text-accent" aria-hidden>*</span>
+        {label} {optional ? <span className="font-normal text-subtle">(optional)</span> : <span className="text-accent" aria-hidden>*</span>}
       </label>
       <div className="relative">
         <input
@@ -61,7 +63,7 @@ export function Text({
           placeholder={placeholder}
           autoComplete={autoComplete}
           inputMode={inputMode}
-          required
+          required={!optional}
           aria-invalid={!!error}
           aria-describedby={error ? `e-${id}` : undefined}
           onChange={(e) => onChange(e.target.value)}
@@ -85,7 +87,9 @@ export function Text({
   );
 }
 
+const BIG = "mb-5 text-[1.4rem] font-extrabold leading-tight sm:text-[1.6rem]";
 const colClass: Record<number, string> = {
+  1: "grid-cols-1",
   2: "grid-cols-2",
   3: "grid-cols-2 sm:grid-cols-3",
   4: "grid-cols-2 sm:grid-cols-4",
@@ -123,6 +127,7 @@ export function Choice({
   onChange,
   error,
   cols = 3,
+  big,
 }: {
   id: string;
   label: string;
@@ -131,11 +136,13 @@ export function Choice({
   onChange: (v: string) => void;
   error?: string;
   cols?: number;
+  /** Survey screens: the label is the question, shown large. */
+  big?: boolean;
 }) {
   return (
     <div>
-      <p id={`l-${id}`} className="mb-2.5 text-[0.9rem] font-bold leading-snug">
-        {label} <span className="text-accent" aria-hidden>*</span>
+      <p id={`l-${id}`} className={big ? BIG : "mb-2.5 text-[0.9rem] font-bold leading-snug"}>
+        {label} {!big && <span className="text-accent" aria-hidden>*</span>}
       </p>
       <div id={`f-${id}`} tabIndex={-1} role="radiogroup" aria-labelledby={`l-${id}`} aria-describedby={error ? `e-${id}` : undefined} className={`grid gap-2 outline-none ${colClass[cols] ?? colClass[3]}`}>
         {options.map((o) => (
@@ -155,6 +162,7 @@ export function Multi({
   onToggle,
   error,
   cols = 4,
+  big,
 }: {
   id: string;
   label: string;
@@ -162,14 +170,15 @@ export function Multi({
   values: string[];
   onToggle: (v: string) => void;
   error?: string;
-  cols?: 2 | 4;
+  cols?: 2 | 3 | 4;
+  big?: boolean;
 }) {
   return (
     <div>
-      <p id={`l-${id}`} className="mb-2.5 text-[0.9rem] font-bold">
-        {label} <span className="font-normal text-subtle">(select all that apply)</span> <span className="text-accent" aria-hidden>*</span>
+      <p id={`l-${id}`} className={big ? BIG : "mb-2.5 text-[0.9rem] font-bold"}>
+        {label} <span className={`font-normal text-subtle ${big ? "block pt-1 text-[1rem]" : ""}`}>{big ? "Pick all that apply" : "(select all that apply)"}</span> {!big && <span className="text-accent" aria-hidden>*</span>}
       </p>
-      <div id={`f-${id}`} tabIndex={-1} role="group" aria-labelledby={`l-${id}`} aria-describedby={error ? `e-${id}` : undefined} className={`grid gap-2 outline-none ${cols === 2 ? "grid-cols-1 sm:grid-cols-2" : "grid-cols-2 sm:grid-cols-4"}`}>
+      <div id={`f-${id}`} tabIndex={-1} role="group" aria-labelledby={`l-${id}`} aria-describedby={error ? `e-${id}` : undefined} className={`grid gap-2 outline-none ${cols === 2 ? "grid-cols-1 sm:grid-cols-2" : colClass[cols]}`}>
         {options.map((o) => (
           <OptionButton key={o} role="checkbox" multi selected={values.includes(o)} label={o} onClick={() => onToggle(o)} />
         ))}

@@ -16,16 +16,17 @@ npm run dev                                                   # http://localhost
 npm run build:custom-patches -- --target ../public/custom-patches
 ```
 
-Commit both `landing-source/` and `public/custom-patches/`, then merge to `main`. Vercel deploys it.
+Commit both `landing-source/` and `public/custom-patches/`, then merge to `cloudflare-move`. Cloudflare deploys it.
 Never hand-edit files under `public/custom-patches/_next/`: always rebuild.
 
 ## Where things live
 
 | Path | What |
 | --- | --- |
-| `src/components/sections/Hero.tsx` | Announcement-bar offset, headline, VSL, main CTA |
-| `src/components/sections/AnnouncementBar.tsx` | Top bar text |
-| `src/components/sections/BookingSection.tsx` | "Book Your Discovery Call": short form, then GHL calendar (used twice on the page) |
+| `src/components/sections/Hero.tsx` | Attention line, headline, VSL, main CTA |
+| `src/components/sections/System.tsx` | The four steps: ads, quote page, emails, WhatsApp |
+| `src/components/forms/Survey.tsx` | The form, one question per screen, starting with the paid advertising gate |
+| `src/components/sections/BookingSection.tsx` | "Book Your Discovery Call": survey, then GHL calendar (used twice on the page) |
 | `src/components/sections/GhlCalendar.tsx` | GoHighLevel calendar embed |
 | `src/components/MobileCTA.tsx` | Floating "Book My Discovery Call" button |
 | `src/lib/site.ts` | Calendar URL, GHL embed script, video file and duration |
@@ -51,7 +52,6 @@ one exact option, text → plain text). Then it reads the contact back and logs 
 | Which markets do you serve? | Markets Served (`esMyG8WQK1zXHBebaABo`) |
 | How many RFQs do you want per month? | Desired RFQ Volume (`RkC8qWzlkZNsFfmMTM5i`) |
 | Current monthly revenue | first field in the folder whose name contains "revenue" |
-| How are customers currently coming to you? | first field in the folder whose name contains "channel", "lead source" or "acquisition" |
 | Manufacture in-house or outsource? | first field in the folder whose name contains "manufactur", "in-house" or "outsourc" |
 
 Search the Vercel logs for `[apply] custom field` to see, per submission, which field each answer
