@@ -44,7 +44,9 @@
     "EMAIL_FROM": "Madvert Labs <hello@madvertlabs.com>",
     "EMAIL_REPLY_TO": "info@madvertlabs.com",
     // Where new website leads are emailed to the team.
-    "LEAD_NOTIFICATION_EMAIL": "info@madvertlabs.com"
+    "LEAD_NOTIFICATION_EMAIL": "info@madvertlabs.com",
+    // The "Custom patches application" form in our CRM (hub.madvertlabs.com). Public like any form address: it only takes leads in.
+    "HUB_PATCHES_FORM_KEY": "U6EIJ3JFHa7TcDexZy_truX6cHceEvgG9smC8zjuvEc"
   },
   "observability": { "enabled": true, "head_sampling_rate": 1 }
 }

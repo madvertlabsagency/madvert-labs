@@ -15,7 +15,7 @@ import {
   type GhlConfig,
 } from "@/integrations/ghl";
 import { processLead, requestContext } from "@/integrations/leads";
-import { saveLead } from "@/leads/store";
+import { passToHub, saveLead } from "@/leads/store";
 import { clientIp, rateLimit } from "@/integrations/rate-limit";
 import type { LeadPayload } from "@/integrations/types";
 
@@ -341,8 +341,9 @@ export async function POST(req: Request) {
         else console.error("[apply] unexpected error:", e instanceof Error ? e.message : e);
       }
     }
-    // Without the CRM the application still counts once it is in our own database (Operations → Leads).
-    if (!reachedCrm && !(await saveLead(lead))) return { status: 502, body: { ok: false, error: FAIL_MESSAGE } };
+    // Without the CRM the application still counts once it is in our own database (Operations → Leads)
+    // or, if that is down, in our CRM. Normally processLead passes it to the CRM after the answer, so nobody waits for it.
+    if (!reachedCrm && !(await saveLead(lead)) && !(await passToHub(lead))) return { status: 502, body: { ok: false, error: FAIL_MESSAGE } };
     // No webhook fan-out, so a configured GHL inbound webhook can't create a second contact.
     processLead(lead, { alreadyDispatched: true });
     return { status: 200, body: { ok: true } };
