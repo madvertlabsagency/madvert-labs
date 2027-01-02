@@ -32,8 +32,7 @@ export function Footer() {
         <div className="mt-12 flex flex-col gap-4 border-t border-line pt-6 text-[0.78rem] leading-relaxed text-subtle md:flex-row md:justify-between">
           <p>© {new Date().getFullYear()} Madvert Labs. All rights reserved.</p>
           <p className="max-w-2xl md:text-right">
-            Founding beta pricing of $15 per accepted qualified RFQ is subject to qualification criteria agreed in writing before launch,
-            campaign economics, geography and volume. RFQ volume and sales outcomes are not guaranteed.
+            Pricing is per accepted qualified RFQ and is agreed in writing before launch, together with the qualification criteria. RFQ volume and sales outcomes are not guaranteed.
           </p>
         </div>
       </div>

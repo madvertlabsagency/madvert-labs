@@ -26,9 +26,9 @@ export const FAQS: { q: string; a: string[] }[] = [
   {
     q: "Who pays for the Meta ads?",
     a: [
-      "Madvert Labs does during the founding beta.",
-      "The advertising spend required to generate the RFQ is included within the agreed $15 price per accepted qualified RFQ.",
-      "The client does not fund a separate Meta Ads budget under this beta model.",
+      "Madvert Labs does.",
+      "The advertising spend required to generate the RFQ is included within the agreed price per accepted qualified RFQ.",
+      "The client does not fund a separate Meta Ads budget.",
     ],
   },
   {
@@ -41,7 +41,7 @@ export const FAQS: { q: string; a: string[] }[] = [
     a: ["Available volume depends on geography, demand, qualification rules, campaign economics and the manufacturer’s production capacity. Volume is not guaranteed."],
   },
   {
-    q: "Is $15 per RFQ permanent?",
-    a: ["No. $15 is founding beta pricing. Future pricing may vary depending on qualification requirements, lead volume, order economics and partnership structure."],
+    q: "How much does it cost?",
+    a: ["You pay one agreed price for each accepted qualified RFQ, with ad spend included. It depends on your market, qualification rules and volume, and you get it on the call before anything starts."],
   },
 ];
