@@ -63,7 +63,7 @@ export function BetaPricing() {
           </div>
 
           <Reveal delay={0.15} className="lg:col-span-5">
-            <div id="included" className="scroll-mt-24 rounded-[1.25rem] border border-[var(--accent-line)] bg-surface p-6 sm:p-8">
+            <div className="rounded-[1.25rem] border border-[var(--accent-line)] bg-surface p-6 sm:p-8">
               <p className="text-lg font-bold">Everything inside that price</p>
               <ul className="mt-5 grid gap-3">
                 {BADGES.map((b) => (
