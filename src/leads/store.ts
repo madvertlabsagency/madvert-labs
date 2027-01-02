@@ -1,9 +1,10 @@
 import "server-only";
 import type { LeadPayload } from "@/integrations/types";
 import { db, dbDriver } from "@/onboarding/server/db";
+import type { LeadStage } from "./stages";
 
 /** Our own copy of every website lead, so none depends on an outside CRM. Read in Operations → Leads. */
-export type SavedLead = Omit<LeadPayload, "request" | "eventId"> & { id: string; pageUrl?: string };
+export type SavedLead = Omit<LeadPayload, "request" | "eventId"> & { id: string; pageUrl?: string; stage?: LeadStage; stageAt?: string };
 
 const TIMEOUT_MS = 6000;
 
