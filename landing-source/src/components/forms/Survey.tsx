@@ -188,7 +188,7 @@ export function Survey({ instance }: { instance: BookingInstance }) {
                   This is <strong>paid social media advertising</strong>. We run ads on Facebook and Instagram, and patch buyers come to you.
                 </p>
                 <ul className="mt-4 grid gap-2 text-[1rem] text-muted">
-                  {["No cold calling, cold emailing or contact lists", "No partnerships, commission or share of sales"].map((t) => (
+                  {["No cold calling, cold emailing or contact lists", "No free leads or free trial in advance", "No partnerships, commission or share of sales"].map((t) => (
                     <li key={t} className="flex items-start gap-2.5">
                       <X className="mt-1 h-4 w-4 shrink-0 text-[#e23350]" strokeWidth={3.5} aria-hidden /> {t}
                     </li>
