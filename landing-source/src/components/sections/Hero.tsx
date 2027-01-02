@@ -90,7 +90,7 @@ export function Hero() {
             className="cta-glow w-full !min-h-16 !px-10 !text-[1.08rem] sm:w-auto"
             onClick={() => track("HeroCTA", { location: "hero" })}
           />
-          <p className="text-[0.8rem] text-subtle">Founding beta · $15 per accepted qualified RFQ · Meta ad spend included</p>
+          <p className="text-[0.8rem] text-subtle">Pay only for accepted qualified RFQs · ad spend included</p>
         </m.div>
       </div>
     </section>

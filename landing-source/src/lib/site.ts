@@ -8,8 +8,7 @@ export const SITE = {
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://madvertlabs.com/custom-patches",
   title: "Qualified Custom Patch Customers | Madvert Labs",
   description:
-    "Ads, a branded quote page, emails and WhatsApp delivery for custom patch and embroidery businesses that sell to the U.S. Qualified RFQs from $15 each, ad spend included.",
-  price: 15,
+    "Ads, a branded quote page, emails and WhatsApp delivery for custom patch and embroidery businesses that sell to the U.S. Pay only for accepted qualified RFQs, ad spend included.",
 } as const;
 
 /** GoHighLevel booking calendar (white-labelled on api.madvertlabs.com). */

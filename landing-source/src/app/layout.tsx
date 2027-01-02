@@ -80,9 +80,7 @@ const jsonLd = {
       description: SITE.description,
       offers: {
         "@type": "Offer",
-        name: "Founding beta pricing",
-        price: "15",
-        priceCurrency: "USD",
+        name: "Pay per accepted qualified RFQ",
         description: "Per accepted qualified RFQ. Meta ad spend included.",
       },
     },

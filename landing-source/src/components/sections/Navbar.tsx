@@ -141,7 +141,7 @@ export function Navbar() {
                 <ThemeToggle />
               </div>
               <div className="mt-auto pt-8">
-                <p className="mb-3 text-center text-sm text-muted">Founding beta · $15 per accepted qualified RFQ · Ad spend included</p>
+                <p className="mb-3 text-center text-sm text-muted">Pay only for accepted qualified RFQs · ad spend included</p>
                 <span onClick={() => setOpen(false)}>
                   <BookCallButton variant="primary" location="nav_mobile" className="w-full">
                     Book My Discovery Call

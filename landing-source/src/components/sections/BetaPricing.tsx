@@ -34,29 +34,17 @@ export function BetaPricing() {
       <div className="container-x section-y relative">
         <div ref={ref} className="grid items-center gap-14 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-7">
-            <h2 id="pricing-title" className="display text-[clamp(2.1rem,4.4vw,3.6rem)]">
+            <h2 id="pricing-title" className="display text-[clamp(2.9rem,7vw,5.6rem)] leading-[0.95]">
               <m.span className="block" {...show(1)}>
-                One simple price.
+                Pay per lead.
+              </m.span>
+              <m.span className="text-grad block" {...show(2)}>
+                Only good ones.
               </m.span>
             </h2>
-
-            <div className="mt-6 flex flex-wrap items-end gap-x-6 gap-y-2">
-              <m.p
-                className="text-[clamp(6.5rem,17vw,11.5rem)] font-extrabold leading-[0.8] tracking-[-0.07em]"
-                initial={false}
-                animate={step >= 2 ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.85 }}
-                transition={{ duration: 0.9, ease: EASE }}
-                style={{ transformOrigin: "left bottom" }}
-              >
-                <span className="text-grad">$15</span>
-              </m.p>
-              <m.p className="pb-3 text-[clamp(1.15rem,2vw,1.6rem)] font-extrabold uppercase leading-[1.05] tracking-[-0.01em]" {...show(3)}>
-                Per accepted
-                <br />
-                qualified RFQ
-                <span className="mt-2 block text-[0.9rem] font-semibold normal-case tracking-normal text-subtle">Founding beta price</span>
-              </m.p>
-            </div>
+            <m.p className="mt-6 max-w-xl text-[1.1rem] leading-relaxed text-muted" {...show(3)}>
+              One agreed price for each accepted qualified RFQ. You hear it on the call, before anything starts.
+            </m.p>
 
             <ul className="mt-8 grid gap-2.5 sm:grid-cols-3">
               {KEY_POINTS.map((k, i) => (
@@ -76,7 +64,7 @@ export function BetaPricing() {
 
           <Reveal delay={0.15} className="lg:col-span-5">
             <div id="included" className="scroll-mt-24 rounded-[1.25rem] border border-[var(--accent-line)] bg-surface p-6 sm:p-8">
-              <p className="text-lg font-bold">Everything inside the $15</p>
+              <p className="text-lg font-bold">Everything inside that price</p>
               <ul className="mt-5 grid gap-3">
                 {BADGES.map((b) => (
                   <li key={b} className="flex items-center gap-3 text-[1rem] font-medium">
@@ -96,7 +84,7 @@ export function BetaPricing() {
               those rules, you do not pay for it.
             </p>
             <p className="mt-3 text-[0.85rem] text-subtle">
-              Beta pricing is subject to agreed qualification standards, campaign economics, geography and volume.
+              Pricing depends on the agreed qualification standards, geography and volume.
             </p>
           </div>
           <ApplyButton className="w-full shrink-0 sm:w-auto" onClick={() => track("HeroCTA", { location: "pricing" })} />

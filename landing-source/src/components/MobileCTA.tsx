@@ -57,7 +57,7 @@ export function StickyBookCTA() {
             <a href={BOOK_HREF} onClick={onClick} className="btn btn-primary cta-glow w-full !min-h-[3.75rem] !text-[1.05rem]">
               <CalendarCheck className="h-5 w-5" aria-hidden /> Book My Discovery Call
             </a>
-            <p className="mt-1.5 text-center text-[0.68rem] text-subtle">Founding beta · $15 per accepted qualified RFQ · ad spend included</p>
+            <p className="mt-1.5 text-center text-[0.68rem] text-subtle">Pay only for accepted qualified RFQs · ad spend included</p>
           </m.div>
           {/* Tablet & desktop */}
           <m.a
